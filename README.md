@@ -1,4 +1,4 @@
-![AIgirls 女团合照：DeepSeek、GPT、Claude、Gemini、Grok、Kimi、GLM、Qwen 一字排开，头顶标有英文名](./docs/images/aigirls-model-lineup.webp)
+![AIgirls 女团合照：DeepSeek、GPT、Claude、Gemini、Grok、Kimi、GLM、Qwen 一字排开，头顶标有英文名](./docs/images/aigirls-model-lineup-watercolor.webp)
 
 <div align="center">
 
@@ -78,7 +78,9 @@
 
 例如「用 `$aigirls` 给 Claude Code 找一版能用的头像」会找到 Claudia、Clawd 和 DSH 编队版本，按用途核对图片来源与许可。「用 `$aigirls` 给 Qwen Code 设计一套新制服」会匹配工具形象，并提供千问大小姐作为相关模型参考。
 
-也可以在仓库根目录直接运行匹配器，需要 Node.js 20+。
+也可以给它一张角色图和一张站位图，分别指定人物外观和构图。修订合照时，它会以已确认的版本为底图，按反馈调整并复核角色顺序和英文标签。 [参考图与修订流程](./skills/aigirls/references/reference-images.md)
+
+在仓库根目录可直接运行匹配器，需要 Node.js 20+。
 
 ```bash
 node skills/aigirls/scripts/match.mjs "Qwen3.5"

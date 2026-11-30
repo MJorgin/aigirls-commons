@@ -1,13 +1,15 @@
 ---
 name: aigirls
-description: "Find, reuse, or generate community AI character artwork and mascots for models, agents, and harnesses. Use when a request names an AI product and asks for its persona, avatar, anime girl, character sheet, costume variant, or generation prompt. 适用于 AI 娘、模型娘、工具娘、拟人头像、设定图和服装变体。"
+description: "Find, reuse, generate, or revise community AI character artwork for models, agents, and harnesses. Use for AI personas, avatars, character sheets, outfit variants, group illustrations, or reference-guided edits. 适用于 AI 娘、模型娘、工具娘、拟人头像、设定图、服装变体和参考图合照。"
 ---
 
 # AIgirls
 
-Use the [AIgirls catalog](https://github.com/MJorgin/aigirls-commons) to resolve the requested model or tool before choosing artwork or generating a new design.
+Use the [AIgirls catalog](https://github.com/MJorgin/aigirls-commons) to find a suitable design when the model, tool, or character variant needs to be resolved.
 
 ## Match
+
+When the user's images already establish the exact designs or existing cover to edit, use those as the starting point. Look up the catalog when you need to identify a model, select a variant, or recover its source or prompt.
 
 1. Extract the product or role name from the request. Keep the requested costume, artist, medium, and intended use separately. For several products, resolve each name separately.
 2. Find the script relative to this skill folder and run `node scripts/match.mjs "产品名"` from that folder. Add `--category model` or `--category agent-harness` when the user specifies the type. The script uses the adjacent checkout if available and the fixed public AIgirls catalog endpoint when installed on its own. For a local copy of the catalog, pass `--catalog /absolute/path/to/characters.json`.
@@ -17,8 +19,12 @@ Use the [AIgirls catalog](https://github.com/MJorgin/aigirls-commons) to resolve
 ## Use or generate
 
 - **Existing artwork:** Check the selected item's `license`, `permissionUrl`, and original source against the intended use, including reference uploads and modifications. The character's document license covers the locally written text and prompts. If the image terms are unclear, return its source link or offer an original concept when the task calls for making an image. Include the asset's title, author, source, license, and any modifications when applicable.
-- **New illustration of a matched character:** Use its documented visual anchors, the selected variant, and any usable reference or prompt. Call the available image generation tool when asked for an image. Check the result against the selected design and state which version was used. A new generated variant can still incorporate upstream character rights.
+- **New illustration of a matched character:** Use its documented visual anchors, the selected variant, and any usable reference or prompt. Call the available image generation tool when asked for an image. State which version was used. A new generated variant can still incorporate upstream character rights.
 - **New tool outfit:** Match the tool's own designs first. If a new outfit is requested and the catalog returns a related model, confirm the relationship from the archive or the user's brief. For a tool based on a same-vendor model, carry over the model persona's identifying features and change the clothes, accessories, or proportions as requested. A third-party tool's ability to call a model alone does not make that persona its design base.
 - **New character:** If neither a suitable design nor a confirmed model base is present, generate an original community interpretation tied to the product's role. If image generation is unavailable, deliver the prepared prompt and identify it as a prompt. Save generated or selected assets where the task needs them. Adding a design to the public catalog requires a request to publish or contribute it.
 
 Examples: `Qwen3.5` finds 千问大小姐 as a model-family design. `Claude Code 娘` returns the dedicated Claudia interpretation plus the DSH fleet variant. `Cursor CLI` finds the fleet entry, whose archive identifies Cursor's individual tile.
+
+## Use reference images and revise
+
+Assign each image a role before generating. For example, take the characters from a contact sheet and the formation from a group photo. For labeled lineups, specify the character order and exact display names. When revising, use the image the user is referring to and specify what the feedback changes. Inspect the result at its intended display size. See [reference images and visual checks](./references/reference-images.md) for the prompt and review workflow.

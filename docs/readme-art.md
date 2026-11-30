@@ -4,7 +4,7 @@
 
 ## 模型娘合照
 
-[README 横幅](./images/aigirls-model-lineup.webp)把八位角色排成一列女团合照，每位角色头顶标有对应的英文模型名。角色外观来自八角色肖像，站姿参考用户提供的女团合影。修订版调整了人物腿身比例，以淡蓝紫水彩、手绘栏杆和柔和投影表现舞台。
+[README 横幅](./images/aigirls-model-lineup-watercolor.webp)把八位角色排成一列女团合照，每位角色头顶标有对应的英文模型名。角色外观来自八角色肖像，站姿参考用户提供的女团合影。修订版调整了人物腿身比例，以淡蓝紫水彩、手绘栏杆和柔和投影表现舞台。 [可复用的参考图流程](../skills/aigirls/references/reference-images.md)
 
 从左到右依次是 [DeepSeek](../characters/deepseek-whale-girl/README.md)、[GPT](../characters/gpt-dragon-girl/README.md)、[Claude](../characters/claude-girl/README.md)、[Gemini](../characters/gemini-girl/README.md)、[Grok](../characters/grok-girl/README.md)、[Kimi](../characters/kimi-girl/README.md)、[GLM](../characters/glm-fox-girl/README.md)、[Qwen](../characters/qwen-daxiaojie/README.md)。
 
