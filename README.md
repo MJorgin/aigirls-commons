@@ -14,17 +14,43 @@
 
 同一个角色可以有不同的画法。这里把各个版本、原出处和能确认的作者记下来，方便大家找到原作，接着创作。
 
-| 角色 | 设定卡 | 生图提示词 | 设定图与出处 |
-| --- | --- | --- | --- |
-| DeepSeek 鲸鱼娘 | [设定卡](./characters/deepseek-whale-girl/README.md) | [图片提示词](./characters/deepseek-whale-girl/prompts/base.md) | [设定图清单](./characters/deepseek-whale-girl/sheet/manifest.json) |
-| Claude · Clawd | [设定卡](./characters/claude-clawd/README.md) | [图片提示词](./characters/claude-clawd/prompts/base.md) | 待补 |
-| 千问大小姐 | [设定卡](./characters/qwen-daxiaojie/README.md) | [三视图提示词草案](./characters/qwen-daxiaojie/prompts/turnaround.md) | [原设立绘和作者原版 Q 版截帧](https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen) · [社区补全三视图](./characters/qwen-daxiaojie/sheet/manifest.json) |
-| 页页 · AIgirls 原创 | [设定卡](./characters/aigirls-yeye/README.md) | [完整生成提示词](./characters/aigirls-yeye/prompts/turnaround.md) | [三视图原图](./characters/aigirls-yeye/sheet/turnaround.png) |
+### 模型与品牌
+
+已索引 AI 娘设定图集的 20 张主图鉴设定板，以及 Grok 的附录变体。角色页按版本列出预览和制作目录，并保留逐件署名和许可说明。 [上游版本快照](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) · [上游授权说明](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
+
+| 角色 | 设定参考 | AIgirls 提示词 |
+| --- | --- | --- |
+| [DeepSeek 鲸鱼娘](./characters/deepseek-whale-girl/README.md) | [日常、两套冬装与 Claude 工牌工作服](./characters/deepseek-whale-girl/sheet/manifest.json) | [基础提示词](./characters/deepseek-whale-girl/prompts/base.md) |
+| [千问大小姐](./characters/qwen-daxiaojie/README.md) | [原设立绘和 Q 版截帧](https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen) · [社区三视图](./characters/qwen-daxiaojie/sheet/manifest.json) | [三视图草案](./characters/qwen-daxiaojie/prompts/turnaround.md) |
+| [Claude 娘](./characters/claude-girl/README.md) | 橘发与菊花纹；另有作者工程服立绘 | — |
+| [GPT 龙娘](./characters/gpt-dragon-girl/README.md) | 白龙原设参考、白紫龙娘 Q 版 | — |
+| [Gemini 娘](./characters/gemini-girl/README.md) | 四角星猫耳 | — |
+| [智谱 GLM 娘](./characters/glm-fox-girl/README.md) | 阔耳狐娘 | — |
+| [Grok 娘](./characters/grok-girl/README.md) | 金发吸血鬼、腿环服装变体 | — |
+| [Kimi 娘](./characters/kimi-girl/README.md) | Moonshot 设定 | — |
+| [文心一言娘](./characters/ernie-girl/README.md) | 蓝发轮椅少女 | — |
+| [豆包 Seed 娘](./characters/seed-girl/README.md) | 紫发高马尾 | — |
+| [MiniMax 娘](./characters/minimax-hailuo-girl/README.md) | 海螺 AI 设定 | — |
+| [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 甶丶机能外套、Immyxxr 女仆装 | — |
+| [LongCat 娘](./characters/longcat-girl/README.md) | 现代外套款 | — |
+| [Mistral 娘](./characters/mistral-girl/README.md) | 法棍猫猫 | — |
+| [Muse 娘](./characters/muse-girl/README.md) | Meta AI 设定 | — |
+
+### Agent / Harness
+
+| 角色 | 设定参考 |
+| --- | --- |
+| [Claude Code · Clawd](./characters/claude-clawd/README.md) | 像素工具形象 · [基础提示词](./characters/claude-clawd/prompts/base.md) |
+| [Claude Code 娘 · Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 的 Claude 娘立绘，加入编程会话相关动作的桌宠 |
+
+同厂工具有自研模型、且已有可改编的模型娘时，保留识别特征并增加工具服装或道具；缺少可沿用的形象时，可以独立生成，注明制作方式并保留提示词。 [创作与投稿指南](./CONTRIBUTING.md#agent--harness-形象的创作)
 
 <details>
 <summary>预览原创设定图 · 页页</summary>
 
 ![页页的正面、侧面和背面设定图](./characters/aigirls-yeye/sheet/turnaround.png)
+
+[设定卡](./characters/aigirls-yeye/README.md) · [完整生成提示词](./characters/aigirls-yeye/prompts/turnaround.md)
 
 </details>
 
@@ -66,7 +92,7 @@ python3 -m http.server 4173 --directory site
 
 ```text
 characters/<角色 id>/
-├── character.json      # 元数据：名字、厂商、来源、许可、配色
+├── character.json      # 元数据：名字、厂商、分类、来源、许可、配色
 ├── README.md           # 设定卡正文（站点会渲染它）
 ├── prompts/            # 提示词，一份一个 .md
 ├── sheet/manifest.json # 设定图清单
@@ -80,6 +106,8 @@ schema/                 # character.json 的字段说明
 ```
 
 ## 收录范围
+
+`category` 记录形象代表的对象，分为模型与品牌（`model`）和 Agent / Harness（`agent-harness`）。`origin` 记录形象的来源。
 
 | origin | 含义 | 例子 |
 | --- | --- | --- |
@@ -124,7 +152,8 @@ schema/                 # character.json 的字段说明
 
 - [x] 多角色目录结构与校验脚本
 - [x] 静态站：图鉴、角色档案、投稿指南
-- [ ] 收录 10 个主流 AI 角色（见 [WANTED.md](./WANTED.md)）
+- [x] 收录 AI 娘设定图集的全部设定板与 Grok 附录
+- [ ] 补充更多 Agent / Harness 角色与已实测的生图提示词（见 [WANTED.md](./WANTED.md)）
 - [ ] 提示词按模型分变体（Flux / SDXL / 即梦 / Nano Banana）
 - [ ] 一致性自检：同一条目多张图的配色偏差报告
 - [ ] 英文 README 与站点双语

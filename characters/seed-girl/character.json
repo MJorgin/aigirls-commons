@@ -1,0 +1,29 @@
+{
+  "id": "seed-girl",
+  "name": {
+    "zh": "豆包 Seed 娘",
+    "en": "Seed Girl"
+  },
+  "aliases": [
+    "Seedance 娘",
+    "紫发高马尾"
+  ],
+  "owner": {
+    "name": "Seed",
+    "company": "字节跳动"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#795796",
+    "#D4B4E2",
+    "#302542"
+  ],
+  "glyph": "芽",
+  "summary": {
+    "zh": "Seed 的紫发高马尾版本，收录正常比例设定板。"
+  }
+}

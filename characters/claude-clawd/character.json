@@ -8,6 +8,7 @@
     "url": "https://www.anthropic.com",
     "brandColor": "#D97757"
   },
+  "category": "agent-harness",
   "origin": "community",
   "status": "stub",
   "since": "2025",

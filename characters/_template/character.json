@@ -8,6 +8,7 @@
     "url": "https://example.com",
     "brandColor": "#888888"
   },
+  "category": "model",
   "origin": "community",
   "status": "stub",
   "since": "2026",

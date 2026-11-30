@@ -1,0 +1,29 @@
+{
+  "id": "claude-girl",
+  "name": {
+    "zh": "Claude 娘",
+    "en": "Claude Girl"
+  },
+  "aliases": [
+    "克劳德娘",
+    "Claude 大小姐"
+  ],
+  "owner": {
+    "name": "Claude",
+    "company": "Anthropic"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#A95D45",
+    "#F0B9A0",
+    "#442B38"
+  ],
+  "glyph": "橙",
+  "summary": {
+    "zh": "ZipZipPipe 的橘发、花饰版本，按 Claude 模型家族记档。"
+  }
+}

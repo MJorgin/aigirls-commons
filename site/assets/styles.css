@@ -290,22 +290,6 @@ img { max-width: 100%; display: block; }
 .section-head h2 { font-family: var(--display); font-size: 26px; font-weight: 600; margin: 0; }
 .section-head p { margin: 0; color: var(--muted); font-size: 13px; }
 
-.wanted-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.wanted-list span {
-  font-size: 13px;
-  color: var(--text-dim);
-  border: 1px dashed var(--line);
-  border-radius: 8px;
-  padding: 6px 12px;
-}
-.wanted-list span:hover { border-color: var(--accent); color: var(--text); }
-
 /* -------------------------------------------------------- detail page */
 
 .detail-hero {
@@ -358,7 +342,6 @@ img { max-width: 100%; display: block; }
 @media (max-width: 860px) {
   .detail-grid { grid-template-columns: 1fr; gap: 32px; }
   .hero { padding: 56px 0 40px; }
-  .wanted-list { gap: 6px; }
 }
 
 .prose { max-width: 46em; }

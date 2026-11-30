@@ -1,0 +1,29 @@
+{
+  "id": "muse-girl",
+  "name": {
+    "zh": "Muse 娘",
+    "en": "Muse Girl"
+  },
+  "aliases": [
+    "Meta AI 娘",
+    "Meta Muse"
+  ],
+  "owner": {
+    "name": "Muse / Meta AI",
+    "company": "Meta"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#5D73A9",
+    "#ACC8ED",
+    "#243453"
+  ],
+  "glyph": "缪",
+  "summary": {
+    "zh": "收录图集中的 Meta AI / Muse 设定板，出处保留作品页署名。"
+  }
+}

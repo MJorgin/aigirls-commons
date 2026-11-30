@@ -1,0 +1,29 @@
+{
+  "id": "glm-fox-girl",
+  "name": {
+    "zh": "智谱 GLM 娘",
+    "en": "GLM Girl"
+  },
+  "aliases": [
+    "阔耳狐娘",
+    "智谱娘"
+  ],
+  "owner": {
+    "name": "GLM",
+    "company": "智谱"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#5E4961",
+    "#C7A2B5",
+    "#292135"
+  ],
+  "glyph": "狐",
+  "summary": {
+    "zh": "图集中采用的阔耳狐娘版本，资料页有三视图、表情和道具参考。"
+  }
+}

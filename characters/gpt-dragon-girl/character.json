@@ -1,0 +1,30 @@
+{
+  "id": "gpt-dragon-girl",
+  "name": {
+    "zh": "GPT 龙娘",
+    "en": "GPT Dragon Girl"
+  },
+  "aliases": [
+    "GPT 娘",
+    "ChatGPT 娘",
+    "白龙娘"
+  ],
+  "owner": {
+    "name": "GPT / ChatGPT",
+    "company": "OpenAI"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#7464A0",
+    "#E3D8F0",
+    "#29243D"
+  ],
+  "glyph": "龙",
+  "summary": {
+    "zh": "白紫龙娘的正常比例与 Q 版设定分别收录，保留每版的原设署名。"
+  }
+}

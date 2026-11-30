@@ -27,14 +27,8 @@
 
 <main>
   <section class="wrap hero">
-    <p class="eyebrow">Community archive · 非官方 · 允许共创</p>
-    <h1>所有 AI 角色的二创，<br><em>收在一处</em>。</h1>
-    <p class="lede">
-      每家模型都有自己的鲸鱼、小螃蟹或者像素小人。它们散在无数个仓库、贴吧和聊天记录里，生成十次就有十个版本。
-    </p>
-    <p class="lede">
-      这里做的事很简单：给每个角色一张设定卡、一份能复现的提示词、一堵社区作品墙——<b>并且把作者的名字写在上面</b>。
-    </p>
+    <h1>AI 形象图鉴</h1>
+    <p class="lede">查模型和 Agent 的人物设定、三视图、提示词与作品出处。</p>
     <div class="stats" id="stats">
       <div class="stat"><b>—</b><span>角色</span></div>
       <div class="stat"><b>—</b><span>设定图</span></div>
@@ -45,9 +39,14 @@
 
   <section class="wrap">
     <div class="controls">
-      <input class="search" id="search" type="search" placeholder="搜角色名、别名、厂商、标签…" autocomplete="off">
-      <div class="chips" id="chips">
-        <button class="chip" data-origin="all" aria-pressed="true">全部</button>
+      <input class="search" id="search" type="search" placeholder="搜角色、厂商或设定版本…" autocomplete="off">
+      <div class="chips" id="categories" role="group" aria-label="角色分类">
+        <button class="chip" data-category="all" aria-pressed="true">全部角色</button>
+        <button class="chip" data-category="model" aria-pressed="false">模型与品牌</button>
+        <button class="chip" data-category="agent-harness" aria-pressed="false">Agent / Harness</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="形象来源">
+        <button class="chip" data-origin="all" aria-pressed="true">全部来源</button>
         <button class="chip" data-origin="community" aria-pressed="false">社区二创</button>
         <button class="chip" data-origin="hybrid" aria-pressed="false">社区与官方</button>
         <button class="chip" data-origin="official" aria-pressed="false">官方</button>
@@ -60,14 +59,12 @@
 
   <section class="wrap wanted">
     <div class="section-head">
-      <h2>还空着的位置</h2>
-      <p>这些角色还没有人认领</p>
+      <h2>参与共创</h2>
     </div>
     <p class="lede" style="font-size:14px;margin-bottom:0">
-      一个条目不需要一次写全，先有设定卡和一条提示词就能开张。认领请
-      <a data-issue="new-character" href="#" style="color:var(--accent)">开一个「新增角色」Issue</a>。
+      可以<a data-doc="WANTED.md" href="#" style="color:var(--accent)">查看待补项目</a>，或
+      <a data-issue="new-character" href="#" style="color:var(--accent)">推荐一个新角色</a>。
     </p>
-    <div class="wanted-list" id="wanted"></div>
   </section>
 </main>
 

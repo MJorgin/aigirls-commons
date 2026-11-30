@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "works": [
+    {
+      "id": "claudia-pet",
+      "title": "Claudia · Claude Code 桌宠",
+      "attribution": "pseudonym",
+      "author": "CrossPet（Claude 娘立绘） / kirito1207（Claudia 项目）",
+      "source": "https://github.com/kirito1207/claudia-pet",
+      "permissionUrl": "https://github.com/kirito1207/claudia-pet#来源与授权",
+      "note": "角色立绘沿用 CrossPet 的 CC BY-NC-SA 4.0 条件。动作素材与程序代码的署名和许可按上游说明逐项查看。"
+    }
+  ]
+}

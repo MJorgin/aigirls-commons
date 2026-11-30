@@ -1,0 +1,29 @@
+{
+  "id": "minimax-hailuo-girl",
+  "name": {
+    "zh": "MiniMax 娘",
+    "en": "MiniMax Girl"
+  },
+  "aliases": [
+    "海螺娘",
+    "海螺 AI"
+  ],
+  "owner": {
+    "name": "MiniMax / 海螺 AI",
+    "company": "MiniMax"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#A95E52",
+    "#F0A891",
+    "#4B292D"
+  ],
+  "glyph": "螺",
+  "summary": {
+    "zh": "图集中的海螺 AI 拟人版本，保留上游出处和设定图。"
+  }
+}

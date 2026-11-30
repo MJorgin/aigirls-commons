@@ -1,0 +1,29 @@
+{
+  "id": "ernie-girl",
+  "name": {
+    "zh": "文心一言娘",
+    "en": "ERNIE Girl"
+  },
+  "aliases": [
+    "ERNIE",
+    "百度文心娘"
+  ],
+  "owner": {
+    "name": "文心一言",
+    "company": "百度"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#5874A0",
+    "#A8C2EF",
+    "#26344F"
+  ],
+  "glyph": "文",
+  "summary": {
+    "zh": "图集中的蓝发轮椅少女版本，三视图和服装细节见上游设定板。"
+  }
+}

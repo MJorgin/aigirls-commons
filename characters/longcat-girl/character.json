@@ -1,0 +1,29 @@
+{
+  "id": "longcat-girl",
+  "name": {
+    "zh": "LongCat 娘",
+    "en": "LongCat Girl"
+  },
+  "aliases": [
+    "美团龙猫",
+    "龙猫娘"
+  ],
+  "owner": {
+    "name": "LongCat",
+    "company": "美团"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#646E81",
+    "#D4BA9D",
+    "#292D39"
+  ],
+  "glyph": "猫",
+  "summary": {
+    "zh": "收录美团 LongCat 的现代外套款，保留上游署名和许可记录。"
+  }
+}

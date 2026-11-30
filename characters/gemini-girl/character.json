@@ -1,0 +1,29 @@
+{
+  "id": "gemini-girl",
+  "name": {
+    "zh": "Gemini 娘",
+    "en": "Gemini Girl"
+  },
+  "aliases": [
+    "双子星娘",
+    "Gemini 猫娘"
+  ],
+  "owner": {
+    "name": "Gemini",
+    "company": "Google"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#7764B1",
+    "#CAB1EF",
+    "#292240"
+  ],
+  "glyph": "星",
+  "summary": {
+    "zh": "四角星与猫耳是这一版的识别特征，设定板含表情与道具分区。"
+  }
+}

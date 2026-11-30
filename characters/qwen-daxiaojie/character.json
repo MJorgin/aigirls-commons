@@ -3,6 +3,7 @@
   "name": { "zh": "千问大小姐", "en": "Qwen" },
   "aliases": ["千问娘", "通义千问娘", "千问", "通义千问"],
   "owner": { "name": "千问", "company": "阿里巴巴" },
+  "category": "model",
   "origin": "hybrid",
   "status": "growing",
   "since": "2026-05",

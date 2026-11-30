@@ -1,0 +1,29 @@
+{
+  "id": "grok-girl",
+  "name": {
+    "zh": "Grok 娘",
+    "en": "Grok Girl"
+  },
+  "aliases": [
+    "金发吸血鬼",
+    "Grok 拟人"
+  ],
+  "owner": {
+    "name": "Grok",
+    "company": "xAI"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#794B55",
+    "#E4BDA1",
+    "#2B2029"
+  ],
+  "glyph": "戈",
+  "summary": {
+    "zh": "图集里的金发吸血鬼造型，收录基础设定和腿环服装变体。"
+  }
+}

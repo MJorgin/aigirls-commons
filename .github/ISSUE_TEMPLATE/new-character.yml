@@ -23,13 +23,22 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: category
+    attributes:
+      label: 这个形象代表什么
+      options:
+        - 模型与品牌
+        - Agent / Harness
+    validations:
+      required: true
+  - type: dropdown
     id: origin
     attributes:
       label: 形象来源
       options:
-        - 社区二创（厂商没有正式承认）
-        - 半官方（官方形象基础上的二创）
-        - 官方（厂商公开的品牌角色）
+        - 社区二创
+        - 社区与官方均参与
+        - 官方发布的设定
     validations:
       required: true
   - type: textarea
@@ -47,7 +56,7 @@ body:
     id: references
     attributes:
       label: 参考链接
-      description: 官方站、上游二创仓库、你认为最权威的几张图。
+      description: 可填作者原帖、设定图或上游仓库。沿用模型娘做工具形象时，请附原设和改动说明。
     validations:
       required: true
   - type: input

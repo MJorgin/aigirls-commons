@@ -8,6 +8,7 @@ const ISSUE = (name) => `https://github.com/${REPO}/issues/new?template=${name}.
 const BLOB = (p) => `https://github.com/${REPO}/blob/main/${p}`
 
 const ORIGIN_LABEL = { community: '社区二创', official: '官方', hybrid: '社区与官方' }
+const CATEGORY_LABEL = { model: '模型与品牌', 'agent-harness': 'Agent / Harness' }
 const STATUS_LABEL = { stub: '待补全', growing: '在长', complete: '较完整' }
 const LICENSE_URLS = {
   'CC0-1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
@@ -16,19 +17,6 @@ const LICENSE_URLS = {
   'CC-BY-NC-SA-4.0': 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
   MIT: 'https://opensource.org/license/mit',
 }
-
-const WANTED = [
-  'ChatGPT · 小海豹？',
-  'Gemini · 四角星',
-  'Claude 娘',
-  'Kimi',
-  'Grok',
-  'GLM 智谱',
-  '豆包 Doubao',
-  '文心一言',
-  'Mistral',
-  'Llama',
-]
 
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -82,22 +70,21 @@ async function initIndex() {
       .join('')
   }
 
-  // 待认领
-  const wanted = document.getElementById('wanted')
-  if (wanted) wanted.innerHTML = WANTED.map((n) => `<span>${esc(n)}</span>`).join('')
-
   // 筛选
+  let category = 'all'
   let origin = 'all'
   let q = ''
 
   const haystack = (c) =>
-    [c.name?.zh, c.name?.en, ...(c.aliases ?? []), c.owner?.name, c.owner?.company, ...(c.tags ?? []), c.summary?.zh]
+    [c.name?.zh, c.name?.en, ...(c.aliases ?? []), c.owner?.name, c.owner?.company, ...(c.tags ?? []), c.summary?.zh,
+      ...(c.sheets ?? []).map((sheet) => sheet.title)]
       .filter(Boolean)
       .join(' ')
       .toLowerCase()
 
   function render() {
     const list = chars.filter((c) => {
+      if (category !== 'all' && c.category !== category) return false
       if (origin !== 'all' && c.origin !== origin) return false
       if (q && !haystack(c).includes(q)) return false
       return true
@@ -116,7 +103,7 @@ async function initIndex() {
         el(`
         <a class="card" href="./character.html?id=${encodeURIComponent(c.id)}">
           <div class="cover" style="${gradientStyle(c.palette)}">
-            <span class="origin">${esc(ORIGIN_LABEL[c.origin] ?? c.origin)}</span>
+            <span class="origin">${esc(CATEGORY_LABEL[c.category] ?? ORIGIN_LABEL[c.origin])}</span>
             <span class="glyph">${esc(c.glyph)}</span>
           </div>
           <div class="card-body">
@@ -148,6 +135,15 @@ async function initIndex() {
     btn.addEventListener('click', () => {
       origin = btn.dataset.origin
       document.querySelectorAll('#chips .chip').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)))
+      render()
+    })
+  })
+
+  const categoryButtons = document.querySelectorAll('#categories .chip')
+  categoryButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      category = btn.dataset.category
+      categoryButtons.forEach((button) => button.setAttribute('aria-pressed', String(button === btn)))
       render()
     })
   })
@@ -190,6 +186,7 @@ async function initCharacter() {
         <p class="alias">${esc((c.aliases ?? []).join(' · ') || c.name.en || '')}</p>
         <div class="detail-meta">
           <span class="pill ${esc(c.status)}">${esc(STATUS_LABEL[c.status] ?? c.status)}</span>
+          ${c.category ? `<span class="pill">${esc(CATEGORY_LABEL[c.category])}</span>` : ''}
           <span class="pill">${esc(ORIGIN_LABEL[c.origin])}</span>
           <span class="pill">${esc(c.owner.name)}</span>
         </div>
@@ -244,7 +241,7 @@ async function initCharacter() {
             <dl class="kv">
               <div class="kv-row"><dt>厂商</dt><dd>${esc(c.owner.company ?? c.owner.name)}</dd></div>
               <div class="kv-row"><dt>来源</dt><dd>${esc(ORIGIN_LABEL[c.origin])}</dd></div>
-              <div class="kv-row"><dt>起始</dt><dd>${esc(c.since)}</dd></div>
+              ${c.since ? `<div class="kv-row"><dt>起始</dt><dd>${esc(c.since)}</dd></div>` : ''}
               <div class="kv-row"><dt>更新</dt><dd>${esc(c.updated)}</dd></div>
               <div class="kv-row"><dt>文档许可</dt><dd>${esc(c.license)}</dd></div>
               <div class="kv-row"><dt>维护</dt><dd>${esc((c.maintainers ?? []).join(' ') || '待认领')}</dd></div>
@@ -321,10 +318,10 @@ function assetCard(a) {
         <b>${esc(title)}</b>
         <span class="${soft ? 'unattributed' : ''}">${esc(credit)}</span>
         <span>${licenseUrl ? `<a href="${esc(licenseUrl)}" rel="noreferrer">${esc(a.license)}</a>${a.license.startsWith('CC-BY-NC') ? ' · 限非商业使用' : ''}` : '再使用许可待确认'}</span>
-        ${a.permissionUrl ? `<span><a href="${esc(a.permissionUrl)}" rel="noreferrer">查看作者授权说明</a></span>` : ''}
+        ${a.permissionUrl ? `<span><a href="${esc(a.permissionUrl)}" rel="noreferrer">查看授权说明</a></span>` : ''}
         ${a.note ? `<p>${esc(a.note)}</p>` : ''}
         <div class="asset-actions">
-          ${a.url && a.url !== source ? `<a href="${esc(a.url)}" rel="noreferrer">查看原图</a>` : ''}
+          ${a.url && a.url !== source ? `<a href="${esc(a.url)}" rel="noreferrer">查看图片</a>` : ''}
           ${source ? `<a href="${esc(source)}" rel="noreferrer">查看出处</a>` : ''}
           ${!soft ? `<button type="button" class="copy" data-copy-credit="${esc(copyCredit)}">复制署名</button>` : ''}
         </div>

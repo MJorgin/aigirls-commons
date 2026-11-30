@@ -1,0 +1,10 @@
+# Grok 娘
+
+图集里的金发吸血鬼造型，收录基础设定和腿环服装变体。
+
+## 设定图
+
+- **Grok 娘 · 金发吸血鬼**。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 [设定板预览](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [上游目录](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI)
+- **Grok 娘 · 腿环服装变体**。上游附录版，另有正面和背面调整的生成记录。 [设定板预览](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E8%85%BF%E7%8E%AF%E9%9C%B2%E8%82%A4%E7%89%88/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [上游目录](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E8%85%BF%E7%8E%AF%E9%9C%B2%E8%82%A4%E7%89%88)
+
+署名和再使用范围见 [逐件记录](./sheet/manifest.json) 与 [上游授权说明](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)。

@@ -6,6 +6,8 @@
 
 Clawd 是与 Claude Code 相关的像素小生物。社区有不少把它画成桌宠的版本，随编码会话的状态做动作。
 
+同一工具的人形二创也可查看 [Claude Code 娘 · Claudia](../claude-code-claudia/README.md)。模型形象见 [Claude 娘](../claude-girl/README.md)。
+
 ## 外观锚点（待核实）
 
 | 锚点 | 状态 |

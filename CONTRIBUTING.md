@@ -36,9 +36,10 @@ cp -r characters/_template characters/<你的角色 id>
 | `name.zh` / `name.en` | 中文名与英文名（没有英文名就填一样的） |
 | `aliases` | 别名数组，帮助搜索 |
 | `owner.name` / `owner.company` | 属于哪个产品、哪家公司 |
+| `category` | 角色代表模型和品牌时填 `model`，代表 Agent 或 Harness 时填 `agent-harness` |
 | `origin` | `community` / `hybrid` / `official` |
 | `status` | `stub` / `growing` / `complete` |
-| `since` / `updated` | `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD` |
+| `since` / `updated` | `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD`。首次出现时间待核时可省略 `since` |
 | `license` | 本站编写的设定卡和提示词的许可，见 LICENSE-ASSETS.md |
 | `palette` | 至少两项 `#rrggbb`，站点用它生成封面渐变 |
 | `glyph` | 一个汉字，做封面主视觉 |
@@ -46,6 +47,11 @@ cp -r characters/_template characters/<你的角色 id>
 | `links` | 官方站与上游资源库 |
 
 完整字段见 `schema/character.schema.json`。
+
+### Agent / Harness 形象的创作
+
+- 工具有同厂自研模型、且已有许可允许改编的模型娘时，可以保留发型、配色和标志性道具，换上工具相关的服装、工牌或配饰。投稿时附原设、作者、许可和改动说明。
+- 没有可沿用的形象时，可以按工具功能做独立设计。AI 生成稿注明使用的模型及提示词。一个模型可以有不同工具版，同一个角色的换装则放在对应档案下。
 
 ### 3. 写设定卡
 

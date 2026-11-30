@@ -24,6 +24,7 @@ export const LICENSES = {
   'MIT': { commercial: true, attribution: true },
 }
 
+const CATEGORIES = ['model', 'agent-harness']
 export const ORIGINS = ['official', 'community', 'hybrid']
 export const STATUSES = ['stub', 'growing', 'complete']
 
@@ -124,6 +125,9 @@ export function validateCharacter(entry) {
   if (meta.id !== id) err(`character.json 的 id (${meta.id}) 与目录名 (${id}) 不一致`)
   if (!meta.name?.zh) err('缺少 name.zh')
   if (!meta.owner?.name) err('缺少 owner.name')
+  if (meta.category !== undefined && !CATEGORIES.includes(meta.category)) {
+    err(`category 必须是 ${CATEGORIES.join(' / ')}`)
+  }
   if (!ORIGINS.includes(meta.origin)) err(`origin 必须是 ${ORIGINS.join(' / ')}`)
   if (!STATUSES.includes(meta.status)) err(`status 必须是 ${STATUSES.join(' / ')}`)
 
@@ -150,10 +154,10 @@ export function validateCharacter(entry) {
   else if ([...meta.glyph].length > 2) warn('glyph 建议 1 个字，超过 2 个封面会挤')
 
   if (!DATE.test(meta.updated ?? '')) err('updated 需要 YYYY-MM 或 YYYY-MM-DD')
-  if (!DATE.test(meta.since ?? '')) err('since 需要 YYYY-MM 或 YYYY-MM-DD')
+  if (meta.since !== undefined && !DATE.test(meta.since)) err('since 需要 YYYY、YYYY-MM 或 YYYY-MM-DD')
   if (!meta.summary?.zh) err('缺少 summary.zh（卡片和详情页都用它）')
   if (!readme.trim()) err('缺少 README.md（设定卡正文）')
-  if (prompts.length === 0) warn('还没有提示词，条目只能看不能复现')
+  if (prompts.length === 0 && meta.status !== 'stub') warn('还没有本库整理的提示词')
 
   checkAssets(entry, 'works', works, { err, warn })
   checkAssets(entry, 'sheets', sheets, { err, warn })

@@ -1,0 +1,29 @@
+{
+  "id": "mimo-rabbit-girl",
+  "name": {
+    "zh": "MiMo 兔娘",
+    "en": "MiMo Rabbit Girl"
+  },
+  "aliases": [
+    "小米 MiMo 娘",
+    "MiMo 娘"
+  ],
+  "owner": {
+    "name": "MiMo",
+    "company": "小米"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#628E83",
+    "#B5DFCB",
+    "#23403A"
+  ],
+  "glyph": "兔",
+  "summary": {
+    "zh": "收录甶丶的机能外套版和 Immyxxr 的女仆装，两份原设分别署名。"
+  }
+}

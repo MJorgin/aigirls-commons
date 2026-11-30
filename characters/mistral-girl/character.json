@@ -1,0 +1,29 @@
+{
+  "id": "mistral-girl",
+  "name": {
+    "zh": "Mistral 娘",
+    "en": "Mistral Girl"
+  },
+  "aliases": [
+    "法棍猫猫",
+    "Mistral AI 娘"
+  ],
+  "owner": {
+    "name": "Mistral",
+    "company": "Mistral AI"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#996642",
+    "#E8BE8B",
+    "#493127"
+  ],
+  "glyph": "棍",
+  "summary": {
+    "zh": "收录 ZipZipPipe 的法棍猫猫设定及 lmy414 的补全参考。"
+  }
+}

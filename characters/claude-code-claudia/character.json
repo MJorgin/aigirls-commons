@@ -1,0 +1,19 @@
+{
+  "id": "claude-code-claudia",
+  "name": { "zh": "Claude Code 娘 · Claudia", "en": "Claudia" },
+  "aliases": ["Claudia 桌宠", "Claude Code 娘", "Claude Code拟人"],
+  "owner": { "name": "Claude Code", "company": "Anthropic" },
+  "category": "agent-harness",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": ["#A86152", "#F1C4A4", "#4D383A"],
+  "glyph": "工",
+  "tags": ["桌宠", "Claude Code", "Claude 娘"],
+  "summary": { "zh": "接入 Claude Code 的社区桌宠。Claudia 沿用 CrossPet 的 Claude 娘形象，根据编码会话状态做动作。" },
+  "links": [
+    { "label": "Claudia 桌宠项目", "url": "https://github.com/kirito1207/claudia-pet" },
+    { "label": "上游 CrossPet 美术许可", "url": "https://github.com/lokicorvus/crosspet/blob/main/characters/LICENSE.md" }
+  ]
+}

@@ -65,6 +65,7 @@ for (const id of ids) {
     name: meta.name,
     aliases: meta.aliases ?? [],
     owner: meta.owner,
+    category: meta.category,
     origin: meta.origin,
     status: meta.status,
     since: meta.since,

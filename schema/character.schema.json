@@ -5,7 +5,7 @@
   "type": "object",
   "required": [
     "id", "name", "owner", "origin", "status",
-    "since", "updated", "license", "palette", "glyph", "summary"
+    "updated", "license", "palette", "glyph", "summary"
   ],
   "additionalProperties": false,
   "properties": {
@@ -38,6 +38,10 @@
         "brandColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
       },
       "additionalProperties": false
+    },
+    "category": {
+      "enum": ["model", "agent-harness"],
+      "description": "形象代表的对象：模型或品牌，或者 Agent、Harness 等 AI 工具。项目原创示例可省略。"
     },
     "origin": {
       "enum": ["community", "hybrid", "official"],
