@@ -223,7 +223,7 @@ async function initCharacter() {
             <h2>设定图<span class="count">${sheets.length}</span></h2>
             ${
               sheets.length
-                ? `<div class="asset-grid">${sheets.map(assetCard).join('')}</div>`
+                ? `<div class="asset-grid sheet-grid">${sheets.map(assetCard).join('')}</div>`
                 : `<div class="empty">还没有设定图。<a href="${ISSUE('artwork')}" rel="noreferrer">投稿一张</a></div>`
             }
           </section>
