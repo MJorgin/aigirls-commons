@@ -77,7 +77,7 @@ if (errors > 0) {
 
 const payload = {
   meta: {
-    generatedAt: new Date().toISOString(),
+    // 不写生成时间：让同一份内容每次 build 出一样的文件，diff 才干净
     total: characters.length,
     counts: {
       sheets: characters.reduce((n, c) => n + c.counts.sheets, 0),
