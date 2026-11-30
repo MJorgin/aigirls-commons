@@ -1,0 +1,67 @@
+name: 分享作品
+description: 投稿梗图、插画、设定图或贴纸
+title: "[作品] "
+labels: ["artwork"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        把图片**直接拖进下方输入框**，等上传完成再提交。不要只留一个聊天分享链接。
+        提交后由维护者整理收录，不会即时出现在站点上。
+  - type: input
+    id: character
+    attributes:
+      label: 属于哪个角色
+      description: 填条目 id 或角色名；不确定就写「新角色」，并改用「新增角色」模板。
+      placeholder: 例如：deepseek-whale-girl
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 作品名称或简短说明
+      placeholder: 例如：今天的鲸鱼娘也在努力省 Token
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 你的名字或账号；如果是他人作品，请填**原作者**。不清楚写「作者未知」。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原始来源
+      description: 原帖链接；原创作品填「本人原创」。
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: handmade
+    attributes:
+      label: 是否为纯人工创作
+      description: 手绘、手写、手工制作的会进「能工智人」专区。
+      options:
+        - 使用了生成式 AI 或 AI 辅助
+        - 纯人工创作
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 这是设定图还是普通作品
+      options:
+        - 普通作品（梗图、插画、表情）
+        - 设定图（多视角、比例、配色，用作一致性基准）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 图片与补充说明
+      description: 直接把图片拖到这里。可附创作过程、想展示的署名、授权范围。
+    validations:
+      required: true

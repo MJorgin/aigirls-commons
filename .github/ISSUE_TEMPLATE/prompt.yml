@@ -1,0 +1,69 @@
+name: 提交提示词
+description: 投一份别人照着敲就能复现的提示词
+title: "[提示词] "
+labels: ["prompt"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        判断标准只有一条：**别人照着你写的敲一遍，能不能出类似的东西**。
+        写清模型和参数，比写得漂亮重要。
+  - type: input
+    id: character
+    attributes:
+      label: 属于哪个角色
+      placeholder: 例如：deepseek-whale-girl
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: 适用模型
+      options:
+        - Flux
+        - SDXL / Stable Diffusion
+        - Midjourney
+        - 即梦 / Seedream
+        - Nano Banana / Gemini Image
+        - GPT Image
+        - 其它
+    validations:
+      required: true
+  - type: textarea
+    id: positive
+    attributes:
+      label: 正向提示词
+      render: text
+      placeholder: 1girl, solo, blue gradient hair, ...
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: 负向提示词
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: params
+    attributes:
+      label: 参数
+      description: 比例、步数、CFG、采样器、种子（如果有）。没有就写「默认」。
+      placeholder: |
+        比例 3:4 · steps 28 · CFG 4.5 · seed 1234567
+    validations:
+      required: true
+  - type: textarea
+    id: samples
+    attributes:
+      label: 效果示例
+      description: 拖一两张用这份提示词生成的结果进来，方便别人判断是否符合预期。
+    validations:
+      required: false
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 你的名字或账号。
+    validations:
+      required: true

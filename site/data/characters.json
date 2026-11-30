@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-30T06:37:15.626Z",
+    "total": 2,
+    "counts": {
+      "sheets": 0,
+      "works": 0,
+      "prompts": 2
+    }
+  },
+  "characters": [
+    {
+      "id": "claude-clawd",
+      "name": {
+        "zh": "Clawd",
+        "en": "Clawd"
+      },
+      "aliases": [
+        "Claude 小螃蟹",
+        "Clawd 桌宠"
+      ],
+      "owner": {
+        "name": "Anthropic",
+        "company": "Anthropic PBC",
+        "url": "https://www.anthropic.com",
+        "brandColor": "#D97757"
+      },
+      "origin": "community",
+      "status": "stub",
+      "since": "2025",
+      "updated": "2026-11-30",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#D97757",
+        "#F3C9B6",
+        "#1A1210"
+      ],
+      "glyph": "爪",
+      "tags": [
+        "像素",
+        "桌宠",
+        "编程",
+        "Claude Code"
+      ],
+      "summary": {
+        "zh": "Claude Code 社区里流传的像素小生物，被大量桌宠项目当成「干活的搭子」。非官方形象。",
+        "en": "A pixel critter circulating in the Claude Code community, widely used as a desktop-pet sidekick. Not an official mascot."
+      },
+      "links": [
+        {
+          "label": "桌宠实现 rullerzhou-afk/clawd-on-desk",
+          "url": "https://github.com/rullerzhou-afk/clawd-on-desk"
+        },
+        {
+          "label": "动画素材 CodeChrisB/MyClawd",
+          "url": "https://github.com/CodeChrisB/MyClawd"
+        },
+        {
+          "label": "官方站点",
+          "url": "https://www.anthropic.com"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 1
+      },
+      "readmeHtml": "<blockquote><p>状态：<code>stub</code> ｜ 来源：社区（非官方）｜ 许可：CC BY 4.0 ⚠️ 本页目前只有最小共识，<strong>外观细节待社区补全</strong>。不确定的地方标了「待核实」，别当成定论。</p></blockquote>\n<h3>身份</h3>\n<p>Claude Code 用户之间自发统一起来的像素小生物，常被做成桌宠，跟着编码会话的状态做动作。它不是 Anthropic 发布的官方吉祥物，而是社区自己认领出来的形象。</p>\n<h3>外观锚点（待核实）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>锚点</th><th>状态</th></tr></thead><tbody><tr><td>像素风、小体型</td><td>社区共识，可放心</td></tr><tr><td>橙色系为主色</td><td>多份素材一致，较可信</td></tr><tr><td>具体部件（钳/触角/尾巴）</td><td><strong>待核实</strong>，不同作者画法不一致</td></tr><tr><td>表情夸张、动作拟人</td><td>社区共识</td></tr></tbody></table></div>\n<blockquote><p>补全方式：给 <code>sheet/</code> 投稿一张标准设定图，或在 Issue 里贴出你认为最权威的参考。</p></blockquote>\n<h3>性格</h3>\n<p>干活时很专注，被围观时有点慌。社区普遍把他当「同组的实习生」：会犯错，但会自己 debug 回来。</p>\n<h3>常见用法</h3>\n<ul><li>桌宠：跟着 agent 状态切换 idle / working / done / error</li><li>终端彩蛋：任务完成时冒一句吐槽</li><li>表情包：报错时的「我已经在查了」</li></ul>\n<h3>创作约定</h3>\n<ul><li>可商用，<strong>需署名</strong>（CC BY 4.0）</li><li>不要把 Anthropic 的 logo 和 Clawd 混为一体，避免暗示官方背书</li><li>像素风与矢量风都收，但同一张图里别混</li></ul>\n<h3>待补充</h3>\n<ul><li class=\"task\"><span class=\"box\">☐</span>标准设定图与配色卡</li><li class=\"task\"><span class=\"box\">☐</span>动作表（idle / typing / thinking / done / error）</li><li class=\"task\"><span class=\"box\">☐</span>基础提示词</li></ul>",
+      "prompts": [
+        {
+          "id": "base",
+          "title": "base",
+          "raw": "# 基础提示词 · Clawd\n\n> ⚠️ 状态 stub：外观锚点尚未收敛，以下只是起手式，用之前先看 `README.md` 的「待核实」项。\n> 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0\n\n## 正向\n\n```\npixel art, 32x32, small critter mascot, orange palette, chunky outline,\nsimple round body, expressive eyes, idle pose, transparent background,\nlimited palette (4 colors), crisp pixels, no anti-aliasing\n```\n\n## 负向\n\n```\nblurry, anti-aliased, high resolution, realistic, detailed shading,\ngradient, glow, text, watermark, human face, nsfw\n```\n\n## 参数建议\n\n| 项 | 建议 |\n| --- | --- |\n| 尺寸 | 32×32 或 48×48，整数缩放 |\n| 调色板 | ≤ 6 色 |\n| 一致性 | 先定一张正面立绘，再以它为参考图生成其它姿态 |\n",
+          "html": "<h2>基础提示词 · Clawd</h2>\n<blockquote><p>⚠️ 状态 stub：外观锚点尚未收敛，以下只是起手式，用之前先看 <code>README.md</code> 的「待核实」项。 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0</p></blockquote>\n<h3>正向</h3>\n<pre><code>pixel art, 32x32, small critter mascot, orange palette, chunky outline,\nsimple round body, expressive eyes, idle pose, transparent background,\nlimited palette (4 colors), crisp pixels, no anti-aliasing</code></pre>\n<h3>负向</h3>\n<pre><code>blurry, anti-aliased, high resolution, realistic, detailed shading,\ngradient, glow, text, watermark, human face, nsfw</code></pre>\n<h3>参数建议</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>项</th><th>建议</th></tr></thead><tbody><tr><td>尺寸</td><td>32×32 或 48×48，整数缩放</td></tr><tr><td>调色板</td><td>≤ 6 色</td></tr><tr><td>一致性</td><td>先定一张正面立绘，再以它为参考图生成其它姿态</td></tr></tbody></table></div>"
+        }
+      ],
+      "works": [],
+      "sheets": []
+    },
+    {
+      "id": "deepseek-whale-girl",
+      "name": {
+        "zh": "鲸鱼娘",
+        "en": "Whale-chan"
+      },
+      "aliases": [
+        "DeepSeek 鲸鱼娘",
+        "深度求索鲸鱼娘",
+        "大肥鱼"
+      ],
+      "owner": {
+        "name": "DeepSeek",
+        "company": "杭州深度求索人工智能基础技术研究有限公司",
+        "url": "https://www.deepseek.com",
+        "brandColor": "#4D6BFE"
+      },
+      "origin": "community",
+      "status": "growing",
+      "since": "2023-11",
+      "updated": "2026-11-30",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#4D6BFE",
+        "#A9C0FF",
+        "#0B1026"
+      ],
+      "glyph": "鲸",
+      "tags": [
+        "鲸",
+        "女仆",
+        "米饭",
+        "推理",
+        "中文社区"
+      ],
+      "summary": {
+        "zh": "DeepSeek 蓝色鲸鱼图标的拟人化二创，中文社区自发长出来的角色，不是官方出品。",
+        "en": "A community-made personification of DeepSeek's blue whale mark. Fan-created, not official."
+      },
+      "links": [
+        {
+          "label": "上游资源库 TreapGoGo/deepseek-whale-girl",
+          "url": "https://github.com/TreapGoGo/deepseek-whale-girl"
+        },
+        {
+          "label": "一致性规范 Neko3000/deepseek-whalechan",
+          "url": "https://github.com/Neko3000/deepseek-whalechan"
+        },
+        {
+          "label": "官方站点",
+          "url": "https://www.deepseek.com"
+        }
+      ],
+      "maintainers": [
+        "@TreapGoGo",
+        "@Neko3000"
+      ],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 1
+      },
+      "readmeHtml": "<blockquote><p>状态：<code>growing</code> ｜ 来源：社区二创（非官方）｜ 许可：CC BY 4.0 本页是社区整理稿，<strong>不是官方设定</strong>。上游更完整的规范见 <a href=\"https://github.com/TreapGoGo/deepseek-whale-girl\" rel=\"noreferrer\">TreapGoGo/deepseek-whale-girl</a> 与 <a href=\"https://github.com/Neko3000/deepseek-whalechan\" rel=\"noreferrer\">Neko3000/deepseek-whalechan</a>。</p></blockquote>\n<h3>身份</h3>\n<p>DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角色。她不属于任何官方设定集，是网友在一次次生成和接梗里逐步收敛出来的形象——所以「没有唯一正确版本」本身就是她的设定之一。</p>\n<h3>外观锚点</h3>\n<p>画的时候只要这几项在，认作鲸鱼娘就不会错：</p>\n<div class=\"table-wrap\"><table><thead><tr><th>锚点</th><th>说明</th></tr></thead><tbody><tr><td>鲸鳍耳</td><td>耳侧是鳍状结构，不是普通兽耳</td></tr><tr><td>蓝白渐变发</td><td>蓝色偏冷，发梢更浅，别做成整头纯蓝</td></tr><tr><td>鲸尾</td><td>腰后或裙摆后方的尾鳍，是识别度最高的一项</td></tr><tr><td>女仆元素</td><td>围裙/发带/袖口，克制使用，不要变成完整女仆装</td></tr><tr><td>呆毛</td><td>一根或两撮，取一即可，别堆</td></tr></tbody></table></div>\n<h3>性格</h3>\n<p>元气、认真、偶尔理直气壮地偷懒。核心是<strong>嘴硬心软</strong>：嘴上嫌麻烦，手上已经把活干完了。</p>\n<h3>常见梗</h3>\n<ul><li><strong>米饭 = 算力</strong>：把白米饭当作算力的实体化，是最通用的梗</li><li><strong>&quot;马上开始&quot;</strong>：永远在准备开工，准备本身就是进度</li><li><strong>待机</strong>：电量告急直接切换省电模式，不装了</li></ul>\n<h3>创作约定</h3>\n<ul><li>可以商用，但<strong>必须署名</strong>（CC BY 4.0），署名格式见 <a href=\"../../LICENSE-ASSETS.md\" rel=\"noreferrer\">LICENSE-ASSETS.md</a></li><li>不要画成性感化、幼态化的方向，社区默认基调是「可爱、清爽、能干活」</li><li>涉及 DeepSeek 商标时只做指代，不要暗示官方背书</li></ul>\n<h3>待补充</h3>\n<ul><li class=\"task\"><span class=\"box\">☐</span>标准设定图（正面/侧面/表情/比例）— 见 <code>sheet/manifest.json</code></li><li class=\"task\"><span class=\"box\">☐</span>多模型提示词（Flux / SDXL / Nano Banana）</li><li class=\"task\"><span class=\"box\">☐</span>社区作品收录</li></ul>",
+      "prompts": [
+        {
+          "id": "base",
+          "title": "base",
+          "raw": "# 基础提示词 · 鲸鱼娘\n\n> 这是社区通用底稿，不是唯一答案。用之前先读一遍 `README.md` 的外观锚点。\n> 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0\n\n## 正向\n\n```\n1girl, solo, blue gradient hair, whale fin ears, small whale tail, maid headband,\nwhite apron, ahoge, bright blue eyes, friendly smile, upper body, clean lineart,\nflat color, soft cel shading, white background, character sheet\n```\n\n## 负向\n\n```\nnsfw, extra fingers, bad anatomy, realistic skin texture, heavy makeup,\nmultiple tails, animal ears (cat/fox), full maid costume, dark background,\ncropped head, watermark, signature, text\n```\n\n## 参数建议\n\n| 项 | 建议 |\n| --- | --- |\n| 比例 | 3:4 竖版（设定图）/ 1:1（头像） |\n| 风格 | 日系平涂或轻赛璐璐；厚涂会丢锚点 |\n| 分辨率 | 短边 ≥ 1024 |\n| 一致性 | 固定种子 + 固定角色 LoRA 或参考图，只换动作 |\n\n## 变体\n\n留空，等社区提交。命名规则：`prompts/<模型>-<风格>.md`，例如 `prompts/flux-flat.md`。\n",
+          "html": "<h2>基础提示词 · 鲸鱼娘</h2>\n<blockquote><p>这是社区通用底稿，不是唯一答案。用之前先读一遍 <code>README.md</code> 的外观锚点。 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0</p></blockquote>\n<h3>正向</h3>\n<pre><code>1girl, solo, blue gradient hair, whale fin ears, small whale tail, maid headband,\nwhite apron, ahoge, bright blue eyes, friendly smile, upper body, clean lineart,\nflat color, soft cel shading, white background, character sheet</code></pre>\n<h3>负向</h3>\n<pre><code>nsfw, extra fingers, bad anatomy, realistic skin texture, heavy makeup,\nmultiple tails, animal ears (cat/fox), full maid costume, dark background,\ncropped head, watermark, signature, text</code></pre>\n<h3>参数建议</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>项</th><th>建议</th></tr></thead><tbody><tr><td>比例</td><td>3:4 竖版（设定图）/ 1:1（头像）</td></tr><tr><td>风格</td><td>日系平涂或轻赛璐璐；厚涂会丢锚点</td></tr><tr><td>分辨率</td><td>短边 ≥ 1024</td></tr><tr><td>一致性</td><td>固定种子 + 固定角色 LoRA 或参考图，只换动作</td></tr></tbody></table></div>\n<h3>变体</h3>\n<p>留空，等社区提交。命名规则：<code>prompts/&lt;模型&gt;-&lt;风格&gt;.md</code>，例如 <code>prompts/flux-flat.md</code>。</p>"
+        }
+      ],
+      "works": [],
+      "sheets": []
+    }
+  ]
+}

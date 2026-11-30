@@ -1,0 +1,29 @@
+{
+  "id": "claude-clawd",
+  "name": { "zh": "Clawd", "en": "Clawd" },
+  "aliases": ["Claude 小螃蟹", "Clawd 桌宠"],
+  "owner": {
+    "name": "Anthropic",
+    "company": "Anthropic PBC",
+    "url": "https://www.anthropic.com",
+    "brandColor": "#D97757"
+  },
+  "origin": "community",
+  "status": "stub",
+  "since": "2025",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": ["#D97757", "#F3C9B6", "#1A1210"],
+  "glyph": "爪",
+  "tags": ["像素", "桌宠", "编程", "Claude Code"],
+  "summary": {
+    "zh": "Claude Code 社区里流传的像素小生物，被大量桌宠项目当成「干活的搭子」。非官方形象。",
+    "en": "A pixel critter circulating in the Claude Code community, widely used as a desktop-pet sidekick. Not an official mascot."
+  },
+  "links": [
+    { "label": "桌宠实现 rullerzhou-afk/clawd-on-desk", "url": "https://github.com/rullerzhou-afk/clawd-on-desk" },
+    { "label": "动画素材 CodeChrisB/MyClawd", "url": "https://github.com/CodeChrisB/MyClawd" },
+    { "label": "官方站点", "url": "https://www.anthropic.com" }
+  ],
+  "maintainers": []
+}

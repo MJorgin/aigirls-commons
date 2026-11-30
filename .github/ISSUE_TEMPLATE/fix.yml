@@ -1,0 +1,38 @@
+name: 纠错或补充
+description: 设定不准、署名错人、链接失效
+title: "[纠错] "
+labels: ["fix"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 哪个条目
+      placeholder: 例如：characters/claude-clawd
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 设定写错了 / 不确定的信息被当成定论
+        - 署名错了或漏了
+        - 链接失效
+        - 图片与描述不符
+        - 条目缺失（应该收录但没有）
+        - 其它
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体问题
+      description: 指出哪一行、哪一句、哪张图。有来源请一并给出。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议怎么改
+    validations:
+      required: false

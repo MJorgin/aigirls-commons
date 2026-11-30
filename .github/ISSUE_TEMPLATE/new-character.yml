@@ -1,0 +1,59 @@
+name: 新增角色
+description: 认领一个还没有条目的 AI 角色
+title: "[新角色] "
+labels: ["new-character"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不需要一次写全。先有身份、外观锚点和一条基础提示词就能开张。
+        **请只在角色确实还没有条目时使用这个模板**，已有条目请走「纠错」。
+  - type: input
+    id: character-name
+    attributes:
+      label: 角色名
+      placeholder: 例如：Kimi 的小月亮
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: 所属产品 / 厂商
+      placeholder: 例如：Kimi · 月之暗面
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: 形象来源
+      options:
+        - 社区二创（厂商没有正式承认）
+        - 半官方（官方形象基础上的二创）
+        - 官方（厂商公开的品牌角色）
+    validations:
+      required: true
+  - type: textarea
+    id: anchors
+    attributes:
+      label: 外观锚点
+      description: 画的时候哪几项必须在？逐条列，认不出的就标「待核实」。
+      placeholder: |
+        - 蓝白渐变发（高可信）
+        - 鲸鳍耳（高可信）
+        - 具体配饰（待核实）
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考链接
+      description: 官方站、上游二创仓库、你认为最权威的几张图。
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 你是谁
+      description: 你的账号名，用于在条目里记录维护者。
+    validations:
+      required: true

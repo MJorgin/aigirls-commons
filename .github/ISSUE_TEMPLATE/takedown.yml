@@ -1,0 +1,52 @@
+name: 权利请求（署名更正 / 下架）
+description: 作者本人或权利人要求更正署名或移除内容
+title: "[权利请求] "
+labels: ["takedown", "priority"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 争议期间我们会**先撤下再讨论**。作者本人要求下架不需要解释理由。
+        > 详细流程见仓库根目录的 TAKEDOWN.md。
+  - type: input
+    id: target
+    attributes:
+      label: 涉及的内容
+      description: 条目 id、图片文件名或页面链接。
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: 你希望怎么处理
+      options:
+        - 下架
+        - 更正署名
+        - 修改描述
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: 你与它的关系
+      options:
+        - 作者本人
+        - 作者授权的代理人
+        - 厂商 / 法务
+        - 其它
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 身份或权利证明
+      description: 原作者后台截图、发布记录、厂商授权，任意一项即可。
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式
+      description: 邮箱或其它可达方式，仅维护者可见。
+    validations:
+      required: true

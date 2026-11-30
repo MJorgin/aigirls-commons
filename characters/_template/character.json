@@ -1,0 +1,27 @@
+{
+  "id": "_template",
+  "name": { "zh": "角色名", "en": "Character Name" },
+  "aliases": [],
+  "owner": {
+    "name": "所属产品",
+    "company": "公司全称",
+    "url": "https://example.com",
+    "brandColor": "#888888"
+  },
+  "origin": "community",
+  "status": "stub",
+  "since": "2026",
+  "updated": "2026-01-01",
+  "license": "CC-BY-4.0",
+  "palette": ["#888888", "#CCCCCC", "#111111"],
+  "glyph": "例",
+  "tags": ["标签一", "标签二"],
+  "summary": {
+    "zh": "一句话说清：谁的形象、谁在二创、是不是官方。",
+    "en": "One line: whose mark, who is making fan work, official or not."
+  },
+  "links": [
+    { "label": "官方站点", "url": "https://example.com" }
+  ],
+  "maintainers": []
+}
