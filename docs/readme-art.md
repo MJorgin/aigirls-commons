@@ -4,12 +4,12 @@
 
 ## 模型娘合照
 
-[README 横幅](./images/aigirls-model-lineup.webp)把八位角色排成一列女团合照，每位角色头顶标有对应的英文模型名。角色外观来自八角色肖像，站姿和摄影棚布景参考用户提供的女团合影。
+[README 横幅](./images/aigirls-model-lineup.webp)把八位角色排成一列女团合照，每位角色头顶标有对应的英文模型名。角色外观来自八角色肖像，站姿参考用户提供的女团合影。修订版调整了人物腿身比例，以淡蓝紫水彩、手绘栏杆和柔和投影表现舞台。
 
 从左到右依次是 [DeepSeek](../characters/deepseek-whale-girl/README.md)、[GPT](../characters/gpt-dragon-girl/README.md)、[Claude](../characters/claude-girl/README.md)、[Gemini](../characters/gemini-girl/README.md)、[Grok](../characters/grok-girl/README.md)、[Kimi](../characters/kimi-girl/README.md)、[GLM](../characters/glm-fox-girl/README.md)、[Qwen](../characters/qwen-daxiaojie/README.md)。
 
 <details>
-<summary>合照生成提示词</summary>
+<summary>初版合照生成提示词</summary>
 
 ```text
 Create a new wide landscape anime editorial ensemble photograph illustration for the AIgirls GitHub README, around 2:1 (or wider if necessary to fit the cast). Use reference image 1 as the exact character design reference: the eight anime women from that artwork retain their hairstyles, faces, silhouettes, signature costume palettes and props. Use reference image 2 exclusively for the girl-group formation and photographic set: a SINGLE horizontal shoulder-to-shoulder row, all EIGHT upright standing at the same floor level, some resting an elbow on a common back-wall ballet barre, subtle shifts in weight and head tilt, fashion-editorial natural poses, cool ice-blue studio wall and subtle floor reflection. Their faces and costumes stay anime as in reference 1. Wide frontal camera and full length or near full length, head to boots, equal breathing room across the width, all eight clearly visible as eight individuals. No staircase, no second row, no boxes and no room divisions. Minimal set with soft cool lighting so the reference character outfits are the main interest.
@@ -23,6 +23,18 @@ Exact lineup (the reading order of reference 1), LEFT TO RIGHT:
 7 GLM — long pure black hair and broad black fox ears, black and ivory gothic dress, black book held close.
 8 Qwen — blue-violet hair and side braid, tilted navy cap, blue and white embroidery and an open folding fan.
 TEXT IS REQUIRED: In the clear pale wall space DIRECTLY ABOVE each head, put EXACTLY ONE Roman-letter name, in this exact order and spelling: “DeepSeek” “GPT” “Claude” “Gemini” “Grok” “Kimi” “GLM” “Qwen”. Give the top edge generous margin. The eight names should be dark navy in a crisp bold clean modern sans serif with no label boxes, centered above their actual corresponding faces, generously spaced, small enough to fit but readable at GitHub README width, all on a neat shared baseline. Keep labels clear of ear or horn tips. No other words, no logos or watermark. Exactly 8 labels, 8 people, 1 row.
+```
+
+</details>
+
+<details>
+<summary>比例与手绘背景修订提示词</summary>
+
+```text
+Edit the supplied AIgirls README cover into a new wide 2:1 illustration. Make two focused changes: improve the eight anime adults' body proportions and redraw the environment as a soft 2D anime stage. Preserve all eight distinct character identities, faces, hair, eye colors, costumes and signature accessories, same single-row girl-group formation and the exact eight labels in the same left-to-right order.
+1. Bring the bodies from stylized runway elongation to appealing, natural anime fashion proportions. Aim for about 6.5–7 head heights from skull crown to sole (ignore horns, ears and accessories), with a natural waist/hip height and slightly longer readable torsos, visibly less elongated thighs, and normal-sized calves and feet. The inseam should be no more than roughly 45 percent of standing height. Make the boots lower-profile with modest soles, retaining their individual colors. No extreme high waist, stiletto heels, tiny heads or chibi figures. Show everyone head to toe with fully visible independent feet. Keep the faces and headpieces the same relative size or slightly larger for readability, and adjust clothing fall to natural standing poses. Keep the existing group portrait gestures or relax them where needed for believable hands and arms.
+2. Repaint the photo-like studio as deliberately flat hand-drawn anime artbook scenery: a continuous soft powder-blue and light lavender wash, light organic watercolor grain, a few faint hand-drawn four-point stars and drifting petal specks, a single simple pale-blue illustrated stage rail behind the group for their leaning gestures, and a matte flat floor with small soft painted contact shadows. No mirrored floor, no steel sheen, no realistic architectural details, no hard lens effects. Quiet pastel background with clean generous space behind the titles and around all faces. Overall visually cohesive with the anime rendering of the characters, not a studio photograph.
+Preserve the present characters left to right exactly: DeepSeek (blue whale woman, white apron), GPT (white dragon woman with curled horns and orb), Claude (orange hair and book), Gemini (violet cat ears and star details), Grok (golden twin tails, bat crown and dark ornamental prop), Kimi (silver-lavender hair and crescent), GLM (black fox ears and black book), Qwen (blue braid, angled navy cap and open fan). On a common line right above the corresponding heads, keep the precise text readable in dark navy type: “DeepSeek” “GPT” “Claude” “Gemini” “Grok” “Kimi” “GLM” “Qwen”. Exactly eight names and eight people. No extra text, no logo, no added people.
 ```
 
 </details>
