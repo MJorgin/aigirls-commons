@@ -19,7 +19,7 @@
 
 1. **给角色一张设定卡** —— 身份、外观锚点、性格、梗，写成别人能照着画的东西
 2. **给一份能复现的提示词** —— 带模型、参数、负向词，不是「你懂的」那种
-3. **给一堵作品墙** —— 社区作品和设定图集中陈列，**每一条都带作者名**
+3. **给一堵作品墙** —— 社区作品和设定图集中陈列，**能确认的作者都写在上面**
 
 ## 预览
 
@@ -43,22 +43,25 @@
 | [Neko3000/deepseek-whalechan](https://github.com/Neko3000/deepseek-whalechan) | 角色规范 + 资产库 | **单个**角色（鲸鱼娘） | 有设定卡与一致性规范，不覆盖其它角色 |
 | [legeling/awesome-codex-pet](https://github.com/legeling/awesome-codex-pet) | 宠物画廊 | Codex 精灵图格式 | 素材 CC BY-NC，**不能商用**；绑死宿主 |
 | [crafter-station/petdex](https://github.com/crafter-station/petdex) | 画廊 + CLI | Codex / Claude / DSH | 同上，面向可安装的桌宠而非设定 |
-| **本项目** | 二创资源库 | **所有 AI 角色** | 多角色、跨厂商、署名是 CI 硬门槛 |
+| **本项目** | 二创资源库 | **所有 AI 角色** | 多角色、跨厂商、署名默认展示、缺了先收后补 |
 
-差异点说人话：**别人做「一个角色的仓库」，我们做「一个角色的目录」**；别人靠自觉署名，我们靠 `validate.mjs` 卡住。
+差异点说人话：**别人做「一个角色的仓库」，我们做「一个角色的目录」**；别人把署名写进规则，我们把它做成页面上的默认动作和一键复制。
 
 ## 快速开始
 
 需要 Node.js 20+，不需要 `npm install`。
 
 ```bash
-node scripts/validate.mjs      # 校验全部条目，有错 exit 1
-node scripts/build.mjs         # 生成 site/data/characters.json
+node scripts/validate.mjs          # 日常校验：只有硬错误才 exit 1
+node scripts/validate.mjs --strict # 发版前自查：把「来源待确认」也当失败
+node scripts/build.mjs             # 生成 site/data/characters.json
 
 # 本地预览（必须走服务器，不要直接双击 HTML）
 python3 -m http.server 4173 --directory site
 # 打开 http://localhost:4173
 ```
+
+换成自己的仓库时，只改 `scripts/lib.mjs` 顶部那一行 `REPO`，重新 build，站点上的 Issue 链接、源码链接、条目里的相对链接会一起跟着变。
 
 ## 目录结构
 
@@ -87,12 +90,25 @@ schema/                 # character.json 的字段说明
 
 `status` 表示条目成熟度：`stub`（只有最小共识）→ `growing`（有设定图和提示词）→ `complete`（设定、提示词、作品都齐）。
 
-## 署名规则（硬性）
+## 署名：默认，不是门槛
 
-- 每条资产（设定图 / 作品）必须有 `author` 和 `source`，缺一项校验就失败
-- 转载写原作者，不是发帖账号；找不到就像实写「作者未知」，页面上也会显示为未署名
-- 不许去水印、不许裁签名
-- 作者要求下架，就下架 —— 见 [TAKEDOWN.md](./TAKEDOWN.md)
+早期版本把「必须有作者名」做成了准入条件，那是把两件事混在一起了：
+
+- **许可义务**：CC BY 要求*使用的人*署名——这是许可规定的，本站不能替作者放弃
+- **入库政策**：本站收不收这张图——这是我们自己定的，可以宽松
+
+所以现在的规则是：**署名是默认动作，不是入场券。**
+
+| `attribution` | 含义 | 页面显示 |
+| --- | --- | --- |
+| `named` | 知道作者 | `© 张三` |
+| `pseudonym` | 只有网名/ID | `© @zhangsan` |
+| `anonymous` | 作者不想被署名 | `未署名 · 作者要求匿名` |
+| `unknown` | 一时查不到 | `来源待确认` |
+
+查不到作者照收，之后补上就行。唯一不放松的是**来源线索**：每张图至少要有原帖链接或投稿 Issue 之一——那不是署名问题，是防止盗用。
+
+不许去水印、不许裁签名、作者要撤就撤（见 [TAKEDOWN.md](./TAKEDOWN.md)）。这三条才是真的硬。
 
 许可细节见 [LICENSE-ASSETS.md](./LICENSE-ASSETS.md)。代码 MIT，形象资产由条目自选、默认 CC BY 4.0。
 

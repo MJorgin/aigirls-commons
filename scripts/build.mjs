@@ -8,6 +8,7 @@
 import { writeFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import {
+  REPO,
   SITE_DATA,
   listCharacters,
   loadCharacter,
@@ -36,6 +37,9 @@ for (const id of ids) {
   for (const w of res.warnings) console.warn(`! ${id}: ${w}`)
 
   const { meta } = entry
+  // 条目 README 里的相对链接按 GitHub 仓库位置解析
+  const base = `https://github.com/${REPO}/blob/main/characters/${id}/`
+  const frame = entry.readme.replace(/^#\s+.*(\r?\n|$)/, '')
   characters.push({
     id,
     name: meta.name,
@@ -58,12 +62,12 @@ for (const id of ids) {
       prompts: entry.prompts.length,
     },
     // 站点顶部已经有大标题，README 里的首个 H1 不重复渲染
-    readmeHtml: renderMarkdown(entry.readme.replace(/^#\s+.*(\r?\n|$)/, '')),
+    readmeHtml: renderMarkdown(frame, { linkBase: base }),
     prompts: entry.prompts.map((p) => ({
       id: p.id,
       title: p.title,
       raw: p.body,
-      html: renderMarkdown(p.body),
+      html: renderMarkdown(p.body, { linkBase: base }),
     })),
     works: entry.works,
     sheets: entry.sheets,
@@ -78,6 +82,7 @@ if (errors > 0) {
 const payload = {
   meta: {
     // 不写生成时间：让同一份内容每次 build 出一样的文件，diff 才干净
+    repo: REPO,
     total: characters.length,
     counts: {
       sheets: characters.reduce((n, c) => n + c.counts.sheets, 0),

@@ -27,15 +27,26 @@ body:
     id: author
     attributes:
       label: 作者
-      description: 你的名字或账号；如果是他人作品，请填**原作者**。不清楚写「作者未知」。
+      description: 你的名字或账号；他人作品请填**原作者**。**不确定可以留空**，我们会标成「来源待确认」，之后补。
     validations:
-      required: true
+      required: false
   - type: input
     id: source
     attributes:
       label: 原始来源
       description: 原帖链接；原创作品填「本人原创」。
       placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: attribution
+    attributes:
+      label: 你希望怎么被署名
+      options:
+        - 用我的名字 / 账号署名
+        - 只写网名或 ID 就行
+        - 不想被署名，请匿名
+        - 我不是作者，作者暂时查不到
     validations:
       required: true
   - type: dropdown

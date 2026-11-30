@@ -370,7 +370,7 @@ img { max-width: 100%; display: block; }
   padding-bottom: 10px;
   border-bottom: 1px solid var(--line-soft);
 }
-.prose h2:first-child { margin-top: 0; }
+#readme > h2:first-child { margin-top: 0; }
 .prose h3 { font-family: var(--display); font-size: 18px; margin: 28px 0 8px; }
 .prose p { margin: 0 0 14px; color: var(--text-dim); }
 .prose strong { color: var(--text); font-weight: 600; }
@@ -573,3 +573,13 @@ img { max-width: 100%; display: block; }
   margin-left: 10px;
   vertical-align: 4px;
 }
+
+.asset-cap .unattributed { color: var(--warn); opacity: 0.85; }
+
+.prose .hint {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 16px 0 0;
+  line-height: 1.7;
+}
+.prose .hint a { color: var(--accent); }

@@ -27,7 +27,7 @@
 <main class="wrap">
   <section class="hero" style="padding-bottom:40px">
     <p class="eyebrow">Contribute · 不会写代码也能投</p>
-    <h1 style="font-size:clamp(30px,4.2vw,48px);max-width:24em">这里的规则只有一条：<em>把名字写对。</em></h1>
+    <h1 style="font-size:clamp(30px,4.2vw,48px);max-width:24em">规则只有一条：<em>别把别人的名字抹掉。</em></h1>
     <p class="lede">
       条目是公共的，作品是你自己的。你可以只投一张图、一条提示词，或者直接把某个角色整个认领下来。
       所有投稿走 Issue，不需要会 Git。
@@ -73,7 +73,7 @@
 ├── prompts/
 │   └── base.md         <span style="color:var(--muted)"># 提示词，可再加 flux-flat.md 等变体</span>
 ├── sheet/
-│   └── manifest.json   <span style="color:var(--muted)"># 设定图清单，每一张都要 author</span>
+│   └── manifest.json   <span style="color:var(--muted)"># 设定图清单：记 author 与来源</span>
 └── gallery/
     └── manifest.json   <span style="color:var(--muted)"># 社区作品清单，同上</span></div>
 
@@ -81,14 +81,15 @@
   </section>
 
   <section class="prose" style="padding:40px 0 0">
-    <h2>署名是硬门槛</h2>
-    <p>这个库存在的理由就是让画的人被记住，所以这几条不会让步：</p>
+    <h2>署名是默认，不是门槛</h2>
+    <p>这个库存在的理由是让画的人被记住。但「没写名字就不准进来」会挡住太多本来该收的图，所以我们把它拆成两件事：</p>
     <ul>
-      <li><strong>每一条资产都必须有 <code>author</code> 和 <code>source</code>。</strong>缺任意一项，<code>node scripts/validate.mjs</code> 会直接报错，merge 不进去。</li>
-      <li><strong>转载要写原作者，不是发帖人。</strong>找不到作者就写「作者未知」——可以收，但页面上会照实显示未署名，而不是把名字留给搬运者。</li>
-      <li><strong>不许去水印、不许裁掉签名。</strong>这类投稿直接关掉。</li>
-      <li><strong>作者要求下架，就下架。</strong>见 <a data-doc="TAKEDOWN.md" href="#" rel="noreferrer">权利人与下架</a>。</li>
+      <li><strong>能确认作者，就写在显眼的位置。</strong>页面有「复制署名」，粘到哪儿都带着名字。</li>
+      <li><strong>查不到作者，照收。</strong>标成「来源待确认」，之后谁指出来就补，不用你先把答案填好。</li>
+      <li><strong>作者不想被署名，就真匿名。</strong>选「作者要求匿名」，页面只显示这一句，不留真名。</li>
+      <li><strong>唯一不放松的是来源线索。</strong>每张图至少要有原帖链接或投稿 Issue——那不是署名问题，是防盗用。</li>
     </ul>
+    <p>真正会让人不悦的只有三件：<strong>去水印、裁签名、把别人的作品写成自己的</strong>。这三条没有商量。</p>
   </section>
 
   <section class="prose" id="license" style="padding:40px 0 0">

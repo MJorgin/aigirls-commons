@@ -1,6 +1,7 @@
 /* AI Mascot Commons — 前端渲染。无框架、无构建。 */
 
-const REPO = 'MJorgin/ai-mascot-commons' // 换仓库时只改这一行
+// 仓库 slug 由 build 写进 data/characters.json；这里是读不到时的兜底
+let REPO = 'MJorgin/ai-mascot-commons'
 const DATA_URL = './data/characters.json'
 
 const ISSUE = (name) => `https://github.com/${REPO}/issues/new?template=${name}.yml`
@@ -55,6 +56,8 @@ async function initIndex() {
     grid.innerHTML = `<p class="loading">读不到 site/data/characters.json。<br>先跑 <code>node scripts/build.mjs</code>，并用本地服务器打开（不要直接双击 HTML）。</p>`
     return
   }
+
+  if (payload.meta?.repo) { REPO = payload.meta.repo; wireStaticLinks() }
 
   const chars = payload.characters ?? []
 
@@ -159,6 +162,8 @@ async function initCharacter() {
     return
   }
 
+  if (payload.meta?.repo) { REPO = payload.meta.repo; wireStaticLinks() }
+
   const c = (payload.characters ?? []).find((x) => x.id === id)
   if (!c) {
     root.innerHTML = `<div class="wrap"><p class="loading">没有这个角色。<a href="./index.html">回图鉴</a></p></div>`
@@ -215,6 +220,9 @@ async function initCharacter() {
                 ? `<div class="asset-grid">${sheets.map(assetCard).join('')}</div>`
                 : `<div class="empty">还没有标准设定图。<a href="${ISSUE('artwork')}" rel="noreferrer">投一张</a>，这张图会成为其他人保持一致性的基准。</div>`
             }
+            <p class="hint">查不到作者也可以先收，标「来源待确认」。知道是谁？<a href="${ISSUE(
+              'fix'
+            )}" rel="noreferrer">说一声就行</a>。</p>
           </section>
 
           <section class="prose">
@@ -224,6 +232,7 @@ async function initCharacter() {
                 ? `<div class="asset-grid">${works.map(assetCard).join('')}</div>`
                 : `<div class="empty">作品墙还是空的。<a href="${ISSUE('artwork')}" rel="noreferrer">投第一张</a>——梗图、插画、贴纸、手绘都收。</div>`
             }
+            <p class="hint">转载作品先写原作者；不知道就直接投，别因为「怕写不全」而不投。</p>
           </section>
         </div>
 
@@ -283,7 +292,17 @@ async function initCharacter() {
   root.querySelector('[data-copy-attribution]')?.addEventListener('click', (e) => copy(attribution, e.target))
 }
 
+const CREDIT = {
+  named: (a) => `© ${a.author}`,
+  pseudonym: (a) => `© ${a.author}`,
+  anonymous: () => '未署名 · 作者要求匿名',
+  unknown: () => '来源待确认',
+}
+
 function assetCard(a) {
+  const mode = a.attribution ?? (a.author ? 'named' : 'unknown')
+  const credit = (CREDIT[mode] ?? CREDIT.unknown)(a)
+  const soft = mode === 'unknown' || mode === 'anonymous'
   const img = a.src
     ? `<img src="${esc(a.src)}" alt="${esc(a.title ?? a.author ?? '作品')}" loading="lazy">`
     : ''
@@ -292,7 +311,7 @@ function assetCard(a) {
       ${img}
       <figcaption class="asset-cap">
         <b>${esc(a.title ?? '未命名')}</b>
-        <span>© ${esc(a.author)}</span>
+        <span class="${soft ? 'unattributed' : ''}">${esc(credit)}</span>
       </figcaption>
     </figure>`
 }

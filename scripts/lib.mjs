@@ -7,6 +7,9 @@ import { existsSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+/** 仓库 slug。换仓库只改这一处；站点会从生成的 JSON 里读它。 */
+export const REPO = 'MJorgin/ai-mascot-commons'
+
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const CHARS_DIR = path.join(ROOT, 'characters')
 export const SITE_DATA = path.join(ROOT, 'site', 'data')
@@ -138,7 +141,7 @@ export function validateCharacter(entry) {
   if (!readme.trim()) err('缺少 README.md（设定卡正文）')
   if (prompts.length === 0) warn('还没有提示词，条目只能看不能复现')
 
-  const assetErrors = checkAssets(entry, 'works', works, { id, err, warn })
+  checkAssets(entry, 'works', works, { id, err, warn })
   checkAssets(entry, 'sheets', sheets, { id, err, warn })
 
   const names = new Set()
@@ -149,9 +152,6 @@ export function validateCharacter(entry) {
     }
   }
 
-  if (assetErrors) {
-    /* 已经逐条记到 errors 里了 */
-  }
 
   return { errors, warnings }
 }
@@ -162,17 +162,28 @@ function checkAssets(entry, kind, list, { id, err, warn }) {
     return false
   }
   const labels = { works: '社区作品', sheets: '设定图' }
+  const MODES = ['named', 'pseudonym', 'anonymous', 'unknown']
+
   list.forEach((item, i) => {
     const where = `${labels[kind]}[${i}]${item.id ? ` (${item.id})` : ''}`
+    const mode = item.attribution ?? (item.author ? 'named' : 'unknown')
 
-    if (!item.author || !String(item.author).trim()) {
-      err(`${where} 缺 author —— 没有作者的资产一律不收`)
-    } else if (/^(未知|作者未知|unknown|n\/a)$/i.test(String(item.author).trim())) {
-      warn(`${where} 作者标为「未知」，可以收，但页面上会显示为未署名`)
+    if (!MODES.includes(mode)) {
+      err(`${where} 的 attribution 只能是 ${MODES.join(' / ')}`)
     }
 
-    if (!item.source || !String(item.source).trim()) {
-      err(`${where} 缺 source（原帖链接或「本人原创」）`)
+    // 只有「声明了要署名」却没名字才算错。查不到作者，不是错。
+    if ((mode === 'named' || mode === 'pseudonym') && !String(item.author ?? '').trim()) {
+      err(`${where} 声明了署名（${mode}），但没有 author`)
+    }
+
+    if (mode === 'unknown') {
+      warn(`${where} 作者还没确认，页面会显示「来源待确认」，之后可以补上`)
+    }
+
+    // 唯一不放松的地方：得有一条来源线索，否则没法判断是不是盗图
+    if (!String(item.source ?? '').trim() && !item.issueUrl) {
+      err(`${where} 没有任何来源线索（原帖链接或投稿 Issue）`)
     }
 
     if (!item.src && !item.url && !item.issueUrl) {
@@ -184,10 +195,6 @@ function checkAssets(entry, kind, list, { id, err, warn }) {
       const abs = path.resolve(entry.dir, kind, item.src)
       if (!existsSync(abs)) err(`${where} 的 src 指向的文件不存在：${item.src}`)
     }
-
-    if (kind === 'sheets' && !item.width && !item.height) {
-      /* 尺寸可后补，不报错 */
-    }
   })
   return true
 }
@@ -197,10 +204,22 @@ function checkAssets(entry, kind, list, { id, err, warn }) {
 const escapeHtml = (s) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-function inline(text) {
+function inline(text, linkBase) {
   let out = escapeHtml(text)
   out = out.replace(/`([^`]+)`/g, '<code>$1</code>')
-  out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" rel="noreferrer">$1</a>')
+  out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
+    let h = href
+    // 条目 README 里的相对链接（../../LICENSE-ASSETS.md 之类）指不到站点，
+    // 直接解析成 GitHub 上的真实地址
+    if (linkBase && !/^(https?:|mailto:|#|\/)/i.test(h)) {
+      try {
+        h = new URL(h, linkBase).href
+      } catch {
+        /* 保持原样 */
+      }
+    }
+    return `<a href="${h}" rel="noreferrer">${label}</a>`
+  })
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   return out
 }
@@ -209,7 +228,8 @@ function inline(text) {
  * 只支持本项目自己用到的子集：标题、段落、无序列表、引用、表格、代码块。
  * 不用第三方库，是为了让「clone 下来就能跑」这件事成立。
  */
-export function renderMarkdown(md) {
+export function renderMarkdown(md, opts = {}) {
+  const linkBase = opts.linkBase
   const lines = md.replace(/\r\n/g, '\n').split('\n')
   const out = []
   let i = 0
@@ -236,7 +256,7 @@ export function renderMarkdown(md) {
     const h = line.match(/^(#{1,4})\s+(.*)$/)
     if (h) {
       const level = Math.min(h[1].length + 1, 6)
-      out.push(`<h${level}>${inline(h[2])}</h${level}>`)
+      out.push(`<h${level}>${inline(h[2], linkBase)}</h${level}>`)
       i++
       continue
     }
@@ -250,9 +270,9 @@ export function renderMarkdown(md) {
       while (i < lines.length && isTableRow(lines[i])) body.push(cells(lines[i++]))
       out.push(
         '<div class="table-wrap"><table><thead><tr>' +
-          head.map((c) => `<th>${inline(c)}</th>`).join('') +
+          head.map((c) => `<th>${inline(c, linkBase)}</th>`).join('') +
           '</tr></thead><tbody>' +
-          body.map((r) => '<tr>' + r.map((c) => `<td>${inline(c)}</td>`).join('') + '</tr>').join('') +
+          body.map((r) => '<tr>' + r.map((c) => `<td>${inline(c, linkBase)}</td>`).join('') + '</tr>').join('') +
           '</tbody></table></div>'
       )
       continue
@@ -281,9 +301,9 @@ export function renderMarkdown(md) {
           items
             .map((t) => {
               const task = t.match(/^\[( |x|X)\]\s+(.*)$/)
-              if (!task) return `<li>${inline(t)}</li>`
+              if (!task) return `<li>${inline(t, linkBase)}</li>`
               const box = task[1].toLowerCase() === 'x' ? '☑' : '☐'
-              return `<li class="task"><span class="box">${box}</span>${inline(task[2])}</li>`
+              return `<li class="task"><span class="box">${box}</span>${inline(task[2], linkBase)}</li>`
             })
             .join('') +
           '</ul>'
@@ -304,7 +324,7 @@ export function renderMarkdown(md) {
     ) {
       buf.push(lines[i++])
     }
-    out.push(`<p>${inline(buf.join(' '))}</p>`)
+    out.push(`<p>${inline(buf.join(' '), linkBase)}</p>`)
   }
 
   return out.join('\n')
