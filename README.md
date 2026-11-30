@@ -1,4 +1,4 @@
-![AIgirls 已收录的 15 位模型娘，分三排站在女团舞台上](./docs/images/aigirls-model-lineup.webp)
+![AIgirls 女团合照：DeepSeek、GPT、Claude、Gemini、Grok、Kimi、GLM、Qwen 一字排开，头顶标有英文名](./docs/images/aigirls-model-lineup.webp)
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 [浏览角色](#角色资料) · [在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [AIgirls Skill](#aigirls-skill) · [参与投稿](./CONTRIBUTING.md)
 
-封面是图鉴中 15 位模型娘的女团合照。 [认角色与生成提示词](./docs/readme-art.md)
+封面是八位模型娘的女团合照。 [角色站位与生成提示词](./docs/readme-art.md#模型娘合照)
 
 </div>
 
