@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIgirls"
+  short_description: "Match model and agent character art, or generate a variant"
+  default_prompt: "用 $aigirls 查找这个模型或 Agent 的拟人形象，需要新图时沿用它的识别特征生成。"

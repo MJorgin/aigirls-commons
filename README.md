@@ -1,10 +1,14 @@
+![AIgirls 已收录的 15 位模型娘，分三排站在女团舞台上](./docs/images/aigirls-model-lineup.webp)
+
 <div align="center">
 
 # AIgirls · AI 拟人共创库
 
 从鲸鱼娘、千问大小姐到 Clawd，这里收录各家 AI 的社区形象。可以查设定图、复制生图提示词，也可以分享自己的版本。
 
-[浏览角色](#角色资料) · [参与投稿](./CONTRIBUTING.md) · [使用与署名](./LICENSE-ASSETS.md)
+[浏览角色](#角色资料) · [在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [AIgirls Skill](#aigirls-skill) · [参与投稿](./CONTRIBUTING.md)
+
+封面是图鉴中 15 位模型娘的女团合照。 [认角色与生成提示词](./docs/readme-art.md)
 
 </div>
 
@@ -15,6 +19,16 @@
 同一个角色可以有不同的画法。这里把各个版本、原出处和能确认的作者记下来，方便大家找到原作，接着创作。
 
 ### 模型与品牌
+
+| DeepSeek | GPT | Claude | Gemini |
+| :---: | :---: | :---: | :---: |
+| [![DeepSeek 鲸鱼娘](./docs/images/portraits/deepseek.webp)](./characters/deepseek-whale-girl/README.md) | [![GPT 龙娘](./docs/images/portraits/gpt.webp)](./characters/gpt-dragon-girl/README.md) | [![Claude 娘](./docs/images/portraits/claude.webp)](./characters/claude-girl/README.md) | [![Gemini 娘](./docs/images/portraits/gemini.webp)](./characters/gemini-girl/README.md) |
+
+| Grok | Kimi | GLM | Qwen |
+| :---: | :---: | :---: | :---: |
+| [![Grok 娘](./docs/images/portraits/grok.webp)](./characters/grok-girl/README.md) | [![Kimi 娘](./docs/images/portraits/kimi.webp)](./characters/kimi-girl/README.md) | [![智谱 GLM 娘](./docs/images/portraits/glm.webp)](./characters/glm-fox-girl/README.md) | [![千问大小姐](./docs/images/portraits/qwen.webp)](./characters/qwen-daxiaojie/README.md) |
+
+点击肖像打开对应档案。 [肖像参考与生成提示词](./docs/readme-art.md#八角色肖像)
 
 已索引 AI 娘设定图集的 20 张主图鉴设定板，以及 Grok 的附录变体。角色页按版本列出预览和制作目录，并保留逐件署名和许可说明。 [上游版本快照](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) · [上游授权说明](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
 
@@ -46,16 +60,30 @@
 
 同厂工具有自研模型、且已有可改编的模型娘时，保留识别特征并增加工具服装或道具；缺少可沿用的形象时，可以独立生成，注明制作方式并保留提示词。 [创作与投稿指南](./CONTRIBUTING.md#agent--harness-形象的创作)
 
-<details>
-<summary>预览原创设定图 · 页页</summary>
+[![同一位蓝发鲸鱼娘的两套衣服，左侧是日常围裙，右侧是蓝白舰长制服](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md)
 
-![页页的正面、侧面和背面设定图](./characters/aigirls-yeye/sheet/turnaround.png)
+鲸鱼娘换装示例。点击查看 DSH 项目中的舰长和编队头像。 [示例提示词](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
-[设定卡](./characters/aigirls-yeye/README.md) · [完整生成提示词](./characters/aigirls-yeye/prompts/turnaround.md)
+### AIgirls 原创 · 页页
 
-</details>
+<a href="./characters/aigirls-yeye/README.md"><img src="./characters/aigirls-yeye/sheet/turnaround.png" width="640" alt="页页的正面、侧面和背面设定图"></a>
+
+[页页设定卡](./characters/aigirls-yeye/README.md) · [完整生成提示词](./characters/aigirls-yeye/prompts/turnaround.md)
 
 每个角色在 `characters/` 里有独立目录。可以通过 GitHub Issue 推荐资源，或用 PR 补充内容。
+
+## AIgirls Skill
+
+在 Codex 中用 `$skill-installer` 安装 [AIgirls Skill](./skills/aigirls/SKILL.md)。告诉安装器使用仓库 `MJorgin/aigirls-commons`、目录 `skills/aigirls`。安装后用 `$aigirls`，也可以直接描述你需要的模型娘或工具头像。
+
+例如「用 `$aigirls` 给 Claude Code 找一版能用的头像」会找到 Claudia、Clawd 和 DSH 编队版本，按用途核对图片来源与许可。「用 `$aigirls` 给 Qwen Code 设计一套新制服」会匹配工具形象，并提供千问大小姐作为相关模型参考。
+
+也可以在仓库根目录直接运行匹配器，需要 Node.js 20+。
+
+```bash
+node skills/aigirls/scripts/match.mjs "Qwen3.5"
+node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+```
 
 ## GitHub 上的公开资源库
 
@@ -104,6 +132,7 @@ scripts/
 └── build.mjs           # 生成站点数据
 site/                   # 由仓库资料生成的 GitHub Pages 浏览界面
 schema/                 # character.json 的字段说明
+skills/aigirls/          # 可安装的形象匹配与生成 Skill
 ```
 
 ## 收录范围
@@ -154,6 +183,7 @@ schema/                 # character.json 的字段说明
 - [x] 多角色目录结构与校验脚本
 - [x] 静态站：图鉴、角色档案、投稿指南
 - [x] 收录 AI 娘设定图集的全部设定板与 Grok 附录
+- [x] AIgirls Skill 自动匹配模型与工具形象
 - [ ] 补充更多 Agent / Harness 角色与已实测的生图提示词（见 [WANTED.md](./WANTED.md)）
 - [ ] 提示词按模型分变体（Flux / SDXL / 即梦 / Nano Banana）
 - [ ] 一致性自检：同一条目多张图的配色偏差报告

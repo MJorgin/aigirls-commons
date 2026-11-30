@@ -1,7 +1,7 @@
 {
   "id": "claude-clawd",
   "name": { "zh": "Clawd", "en": "Clawd" },
-  "aliases": ["Claude 小螃蟹", "Clawd 桌宠"],
+  "aliases": ["Claude 小螃蟹", "Clawd 桌宠", "Claude Code"],
   "owner": {
     "name": "Anthropic",
     "company": "Anthropic PBC",
