@@ -1,0 +1,57 @@
+{
+  "id": "dsh-agent-conductor",
+  "name": {
+    "zh": "大肥鱼指挥官 · 鱼群编队",
+    "en": "DSH Agent Conductor"
+  },
+  "aliases": [
+    "大肥鱼舰长",
+    "鱼群编队",
+    "DSH 指挥家",
+    "DeepSeek Harness",
+    "Codex",
+    "Claude Code",
+    "Claude Code 娘",
+    "TraeCode",
+    "OpenCode",
+    "Gemini CLI",
+    "Cursor CLI",
+    "Kimi CLI",
+    "Qwen Code",
+    "Copilot CLI",
+    "WorkBuddy",
+    "Grok CLI"
+  ],
+  "owner": {
+    "name": "DSH Agent Conductor"
+  },
+  "category": "agent-harness",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#243B56",
+    "#4E81AC",
+    "#F1D3A4"
+  ],
+  "glyph": "航",
+  "tags": [
+    "DeepSeek Harness",
+    "舰长",
+    "工具头像"
+  ],
+  "summary": {
+    "zh": "MJorgin 为 DeepSeek Harness 指挥家插件制作的角色组。一位蓝发鲸鱼舰长带领十一位 CLI 船员，各自的头像用于派遣面板。"
+  },
+  "links": [
+    {
+      "label": "MJorgin 的 DSH 指挥家仓库",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor"
+    },
+    {
+      "label": "指挥官面板截图",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/images/commander-panel.png"
+    }
+  ]
+}

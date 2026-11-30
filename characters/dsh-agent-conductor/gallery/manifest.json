@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "works": [
+    {
+      "id": "dsh-captain",
+      "title": "大肥鱼指挥官 · 舰长立绘",
+      "attribution": "pseudonym",
+      "author": "MJorgin",
+      "creationType": "AI 生成",
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/lang/README_ZH.md#认识船员",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/assets/captain.webp",
+      "note": "蓝发鲸鱼少女，穿蓝白舰长制服，用于指挥官面板顶部。"
+    },
+    {
+      "id": "dsh-crew-atlas",
+      "title": "鱼群编队 · CLI 头像图集",
+      "attribution": "pseudonym",
+      "author": "MJorgin",
+      "creationType": "AI 生成",
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/lang/README_ZH.md#认识船员",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/assets/crew-atlas.webp",
+      "note": "依据角色参考图重新生成的十一位 CLI 船员头像。图集第四列底部另有一格鲸鱼图案。"
+    }
+  ]
+}

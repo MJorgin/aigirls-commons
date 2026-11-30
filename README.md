@@ -42,6 +42,7 @@
 | --- | --- |
 | [Claude Code · Clawd](./characters/claude-clawd/README.md) | 像素工具形象 · [基础提示词](./characters/claude-clawd/prompts/base.md) |
 | [Claude Code 娘 · Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 的 Claude 娘立绘，加入编程会话相关动作的桌宠 |
+| [大肥鱼指挥官 · 鱼群编队](./characters/dsh-agent-conductor/README.md) | MJorgin 为 DSH 指挥家制作的鲸鱼舰长与 11 位 CLI 船员头像 |
 
 同厂工具有自研模型、且已有可改编的模型娘时，保留识别特征并增加工具服装或道具；缺少可沿用的形象时，可以独立生成，注明制作方式并保留提示词。 [创作与投稿指南](./CONTRIBUTING.md#agent--harness-形象的创作)
 
