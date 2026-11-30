@@ -17,8 +17,8 @@
   "glyph": "爪",
   "tags": ["像素", "桌宠", "编程", "Claude Code"],
   "summary": {
-    "zh": "Claude Code 社区里流传的像素小生物，被大量桌宠项目当成「干活的搭子」。非官方形象。",
-    "en": "A pixel critter circulating in the Claude Code community, widely used as a desktop-pet sidekick. Not an official mascot."
+    "zh": "与 Claude Code 相关的像素小生物。这里收录社区创作的桌宠等版本。",
+    "en": "A pixel critter associated with Claude Code. This entry covers community-made desktop pets and other fan versions."
   },
   "links": [
     { "label": "桌宠实现 rullerzhou-afk/clawd-on-desk", "url": "https://github.com/rullerzhou-afk/clawd-on-desk" },

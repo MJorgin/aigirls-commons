@@ -2,5 +2,22 @@
   "version": 1,
   "updated": "2026-11-30",
   "note": "设定图（reference sheet）。提交方式见 CONTRIBUTING.md。",
-  "sheets": []
+  "sheets": [
+    {
+      "id": "treapgogo-chibi-turnaround",
+      "title": "Q 版大肥鱼三视图",
+      "attribution": "unknown",
+      "source": "https://treapgogo.github.io/deepseek-whale-girl/",
+      "url": "https://treapgogo.github.io/deepseek-whale-girl/assets/dafeiyu-chibi-character-sheet.png",
+      "note": "TreapGoGo 的站点提供参考图和配套提示词。"
+    },
+    {
+      "id": "treapgogo-mature-turnaround",
+      "title": "成熟比例鲸鱼娘三视图",
+      "attribution": "unknown",
+      "source": "https://treapgogo.github.io/deepseek-whale-girl/",
+      "url": "https://treapgogo.github.io/deepseek-whale-girl/assets/dafeiyu-mature-character-sheet.png",
+      "note": "TreapGoGo 的站点提供参考图和配套提示词。"
+    }
+  ]
 }

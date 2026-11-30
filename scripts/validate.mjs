@@ -3,11 +3,10 @@
  * 校验全部角色条目。
  *
  *   node scripts/validate.mjs            # 日常校验：只有硬错误才算失败
- *   node scripts/validate.mjs --strict   # 发版前自查：把「待补署名」也当失败
+ *   node scripts/validate.mjs --strict   # 自查：待补也使检查失败
  *   node scripts/validate.mjs --all      # 连 _template 一起校验
  *
- * 设计前提：查不到作者是常态，不是错误。真正拦人的只有三条——
- * 没有来源线索、本地图片不存在、条目的字段自相矛盾。
+ * 作者待确认会提示。图片展示所需的来源、许可和文件由构建前校验。
  */
 import { listCharacters, loadCharacter, validateCharacter } from './lib.mjs'
 
@@ -50,10 +49,10 @@ if (strict) {
 }
 
 if (hardFail > 0) {
-  console.error(strict ? '\nstrict 未通过。发版前把「待补」也补掉再提交。' : '\n校验未通过。')
+  console.error(strict ? '\nstrict 未通过，请查看上面的错误或待补项。' : '\n校验未通过。')
   process.exit(1)
 }
 
 if (!strict && warnings > 0) {
-  console.log('\n可以照常提交。页面会把待补项标成「来源待确认」，不会拦收录。')
+  console.log('\n可以照常提交。待补项可在后续更新中补齐。')
 }

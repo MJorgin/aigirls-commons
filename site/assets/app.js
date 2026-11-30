@@ -1,19 +1,26 @@
-/* AI Mascot Commons — 前端渲染。无框架、无构建。 */
+/* AIgirls 前端渲染。 */
 
 // 仓库 slug 由 build 写进 data/characters.json；这里是读不到时的兜底
-let REPO = 'MJorgin/ai-mascot-commons'
+let REPO = 'MJorgin/aigirls-commons'
 const DATA_URL = './data/characters.json'
 
 const ISSUE = (name) => `https://github.com/${REPO}/issues/new?template=${name}.yml`
 const BLOB = (p) => `https://github.com/${REPO}/blob/main/${p}`
 
-const ORIGIN_LABEL = { community: '社区二创', official: '官方', hybrid: '半官方' }
+const ORIGIN_LABEL = { community: '社区二创', official: '官方', hybrid: '社区与官方' }
 const STATUS_LABEL = { stub: '待补全', growing: '在长', complete: '较完整' }
+const LICENSE_URLS = {
+  'CC0-1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC-BY-4.0': 'https://creativecommons.org/licenses/by/4.0/',
+  'CC-BY-SA-4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+  'CC-BY-NC-SA-4.0': 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+  MIT: 'https://opensource.org/license/mit',
+}
 
 const WANTED = [
   'ChatGPT · 小海豹？',
   'Gemini · 四角星',
-  'Qwen 通义千问',
+  'Claude 娘',
   'Kimi',
   'Grok',
   'GLM 智谱',
@@ -117,7 +124,7 @@ async function initIndex() {
               <h3>${esc(c.name.zh)}</h3>
               ${c.name.en && c.name.en !== c.name.zh ? `<span class="en">${esc(c.name.en)}</span>` : ''}
             </div>
-            <div class="card-owner">${esc(c.owner.name)}${c.origin === 'official' ? '' : ' · 非官方'}</div>
+            <div class="card-owner">${esc(c.owner.name)}${c.origin === 'community' ? ' · 非官方' : ''}</div>
             <p class="card-summary">${esc(c.summary?.zh ?? '')}</p>
             <div class="tags">${(c.tags ?? []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
             <div class="card-foot">
@@ -170,7 +177,7 @@ async function initCharacter() {
     return
   }
 
-  const attribution = `${c.name.zh}${c.name.en && c.name.en !== c.name.zh ? `（${c.name.en}）` : ''} · ${ORIGIN_LABEL[c.origin]} · AI Mascot Commons`
+  const citation = `《${c.name.zh}》角色档案 · AIgirls · ${BLOB(`characters/${c.id}/README.md`)}`
 
   const sheets = c.sheets ?? []
   const works = c.works ?? []
@@ -184,7 +191,6 @@ async function initCharacter() {
         <div class="detail-meta">
           <span class="pill ${esc(c.status)}">${esc(STATUS_LABEL[c.status] ?? c.status)}</span>
           <span class="pill">${esc(ORIGIN_LABEL[c.origin])}</span>
-          <span class="pill">${esc(c.license)}</span>
           <span class="pill">${esc(c.owner.name)}</span>
         </div>
       </div>
@@ -218,11 +224,8 @@ async function initCharacter() {
             ${
               sheets.length
                 ? `<div class="asset-grid">${sheets.map(assetCard).join('')}</div>`
-                : `<div class="empty">还没有标准设定图。<a href="${ISSUE('artwork')}" rel="noreferrer">投一张</a>，这张图会成为其他人保持一致性的基准。</div>`
+                : `<div class="empty">还没有设定图。<a href="${ISSUE('artwork')}" rel="noreferrer">投稿一张</a></div>`
             }
-            <p class="hint">查不到作者也可以先收，标「来源待确认」。知道是谁？<a href="${ISSUE(
-              'fix'
-            )}" rel="noreferrer">说一声就行</a>。</p>
           </section>
 
           <section class="prose">
@@ -232,7 +235,6 @@ async function initCharacter() {
                 ? `<div class="asset-grid">${works.map(assetCard).join('')}</div>`
                 : `<div class="empty">作品墙还是空的。<a href="${ISSUE('artwork')}" rel="noreferrer">投第一张</a>——梗图、插画、贴纸、手绘都收。</div>`
             }
-            <p class="hint">转载作品先写原作者；不知道就直接投，别因为「怕写不全」而不投。</p>
           </section>
         </div>
 
@@ -244,17 +246,17 @@ async function initCharacter() {
               <div class="kv-row"><dt>来源</dt><dd>${esc(ORIGIN_LABEL[c.origin])}</dd></div>
               <div class="kv-row"><dt>起始</dt><dd>${esc(c.since)}</dd></div>
               <div class="kv-row"><dt>更新</dt><dd>${esc(c.updated)}</dd></div>
-              <div class="kv-row"><dt>许可</dt><dd>${esc(c.license)}</dd></div>
+              <div class="kv-row"><dt>文档许可</dt><dd>${esc(c.license)}</dd></div>
               <div class="kv-row"><dt>维护</dt><dd>${esc((c.maintainers ?? []).join(' ') || '待认领')}</dd></div>
             </dl>
           </div>
 
           <div class="side-card">
-            <h4>引用时请这么写</h4>
+            <h4>引用这份档案</h4>
             <p style="margin:0 0 10px;font-size:12.5px;color:var(--text-dim);line-height:1.6">${esc(
-              attribution
+              citation
             )}</p>
-            <button class="copy" data-copy-attribution style="margin:0;width:100%">复制署名</button>
+            <button class="copy" data-copy-credit="${esc(citation)}" style="margin:0;width:100%">复制档案引用</button>
           </div>
 
           ${
@@ -289,29 +291,43 @@ async function initCharacter() {
     })
   })
 
-  root.querySelector('[data-copy-attribution]')?.addEventListener('click', (e) => copy(attribution, e.target))
+  root.querySelectorAll('[data-copy-credit]').forEach((btn) => {
+    btn.addEventListener('click', () => copy(btn.dataset.copyCredit, btn))
+  })
 }
 
 const CREDIT = {
-  named: (a) => `© ${a.author}`,
-  pseudonym: (a) => `© ${a.author}`,
+  named: (a) => a.author,
+  pseudonym: (a) => a.author,
   anonymous: () => '未署名 · 作者要求匿名',
-  unknown: () => '来源待确认',
+  unknown: () => '作者待确认',
 }
 
 function assetCard(a) {
-  const mode = a.attribution ?? (a.author ? 'named' : 'unknown')
+  const mode = a.attribution ?? (String(a.author ?? '').trim() ? 'named' : 'unknown')
   const credit = (CREDIT[mode] ?? CREDIT.unknown)(a)
   const soft = mode === 'unknown' || mode === 'anonymous'
+  const source = /^https?:\/\//i.test(a.source) ? a.source : a.issueUrl
+  const licenseUrl = Object.hasOwn(LICENSE_URLS, a.license) ? LICENSE_URLS[a.license] : ''
+  const title = a.title ?? '未命名'
+  const copyCredit = [`《${title}》`, credit, source, a.license, licenseUrl, a.permissionUrl].filter(Boolean).join(' · ')
   const img = a.src
-    ? `<img src="${esc(a.src)}" alt="${esc(a.title ?? a.author ?? '作品')}" loading="lazy">`
+    ? `<img src="${esc(a.src)}" alt="${esc(title)}" loading="lazy">`
     : ''
   return `
     <figure class="asset">
       ${img}
       <figcaption class="asset-cap">
-        <b>${esc(a.title ?? '未命名')}</b>
+        <b>${esc(title)}</b>
         <span class="${soft ? 'unattributed' : ''}">${esc(credit)}</span>
+        <span>${licenseUrl ? `<a href="${esc(licenseUrl)}" rel="noreferrer">${esc(a.license)}</a>${a.license.startsWith('CC-BY-NC') ? ' · 限非商业使用' : ''}` : '再使用许可待确认'}</span>
+        ${a.permissionUrl ? `<span><a href="${esc(a.permissionUrl)}" rel="noreferrer">查看作者授权说明</a></span>` : ''}
+        ${a.note ? `<p>${esc(a.note)}</p>` : ''}
+        <div class="asset-actions">
+          ${a.url && a.url !== source ? `<a href="${esc(a.url)}" rel="noreferrer">查看原图</a>` : ''}
+          ${source ? `<a href="${esc(source)}" rel="noreferrer">查看出处</a>` : ''}
+          ${!soft ? `<button type="button" class="copy" data-copy-credit="${esc(copyCredit)}">复制署名</button>` : ''}
+        </div>
       </figcaption>
     </figure>`
 }

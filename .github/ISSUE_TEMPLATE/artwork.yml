@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        把图片**直接拖进下方输入框**，等上传完成再提交。不要只留一个聊天分享链接。
-        提交后由维护者整理收录，不会即时出现在站点上。
+        欢迎分享自己的作品，也可以推荐原帖。分享自己的图时，可把原图拖进下方输入框。
+        推荐他人的作品时，填原帖链接即可。提交后由维护者整理。
   - type: input
     id: character
     attributes:
@@ -27,7 +27,7 @@ body:
     id: author
     attributes:
       label: 作者
-      description: 你的名字或账号；他人作品请填**原作者**。**不确定可以留空**，我们会标成「来源待确认」，之后补。
+      description: 可填作者希望展示的名字或网名。查不到作者或作者希望匿名时可以留空。
     validations:
       required: false
   - type: input
@@ -41,14 +41,14 @@ body:
   - type: dropdown
     id: attribution
     attributes:
-      label: 你希望怎么被署名
+      label: 署名方式
       options:
-        - 用我的名字 / 账号署名
-        - 只写网名或 ID 就行
-        - 不想被署名，请匿名
-        - 我不是作者，作者暂时查不到
+        - 按作者给出的名字署名
+        - 用作者的网名或 ID
+        - 作者明确希望匿名
+        - 作者暂时查不到
     validations:
-      required: true
+      required: false
   - type: dropdown
     id: handmade
     attributes:
@@ -73,6 +73,6 @@ body:
     id: notes
     attributes:
       label: 图片与补充说明
-      description: 直接把图片拖到这里。可附创作过程、想展示的署名、授权范围。
+      description: 可上传自己的图片，或补充原帖、创作过程与作者公开的授权说明。仅推荐原帖时可以留空。
     validations:
-      required: true
+      required: false

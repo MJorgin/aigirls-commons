@@ -1,7 +1,7 @@
 # 基础提示词 · 鲸鱼娘
 
 > 这是社区通用底稿，不是唯一答案。用之前先读一遍 `README.md` 的外观锚点。
-> 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0
+> 作者：AIgirls 整理 ｜ 许可：CC BY 4.0
 
 ## 正向
 

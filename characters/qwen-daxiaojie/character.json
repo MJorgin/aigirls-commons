@@ -1,0 +1,24 @@
+{
+  "id": "qwen-daxiaojie",
+  "name": { "zh": "千问大小姐", "en": "Qwen" },
+  "aliases": ["千问娘", "通义千问娘", "千问", "通义千问"],
+  "owner": { "name": "千问", "company": "阿里巴巴" },
+  "origin": "hybrid",
+  "status": "growing",
+  "since": "2026-05",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": ["#716FB2", "#B9C9F6", "#20254E"],
+  "glyph": "问",
+  "tags": ["国风", "折扇", "AI 娘", "同人 MV"],
+  "summary": {
+    "zh": "ZipZipPipe 创作的千问拟人形象，标志是蓝紫长发、青花锦囊和折扇。可查原始立绘、Q 版参考和社区补全三视图。",
+    "en": "ZipZipPipe’s fan design for Qwen, with blue-violet hair, a porcelain-patterned pouch, and a folding fan."
+  },
+  "links": [
+    { "label": "ai-girls · 原设立绘与作者原版 Q 版截帧", "url": "https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen" },
+    { "label": "ai-chan-sheets · 社区补全三视图", "url": "https://github.com/lmy414/ai-chan-sheets/blob/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg" },
+    { "label": "千问APP · B 站官号", "url": "https://space.bilibili.com/3546929323575369" },
+    { "label": "前排InFront · 千问大小姐报道", "url": "https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ" }
+  ]
+}

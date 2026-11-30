@@ -3,16 +3,17 @@
  * 只用 Node 内置模块，不需要 npm install。
  */
 import { readdir, readFile } from 'node:fs/promises'
-import { existsSync } from 'node:fs'
+import { existsSync, realpathSync, statSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-/** 仓库 slug。换仓库只改这一处；站点会从生成的 JSON 里读它。 */
-export const REPO = 'MJorgin/ai-mascot-commons'
+/** 仓库 slug，构建时写入站点数据。 */
+export const REPO = 'MJorgin/aigirls-commons'
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const CHARS_DIR = path.join(ROOT, 'characters')
 export const SITE_DATA = path.join(ROOT, 'site', 'data')
+export const ASSET_DIRS = { works: 'gallery', sheets: 'sheet' }
 
 /** 允许的形象资产许可。代码许可固定为 MIT，见 LICENSE。 */
 export const LICENSES = {
@@ -28,6 +29,19 @@ export const STATUSES = ['stub', 'growing', 'complete']
 
 const HEX = /^#[0-9a-fA-F]{6}$/
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/
+
+export function isWebUrl(value) {
+  return typeof value === 'string' && /^https?:\/\/[^\s]+$/i.test(value) && URL.canParse(value)
+}
+
+export function localAssetPath(src) {
+  if (typeof src !== 'string') return null
+  const relative = src.replace(/^\.\//, '')
+  const parts = relative.split('/')
+  return parts.every((part) => part && part !== '.' && part !== '..' && !/[\\:?%#]/.test(part))
+    ? relative
+    : null
+}
 
 /* ------------------------------------------------------------------ 读取 */
 
@@ -92,7 +106,7 @@ export async function loadCharacter(id) {
 
 /**
  * 返回 { errors, warnings }。errors 会让 build 失败。
- * 校验的核心不是字段齐全，而是「每一份资产都能追到一个人」。
+ * 公开条目需要可追溯的来源，展示图片需要逐件记录许可。
  */
 export function validateCharacter(entry) {
   const errors = []
@@ -113,7 +127,7 @@ export function validateCharacter(entry) {
   if (!ORIGINS.includes(meta.origin)) err(`origin 必须是 ${ORIGINS.join(' / ')}`)
   if (!STATUSES.includes(meta.status)) err(`status 必须是 ${STATUSES.join(' / ')}`)
 
-  if (!LICENSES[meta.license]) {
+  if (!Object.hasOwn(LICENSES, meta.license)) {
     err(`license 未收录：${meta.license}，可选 ${Object.keys(LICENSES).join(' / ')}`)
   } else {
     if (meta.license.startsWith('CC-BY-NC')) {
@@ -141,8 +155,8 @@ export function validateCharacter(entry) {
   if (!readme.trim()) err('缺少 README.md（设定卡正文）')
   if (prompts.length === 0) warn('还没有提示词，条目只能看不能复现')
 
-  checkAssets(entry, 'works', works, { id, err, warn })
-  checkAssets(entry, 'sheets', sheets, { id, err, warn })
+  checkAssets(entry, 'works', works, { err, warn })
+  checkAssets(entry, 'sheets', sheets, { err, warn })
 
   const names = new Set()
   for (const w of [...works, ...sheets]) {
@@ -156,7 +170,7 @@ export function validateCharacter(entry) {
   return { errors, warnings }
 }
 
-function checkAssets(entry, kind, list, { id, err, warn }) {
+function checkAssets(entry, kind, list, { err, warn }) {
   if (!Array.isArray(list)) {
     err(`${kind} 必须是数组`)
     return false
@@ -166,34 +180,47 @@ function checkAssets(entry, kind, list, { id, err, warn }) {
 
   list.forEach((item, i) => {
     const where = `${labels[kind]}[${i}]${item.id ? ` (${item.id})` : ''}`
-    const mode = item.attribution ?? (item.author ? 'named' : 'unknown')
+    const author = String(item.author ?? '').trim()
+    const mode = item.attribution ?? (author ? 'named' : 'unknown')
 
     if (!MODES.includes(mode)) {
       err(`${where} 的 attribution 只能是 ${MODES.join(' / ')}`)
     }
 
-    // 只有「声明了要署名」却没名字才算错。查不到作者，不是错。
-    if ((mode === 'named' || mode === 'pseudonym') && !String(item.author ?? '').trim()) {
+    if ((mode === 'named' || mode === 'pseudonym') && !author) {
       err(`${where} 声明了署名（${mode}），但没有 author`)
     }
 
+    if (mode === 'anonymous' && author) {
+      err(`${where} 选择了匿名，请移除公开的 author`)
+    }
+
     if (mode === 'unknown') {
-      warn(`${where} 作者还没确认，页面会显示「来源待确认」，之后可以补上`)
+      warn(`${where} 作者待确认`)
     }
 
-    // 唯一不放松的地方：得有一条来源线索，否则没法判断是不是盗图
-    if (!String(item.source ?? '').trim() && !item.issueUrl) {
-      err(`${where} 没有任何来源线索（原帖链接或投稿 Issue）`)
+    if (!isWebUrl(item.source) && !isWebUrl(item.issueUrl)) {
+      err(`${where} 缺少原帖或投稿 Issue 的网页链接`)
     }
 
-    if (!item.src && !item.url && !item.issueUrl) {
-      err(`${where} 至少要有 src / url / issueUrl 之一`)
+    for (const field of ['source', 'url', 'issueUrl', 'permissionUrl']) {
+      if (field === 'source' && item.source === '本人原创' && isWebUrl(item.issueUrl)) continue
+      if (item[field] && !isWebUrl(item[field])) err(`${where} 的 ${field} 必须是 http(s) 网页链接`)
     }
 
-    // 本地文件必须真的存在，防止 manifest 指向空气
-    if (item.src && !/^https?:/.test(item.src)) {
-      const abs = path.resolve(entry.dir, kind, item.src)
-      if (!existsSync(abs)) err(`${where} 的 src 指向的文件不存在：${item.src}`)
+    const hasLicense = Object.hasOwn(LICENSES, item.license ?? '')
+    if (item.license && !hasLicense) err(`${where} 的作品许可未收录：${item.license}`)
+    if (item.src && !hasLicense && !isWebUrl(item.permissionUrl)) {
+      err(`${where} 展示图片需登记作品许可或作者的展示授权；未确认时可先保留来源链接`)
+    }
+
+    if (item.src && !isWebUrl(item.src)) {
+      const relative = localAssetPath(item.src)
+      const file = relative && path.join(entry.dir, ASSET_DIRS[kind], relative)
+      const assetRoot = path.join(realpathSync(entry.dir), ASSET_DIRS[kind])
+      if (!file || !statSync(file, { throwIfNoEntry: false })?.isFile() || !realpathSync(file).startsWith(`${assetRoot}${path.sep}`)) {
+        err(`${where} 的 src 必须指向 ${ASSET_DIRS[kind]}/ 里的图片：${item.src}`)
+      }
     }
   })
   return true

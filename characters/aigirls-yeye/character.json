@@ -1,0 +1,18 @@
+{
+  "id": "aigirls-yeye",
+  "name": { "zh": "页页", "en": "Yeye" },
+  "aliases": ["AIgirls 档案员"],
+  "owner": { "name": "AIgirls" },
+  "origin": "community",
+  "status": "growing",
+  "since": "2026-11-30",
+  "updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "palette": ["#274245", "#AC4F38", "#F3E8DB"],
+  "glyph": "页",
+  "tags": ["原创", "档案员", "三视图"],
+  "summary": {
+    "zh": "AIgirls 的原创档案员，短发、挎包，手里提一盏小灯。设定图和完整生图提示词可在仓库里查看。",
+    "en": "AIgirls’ original archive assistant with a short bob, a satchel, and a small lantern."
+  }
+}

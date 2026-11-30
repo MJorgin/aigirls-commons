@@ -25,5 +25,5 @@
     { "label": "一致性规范 Neko3000/deepseek-whalechan", "url": "https://github.com/Neko3000/deepseek-whalechan" },
     { "label": "官方站点", "url": "https://www.deepseek.com" }
   ],
-  "maintainers": ["@TreapGoGo", "@Neko3000"]
+  "maintainers": []
 }

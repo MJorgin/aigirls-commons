@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "works": [
+    {
+      "id": "zipzippipe-big-and-little-ai",
+      "title": "《大AI和小AI们》· 原设发布",
+      "attribution": "pseudonym",
+      "author": "ZipZipPipe",
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "note": "九个 AI 的拟人形象。发布页标注未经作者授权禁止转载，其中关于鲸鱼娘的 CC 许可条款仅指该角色。"
+    },
+    {
+      "id": "ko-qwen-help-me",
+      "title": "《千问帮我______??!!》· 同人 MV",
+      "attribution": "pseudonym",
+      "author": "小伙伴Ko",
+      "source": "https://www.bilibili.com/video/BV1uyxc6pEVB/",
+      "note": "2026-10-30 发布，使用 Q 版大小姐。发布页标注未经作者授权禁止转载。"
+    },
+    {
+      "id": "qwen-go-collaboration",
+      "title": "《大小姐驾到〈千问GO〉！》· 官号合作 MV",
+      "attribution": "named",
+      "author": "千问APP（发布） / 小伙伴Ko（视频制作）",
+      "source": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+      "note": "2026-11-25 发布。合作授权据前排InFront 报道，视频、音乐和截帧的再使用按各自条件核对。"
+    }
+  ]
+}

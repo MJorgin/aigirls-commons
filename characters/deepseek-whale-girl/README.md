@@ -1,7 +1,6 @@
 # 鲸鱼娘 · Whale-chan
 
-> 状态：`growing` ｜ 来源：社区二创（非官方）｜ 许可：CC BY 4.0
-> 本页是社区整理稿，**不是官方设定**。上游更完整的规范见 [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) 与 [Neko3000/deepseek-whalechan](https://github.com/Neko3000/deepseek-whalechan)。
+> 本页是非官方社区整理稿。可参照 [TreapGoGo 的设定图与提示词](https://treapgogo.github.io/deepseek-whale-girl/) 和 [Neko3000 的一致性规范](https://github.com/Neko3000/deepseek-whalechan)。
 
 ## 身份
 
@@ -9,7 +8,7 @@ DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角�
 
 ## 外观锚点
 
-画的时候只要这几项在，认作鲸鱼娘就不会错：
+蓝发女仆版本常见的外观特征：
 
 | 锚点 | 说明 |
 | --- | --- |
@@ -31,12 +30,12 @@ DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角�
 
 ## 创作约定
 
-- 可以商用，但**必须署名**（CC BY 4.0），署名格式见 [LICENSE-ASSETS.md](../../LICENSE-ASSETS.md)
+- 本站编写的设定文字和基础提示词按 CC BY 4.0 分享。每件外部作品的许可见作品卡与原帖。
 - 不要画成性感化、幼态化的方向，社区默认基调是「可爱、清爽、能干活」
 - 涉及 DeepSeek 商标时只做指代，不要暗示官方背书
 
 ## 待补充
 
-- [ ] 标准设定图（正面/侧面/表情/比例）— 见 `sheet/manifest.json`
+- [ ] 补充可在本站直接展示的三视图，并记录作者与许可
 - [ ] 多模型提示词（Flux / SDXL / Nano Banana）
-- [ ] 社区作品收录
+- [ ] 补充其他作者版本

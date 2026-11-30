@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "sheets": [
+    {
+      "id": "yeye-turnaround",
+      "title": "页页 · 原创三视图",
+      "attribution": "named",
+      "author": "AIgirls（构想与整理）",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/aigirls-yeye/prompts/turnaround.md",
+      "url": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/aigirls-yeye/sheet/turnaround.png",
+      "src": "./turnaround.png",
+      "license": "CC-BY-4.0",
+      "handmade": false,
+      "creationType": "ImageGen 生成",
+      "note": "AIgirls 原创设定，ImageGen 生成。出处附完整提示词。"
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 | 指出错误 | 纠错 |
 | 要求署名更正或下架 | 权利请求 |
 
-提交后由维护者整理进仓库，不会自动出现在站点上。常见退回原因：只给了聊天分享链接（图片存不下来）、图糊到看不清、内容和角色无关。**没写作者不算退回理由**，标「来源待确认」照样收。
+提交后由维护者整理。有原帖链接就可以推荐第三方作品。作者查不到时，页面会显示「作者待确认」。
 
 ## 方式二：提 PR
 
@@ -38,8 +38,8 @@ cp -r characters/_template characters/<你的角色 id>
 | `owner.name` / `owner.company` | 属于哪个产品、哪家公司 |
 | `origin` | `community` / `hybrid` / `official` |
 | `status` | `stub` / `growing` / `complete` |
-| `since` / `updated` | `YYYY-MM` 或 `YYYY-MM-DD` |
-| `license` | 见 LICENSE-ASSETS.md 的可选值 |
+| `since` / `updated` | `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD` |
+| `license` | 本站编写的设定卡和提示词的许可，见 LICENSE-ASSETS.md |
 | `palette` | 至少两项 `#rrggbb`，站点用它生成封面渐变 |
 | `glyph` | 一个汉字，做封面主视觉 |
 | `summary.zh` | 一句话说清：谁的形象、谁在二创、是不是官方 |
@@ -77,7 +77,7 @@ gallery/manifest.json
       "title": "今天的鲸鱼娘也在努力省 Token",
       "attribution": "named",
       "author": "作者名",
-      "source": "https://原帖链接 或 本人原创",
+      "source": "https://example.org/original-post",
       "src": "./whale-chan-rice.webp",
       "license": "CC-BY-4.0",
       "issueUrl": "https://github.com/.../issues/12",
@@ -87,20 +87,18 @@ gallery/manifest.json
   ]
 }
 
-查不到作者就这样写，不用编一个名字：
+只知道原帖时，可以先收录链接：
 
 ```json
 {
   "id": "whale-chan-unknown",
-  "title": "来源不明的一张",
+  "title": "鲸鱼娘参考图",
   "attribution": "unknown",
-  "source": "https://原帖链接，或填投稿 Issue",
-  "src": "./whale-chan-unknown.webp"
+  "source": "https://example.org/original-post"
 }
 ```
-```
 
-只有三种情况会校验失败：**没有任何来源线索**、**声明了署名却没写名字**、**`src` 指向的文件不存在**。查不到作者只算「待补」，不拦提交。
+可用 `url` 补单独的原图链接。填写 `src` 展示图片时，提供作者明确声明的 `license`，或有明确展示授权的 `permissionUrl`。本地图片放在对应的 `sheet/` 或 `gallery/` 里，构建时会复制到站点。查不到作者只会收到提示。
 
 ### 5. 校验
 
@@ -118,11 +116,9 @@ node scripts/build.mjs
 - 知道作者 → `attribution: "named"`，写名字
 - 只有网名 → `"pseudonym"`
 - 作者不想被署 → `"anonymous"`，**同时把 `author` 留空**，别把真名留在公开 JSON 里
-- 不知道 → `"unknown"`，页面显示「来源待确认」，之后谁指出就补
+- 不知道 → `"unknown"`，页面显示「作者待确认」
 
-不要为了凑数把别人的图写成自己的名字。这是唯一会让人不悦的做法。
-
-许可默认 CC BY 4.0；想限制商用可以改，但要想清楚代价（校验脚本会提醒）。
+本站编写的设定卡与提示词通常按 CC BY 4.0 分享。外部图片按作品登记许可。
 
 ## 内容红线
 

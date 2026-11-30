@@ -1,7 +1,7 @@
 # 基础提示词 · Clawd
 
 > ⚠️ 状态 stub：外观锚点尚未收敛，以下只是起手式，用之前先看 `README.md` 的「待核实」项。
-> 作者：AI Mascot Commons 整理 ｜ 许可：CC BY 4.0
+> 作者：AIgirls 整理 ｜ 许可：CC BY 4.0
 
 ## 正向
 

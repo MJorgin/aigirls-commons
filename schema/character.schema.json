@@ -41,7 +41,7 @@
     },
     "origin": {
       "enum": ["community", "hybrid", "official"],
-      "description": "community=网友自发；hybrid=官方形象基础上的二创；official=官方设定。"
+      "description": "community=社区自发；hybrid=社区与官方均参与形象的传播或创作；official=官方设定。"
     },
     "status": {
       "enum": ["stub", "growing", "complete"],
@@ -58,7 +58,7 @@
     },
     "license": {
       "enum": ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-NC-SA-4.0", "MIT"],
-      "description": "该条目下资产的默认许可。"
+      "description": "本站自行编写的角色卡和提示词的默认许可。图片许可逐件登记。"
     },
     "palette": {
       "type": "array",

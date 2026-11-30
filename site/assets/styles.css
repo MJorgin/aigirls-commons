@@ -491,6 +491,9 @@ img { max-width: 100%; display: block; }
 .asset-cap { padding: 9px 11px; font-size: 12px; color: var(--text-dim); display: flex; flex-direction: column; gap: 2px; }
 .asset-cap b { color: var(--text); font-weight: 500; font-size: 12.5px; }
 .asset-cap span { color: var(--muted); font-size: 11px; font-family: var(--mono); }
+.asset-cap p { margin: 4px 0; }
+.asset-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 4px; }
+.asset-actions .copy { margin: 0; }
 
 .empty {
   border: 1px dashed var(--line);

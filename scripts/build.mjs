@@ -5,11 +5,14 @@
  *
  *   node scripts/build.mjs
  */
-import { writeFile, mkdir } from 'node:fs/promises'
+import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
   REPO,
   SITE_DATA,
+  ASSET_DIRS,
+  isWebUrl,
+  localAssetPath,
   listCharacters,
   loadCharacter,
   validateCharacter,
@@ -23,7 +26,24 @@ if (ids.length === 0) {
 }
 
 const characters = []
+const copies = []
+const siteMedia = path.join(SITE_DATA, 'media')
 let errors = 0
+
+function prepareAssets(entry, kind) {
+  return entry[kind].map((asset) => {
+    if (!asset.src || isWebUrl(asset.src)) return asset
+
+    const relative = localAssetPath(asset.src)
+    const folder = ASSET_DIRS[kind]
+    const publicPath = [entry.id, folder, ...relative.split('/')]
+    copies.push({
+      source: path.join(entry.dir, folder, relative),
+      destination: path.join(siteMedia, ...publicPath),
+    })
+    return { ...asset, src: `./data/media/${publicPath.map(encodeURIComponent).join('/')}` }
+  })
+}
 
 for (const id of ids) {
   const entry = await loadCharacter(id)
@@ -69,8 +89,8 @@ for (const id of ids) {
       raw: p.body,
       html: renderMarkdown(p.body, { linkBase: base }),
     })),
-    works: entry.works,
-    sheets: entry.sheets,
+    works: prepareAssets(entry, 'works'),
+    sheets: prepareAssets(entry, 'sheets'),
   })
 }
 
@@ -94,6 +114,11 @@ const payload = {
 }
 
 await mkdir(SITE_DATA, { recursive: true })
+await rm(siteMedia, { recursive: true, force: true })
+for (const { source, destination } of copies) {
+  await mkdir(path.dirname(destination), { recursive: true })
+  await copyFile(source, destination)
+}
 const out = path.join(SITE_DATA, 'characters.json')
 await writeFile(out, JSON.stringify(payload, null, 2) + '\n', 'utf8')
 
