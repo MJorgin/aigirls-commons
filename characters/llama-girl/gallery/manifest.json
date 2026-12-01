@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "works": [
+    {
+      "id": "zipzippipe-llama-p13",
+      "title": "Llama 娘 · 初始正常比例立绘",
+      "attribution": "pseudonym",
+      "author": "ZipZipPipe",
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p13.jpg",
+      "permissionUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品",
+      "note": "作者合集 P14，由 ai-girls 保留原文件。可查阅作者的分享及再创作说明，标准许可与更具体的再使用条件待确认。"
+    },
+    {
+      "id": "zipzippipe-llama-p14",
+      "title": "Llama 娘 · 作者的另一站姿",
+      "attribution": "pseudonym",
+      "author": "ZipZipPipe",
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p14-variant.jpg",
+      "permissionUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品",
+      "note": "作者合集 P15，由 ai-girls 保留原文件。可查阅作者的分享及再创作说明，标准许可与更具体的再使用条件待确认。"
+    }
+  ]
+}

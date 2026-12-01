@@ -39,4 +39,4 @@ Clawd 是与 Claude Code 相关的像素小生物。社区有不少把它画成�
 
 - [ ] 标准设定图与配色卡
 - [ ] 动作表（idle / typing / thinking / done / error）
-- [ ] 基础提示词
+- [x] [基础提示词](./prompts/base.md)

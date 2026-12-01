@@ -1,0 +1,46 @@
+{
+  "id": "hunyuan-girl",
+  "name": {
+    "zh": "混元娘",
+    "en": "Hunyuan Girl"
+  },
+  "aliases": [
+    "腾讯混元",
+    "腾讯混元娘",
+    "Tencent Hunyuan"
+  ],
+  "owner": {
+    "name": "Hunyuan",
+    "company": "腾讯",
+    "url": "https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#A84145",
+    "#2C2B30",
+    "#F4DCDD"
+  ],
+  "glyph": "混",
+  "tags": [
+    "红围巾",
+    "算盘",
+    "企鹅挂饰"
+  ],
+  "summary": {
+    "zh": "ZipZipPipe 创作的Hunyuan模型家族拟人。识别特征为黑发、红围巾、黑白中式长袍，手持算盘，配企鹅与太极挂饰。"
+  },
+  "links": [
+    {
+      "label": "官方模型资料",
+      "url": "https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large"
+    },
+    {
+      "label": "上游素材档案",
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/README.md"
+    }
+  ]
+}

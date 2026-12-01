@@ -6,7 +6,8 @@
 | --- | --- | --- |
 | DeepSeek 鲸鱼娘 | [已有多套设定参考](./characters/deepseek-whale-girl/README.md) | 补充实测生图提示词 |
 | 千问大小姐 | [已有三视图和提示词草案](./characters/qwen-daxiaojie/README.md) | 实测提示词 |
-| Llama | [上游 AI 娘素材档案](https://github.com/shuaizenge/ai-girls/tree/main/characters/llama) | 对照不同创作者版本 |
+| Llama | [已收录原立绘和作者变体](./characters/llama-girl/README.md) | 补充 Q 版立绘及三视图 |
+| 腾讯混元 | [已收录初始立绘](./characters/hunyuan-girl/README.md) | 补充 Q 版立绘及三视图 |
 | DeepSeek Harness | [已有 DSH 指挥家舰长与编队](./characters/dsh-agent-conductor/README.md) | 补充其他面向 DeepSeek Harness 的形象 |
 | Codex | Agent / Harness | 收集有出处的独立工具形象与服装变体 |
 

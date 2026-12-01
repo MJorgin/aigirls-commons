@@ -1,0 +1,46 @@
+{
+  "id": "llama-girl",
+  "name": {
+    "zh": "Llama 娘",
+    "en": "Llama Girl"
+  },
+  "aliases": [
+    "Meta Llama",
+    "羊驼娘",
+    "Llama娘"
+  ],
+  "owner": {
+    "name": "Llama",
+    "company": "Meta",
+    "url": "https://github.com/meta-llama/llama-models"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#8E83AA",
+    "#D5D8C1",
+    "#F4EEF2"
+  ],
+  "glyph": "羊",
+  "tags": [
+    "白发",
+    "羊驼",
+    "无穷符号"
+  ],
+  "summary": {
+    "zh": "ZipZipPipe 创作的Llama模型家族拟人。识别特征为白发、羊驼耳、宽松白外套和无穷符号，原立绘还有羊驼拖鞋。"
+  },
+  "links": [
+    {
+      "label": "官方模型资料",
+      "url": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "label": "上游素材档案",
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/README.md"
+    }
+  ]
+}

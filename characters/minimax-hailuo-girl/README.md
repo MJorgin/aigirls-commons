@@ -1,6 +1,6 @@
-# MiniMax 娘
+# 海螺 AI 娘
 
-图集中的海螺 AI 拟人版本，保留上游出处和设定图。
+上游将记者造型标作「MiniMax 娘（海螺 AI）」。本站按它所指的海螺 AI 应用品牌收录。MiniMax 的同名视频生成模型有独立的发布资料。 [海螺 AI](https://hailuoai.video/) · [MiniMax 模型发布](https://www.minimax.io/news/minimax-hailuo-23)
 
 ## 设定图
 

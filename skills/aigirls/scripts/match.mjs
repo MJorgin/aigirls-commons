@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util'
 const site = 'https://mjorgin.github.io/aigirls-commons/'
 const repo = 'https://github.com/MJorgin/aigirls-commons'
 const checkoutCatalog = new URL('../../../site/data/characters.json', import.meta.url)
-const categories = ['model', 'agent-harness']
+const categories = ['model', 'product', 'agent-harness']
 const modelBaseIds = new Map([
   ['claude code', 'claude-girl'],
   ['codex', 'gpt-dragon-girl'],
@@ -86,7 +86,7 @@ async function main() {
     allowPositionals: true,
   })
   if (values.help) {
-    console.log('Usage: node match.mjs "model or tool name" [--category model|agent-harness] [--catalog FILE]')
+    console.log('Usage: node match.mjs "model, product, or tool name" [--category model|product|agent-harness] [--catalog FILE]')
     return
   }
 
@@ -104,9 +104,9 @@ async function main() {
     .filter(({ match }) => match)
     .sort((a, b) => order.indexOf(a.match) - order.indexOf(b.match))
     .map(({ character, match }) => ({ match, ...characterInfo(character) }))
-  const base = values.category === 'model'
-    ? null
-    : characters.find(({ id }) => id === modelBaseIds.get(query))
+  const base = !values.category || values.category === 'agent-harness'
+    ? characters.find(({ id }) => id === modelBaseIds.get(query))
+    : null
 
   console.log(JSON.stringify({
     query: requested,

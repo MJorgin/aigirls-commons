@@ -1,6 +1,6 @@
 # Muse 娘
 
-收录图集中的 Meta AI / Muse 设定板，出处保留作品页署名。
+图集把该角色标作「Muse 娘（Meta AI）」。本站按 Meta AI／Muse 品牌收录，作品页未指定 Muse Spark 模型或版本。 [Meta AI 产品和模型](https://ai.meta.com/subscribe)
 
 ## 设定图
 

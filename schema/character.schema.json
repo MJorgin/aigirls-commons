@@ -40,8 +40,8 @@
       "additionalProperties": false
     },
     "category": {
-      "enum": ["model", "agent-harness"],
-      "description": "形象代表的对象：模型或品牌，或者 Agent、Harness 等 AI 工具。项目原创示例可省略。"
+      "enum": ["model", "product", "agent-harness"],
+      "description": "形象代表的对象。model 为模型或模型家族，product 为 AI 应用或产品品牌，agent-harness 为具名 Agent、CLI 或 Harness。项目原创示例可省略。"
     },
     "origin": {
       "enum": ["community", "hybrid", "official"],

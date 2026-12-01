@@ -41,13 +41,42 @@ Preserve the present characters left to right exactly: DeepSeek (blue whale woma
 
 ## 八角色肖像
 
-[README 中的八角色图鉴](../README.md#模型与品牌)用一张八格图生成后，按格导出独立 WebP。生成参考为用户提供的八角色外观图，原设出处可从每张卡片打开。
+[README 中的八角色图鉴](../README.md#模型与模型家族)用一张八格图生成后，按格导出独立 WebP。生成参考为用户提供的八角色外观图，原设出处可从每张卡片打开。
 
 <details>
 <summary>肖像生成提示词</summary>
 
 ```text
 Use case: stylized-concept. Create an illustrated catalog preview with EIGHT anime adult woman portraits in an EXACT four-column by two-row contact sheet of EIGHT equal, perfectly aligned cells. Image reference: supplied screenshot for character order, face/hair/palette/badge/accessory motifs only. Create new illustrations in a shared clean manga style. In each cell independently, one never-repeated character, same head-and-waist editorial framing centered at exactly x=12.5%,37.5%,62.5%,87.5% across row and y=25%,75% for rows. Each card has its complementary pale color (muted blues, plum, peach etc), an understated abstract motif, no internal card border, visual padding on all four edges, and no art crossing any grid division. Divider positions exact 25%, 50%, 75% x; exact 50% y. No margins around contact sheet, no gutters, no text, zero names, labels or logos, no lettering or watermark. This sheet will be sliced exactly into eight rectangle thumbnails. High resolution, landscape 3:2 composition. Top row left to right: DeepSeek (blue hair, blue fins and tail, white apron over navy dress, white hairband); GPT (pure silver-white hair, white curved dragon horns, tiny pale dragon wing accents, layered white and lavender dress with small blue magical orb); Claude (copper-orange long hair, chrysanthemum accent, dark brown book, white Victorian-inspired layered dress with burnt orange and black trim); Gemini (purple luminous cat ears, long electric violet hair, playful dark violet magical outfit and four-point stars). Bottom row left to right: Grok (golden-blond twin tails, black batwing bows and gold crown, crimson-black gothic dress); Kimi (silver-lavender wavy hair, navy moon-print dress, moon and cloud motif); GLM (inky black hair and black broad fox ears, black and ivory dress, hugging a dark book); Qwen (blue violet side braid, tilted navy cap, navy-white embroidery and an open folding fan). Every cell shows a unique distinct face, centered with generous safe margins around face and head accessory.
+```
+
+</details>
+
+## 混元与 Llama 肖像
+
+两张是根据 ZipZipPipe 的设计线索生成的 AIgirls 展示插画。红围巾和算盘对应混元，白发和羊驼耳对应 Llama。作者的初始立绘、Llama 的另一站姿与原帖页码见角色档案。 [混元](../characters/hunyuan-girl/README.md) · [Llama](../characters/llama-girl/README.md)
+
+<details>
+<summary>生成提示词</summary>
+
+```text
+Create a 3:2 landscape anime character catalog illustration for the AIgirls GitHub README. A two-column contact sheet with two independent equal rectangular tiles, exactly 50% vertical division, no dividers or gaps. Each tile depicts one adult female AI fan-personification from head to waist, a chest-height slightly editorial framing in the established modern detailed manga style. Illustrate from these design cues, as new outfits/poses drawn for a catalog; no text, lettering, company logos or watermarks. Left half: Hunyuan, soft black hair, vivid red long scarf, black-and-white Chinese-inspired long gown with crossed collar and modest silhouette, gently holding a small traditional wooden abacus, small penguin-shaped accessory on the scarf, understated ink-wash swirl on dusty rose and ivory behind her. Right half: Llama, pure white fluffy hair, distinct upright alpaca ears, oversized white jacket with cozy cream soft collar, soft violet eyes, tiny abstract infinity-shaped ornament, small alpaca mascot patch in cream wool, playful tender smile against soft sage and cream; blue lavender lining adds contrast. Both faces clearly distinct, silhouettes and props readable at 150-pixel tile width, no crossed boundaries. Top of each tile has breathing room. Restrained pretty ink line work and painted light, pale backdrops and coordinated expressive faces like individual project portrait cards.
+```
+
+</details>
+
+## 应用与品牌肖像
+
+文心一言、海螺 AI 和 Meta AI／Muse 的展示插画参考上游设定板的轮椅与短披肩、海螺与记者装、蓝白机能服与圆眼镜。 [文心一言](../characters/ernie-girl/README.md) · [海螺 AI](../characters/minimax-hailuo-girl/README.md) · [Muse](../characters/muse-girl/README.md)
+
+<details>
+<summary>生成提示词</summary>
+
+```text
+Make ONE 3:2 landscape contact sheet for a community anime character catalog, exactly THREE equal vertical tiles, no gutter and no overlap at 1/3 and 2/3. An independent character per tile with equally scaled faces and same hand-drawn high-quality anime editorial watercolor style. These are new illustrations based on community motifs, not official mascots. No lettering or logos.
+LEFT 1/3, ERNIE Bot persona: cheerful cobalt-blue-haired woman in a white shirtdress and sapphire short cape, with a small hexagonal hair accessory, seated in a clearly visible manual wheelchair, wheel and push rim readable, a book in her lap, powder-blue backdrop.
+CENTER 1/3, Hailuo AI persona: coral-pink short hair, warm coral eyes, white newsboy cap with a pink bow, striped shirt and white-pink reporter's jacket, tan plaid skirt, holding a spiral seashell and an unbranded voice recorder, blush and apricot backdrop.
+RIGHT 1/3, Meta AI / Muse persona: distinct white-and-blue alpaca-eared character wearing fine round glasses, blue turtleneck, blue-white techwear jacket, small infinity-shaped hair clip and smartphone raised for a selfie, periwinkle and light mint backdrop. Keep the pale clean textured backdrop unobtrusive. All three faces clearly distinct, silhouettes and props readable in small README gallery tiles.
 ```
 
 </details>

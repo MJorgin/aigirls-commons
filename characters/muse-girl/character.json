@@ -12,10 +12,10 @@
     "name": "Muse / Meta AI",
     "company": "Meta"
   },
-  "category": "model",
+  "category": "product",
   "origin": "community",
   "status": "stub",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "license": "CC-BY-4.0",
   "palette": [
     "#5D73A9",
@@ -24,6 +24,6 @@
   ],
   "glyph": "缪",
   "summary": {
-    "zh": "收录图集中的 Meta AI / Muse 设定板，出处保留作品页署名。"
+    "zh": "图集中标为 Meta AI／Muse 的产品品牌拟人，保留作品页署名。"
   }
 }

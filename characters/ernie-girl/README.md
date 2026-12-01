@@ -1,6 +1,6 @@
 # 文心一言娘
 
-图集中的蓝发轮椅少女版本，三视图和服装细节见上游设定板。
+图集里的蓝发轮椅少女对应百度文心一言（ERNIE Bot）应用。档案按应用收录，百度 ERNIE 模型系列的资料见官方目录。 [文心一言](https://agents.baidu.com/docs/develop/model/ERNIE_bot_introduce/) · [ERNIE 模型](https://github.com/PaddlePaddle/ERNIE)
 
 ## 设定图
 

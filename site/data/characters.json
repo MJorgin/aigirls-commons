@@ -1,10 +1,10 @@
 {
   "meta": {
     "repo": "MJorgin/aigirls-commons",
-    "total": 19,
+    "total": 21,
     "counts": {
       "sheets": 24,
-      "works": 7,
+      "works": 10,
       "prompts": 4
     }
   },
@@ -133,7 +133,7 @@
         "works": 0,
         "prompts": 1
       },
-      "readmeHtml": "<blockquote><p>本页记录 Clawd 的非官方二创。原型的来源与外观细节待补证。</p></blockquote>\n<h3>身份</h3>\n<p>Clawd 是与 Claude Code 相关的像素小生物。社区有不少把它画成桌宠的版本，随编码会话的状态做动作。</p>\n<p>同一工具的人形二创也可查看 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/claude-code-claudia/README.md\" rel=\"noreferrer\">Claude Code 娘 · Claudia</a>。模型形象见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/claude-girl/README.md\" rel=\"noreferrer\">Claude 娘</a>。</p>\n<h3>外观锚点（待核实）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>锚点</th><th>状态</th></tr></thead><tbody><tr><td>像素风、小体型</td><td>社区共识，可放心</td></tr><tr><td>橙色系为主色</td><td>多份素材一致，较可信</td></tr><tr><td>具体部件（钳/触角/尾巴）</td><td><strong>待核实</strong>，不同作者画法不一致</td></tr><tr><td>表情夸张、动作拟人</td><td>社区共识</td></tr></tbody></table></div>\n<blockquote><p>补全方式：给 <code>sheet/</code> 投稿一张标准设定图，或在 Issue 里贴出你认为最权威的参考。</p></blockquote>\n<h3>性格</h3>\n<p>干活时很专注，被围观时有点慌。社区普遍把他当「同组的实习生」：会犯错，但会自己 debug 回来。</p>\n<h3>常见用法</h3>\n<ul><li>桌宠：跟着 agent 状态切换 idle / working / done / error</li><li>终端彩蛋：任务完成时冒一句吐槽</li><li>表情包：报错时的「我已经在查了」</li></ul>\n<h3>创作约定</h3>\n<ul><li>本站编写的设定文字和基础提示词按 CC BY 4.0 分享。桌宠和其他外部素材以各自来源的使用条件为准。</li><li>不要把 Anthropic 的 logo 和 Clawd 混为一体，避免暗示官方背书</li><li>像素风与矢量风都收，但同一张图里别混</li></ul>\n<h3>待补充</h3>\n<ul><li class=\"task\"><span class=\"box\">☐</span>标准设定图与配色卡</li><li class=\"task\"><span class=\"box\">☐</span>动作表（idle / typing / thinking / done / error）</li><li class=\"task\"><span class=\"box\">☐</span>基础提示词</li></ul>",
+      "readmeHtml": "<blockquote><p>本页记录 Clawd 的非官方二创。原型的来源与外观细节待补证。</p></blockquote>\n<h3>身份</h3>\n<p>Clawd 是与 Claude Code 相关的像素小生物。社区有不少把它画成桌宠的版本，随编码会话的状态做动作。</p>\n<p>同一工具的人形二创也可查看 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/claude-code-claudia/README.md\" rel=\"noreferrer\">Claude Code 娘 · Claudia</a>。模型形象见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/claude-girl/README.md\" rel=\"noreferrer\">Claude 娘</a>。</p>\n<h3>外观锚点（待核实）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>锚点</th><th>状态</th></tr></thead><tbody><tr><td>像素风、小体型</td><td>社区共识，可放心</td></tr><tr><td>橙色系为主色</td><td>多份素材一致，较可信</td></tr><tr><td>具体部件（钳/触角/尾巴）</td><td><strong>待核实</strong>，不同作者画法不一致</td></tr><tr><td>表情夸张、动作拟人</td><td>社区共识</td></tr></tbody></table></div>\n<blockquote><p>补全方式：给 <code>sheet/</code> 投稿一张标准设定图，或在 Issue 里贴出你认为最权威的参考。</p></blockquote>\n<h3>性格</h3>\n<p>干活时很专注，被围观时有点慌。社区普遍把他当「同组的实习生」：会犯错，但会自己 debug 回来。</p>\n<h3>常见用法</h3>\n<ul><li>桌宠：跟着 agent 状态切换 idle / working / done / error</li><li>终端彩蛋：任务完成时冒一句吐槽</li><li>表情包：报错时的「我已经在查了」</li></ul>\n<h3>创作约定</h3>\n<ul><li>本站编写的设定文字和基础提示词按 CC BY 4.0 分享。桌宠和其他外部素材以各自来源的使用条件为准。</li><li>不要把 Anthropic 的 logo 和 Clawd 混为一体，避免暗示官方背书</li><li>像素风与矢量风都收，但同一张图里别混</li></ul>\n<h3>待补充</h3>\n<ul><li class=\"task\"><span class=\"box\">☐</span>标准设定图与配色卡</li><li class=\"task\"><span class=\"box\">☐</span>动作表（idle / typing / thinking / done / error）</li><li class=\"task\"><span class=\"box\">☑</span><a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/claude-clawd/prompts/base.md\" rel=\"noreferrer\">基础提示词</a></li></ul>",
       "prompts": [
         {
           "id": "base",
@@ -493,20 +493,20 @@
       "id": "ernie-girl",
       "name": {
         "zh": "文心一言娘",
-        "en": "ERNIE Girl"
+        "en": "ERNIE Bot Girl"
       },
       "aliases": [
-        "ERNIE",
+        "ERNIE Bot",
         "百度文心娘"
       ],
       "owner": {
         "name": "文心一言",
         "company": "百度"
       },
-      "category": "model",
+      "category": "product",
       "origin": "community",
       "status": "stub",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "license": "CC-BY-4.0",
       "palette": [
         "#5874A0",
@@ -516,7 +516,7 @@
       "glyph": "文",
       "tags": [],
       "summary": {
-        "zh": "图集中的蓝发轮椅少女版本，三视图和服装细节见上游设定板。"
+        "zh": "百度文心一言（ERNIE Bot）应用的社区拟人，采用蓝发轮椅造型。"
       },
       "links": [],
       "maintainers": [],
@@ -525,7 +525,7 @@
         "works": 0,
         "prompts": 0
       },
-      "readmeHtml": "<p>图集中的蓝发轮椅少女版本，三视图和服装细节见上游设定板。</p>\n<h3>设定图</h3>\n<ul><li><strong>文心一言娘 · 蓝发轮椅少女</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/ernie-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
+      "readmeHtml": "<p>图集里的蓝发轮椅少女对应百度文心一言（ERNIE Bot）应用。档案按应用收录，百度 ERNIE 模型系列的资料见官方目录。 <a href=\"https://agents.baidu.com/docs/develop/model/ERNIE_bot_introduce/\" rel=\"noreferrer\">文心一言</a> · <a href=\"https://github.com/PaddlePaddle/ERNIE\" rel=\"noreferrer\">ERNIE 模型</a></p>\n<h3>设定图</h3>\n<ul><li><strong>文心一言娘 · 蓝发轮椅少女</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/ernie-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
       "prompts": [],
       "works": [],
       "sheets": [
@@ -771,6 +771,73 @@
       ]
     },
     {
+      "id": "hunyuan-girl",
+      "name": {
+        "zh": "混元娘",
+        "en": "Hunyuan Girl"
+      },
+      "aliases": [
+        "腾讯混元",
+        "腾讯混元娘",
+        "Tencent Hunyuan"
+      ],
+      "owner": {
+        "name": "Hunyuan",
+        "company": "腾讯",
+        "url": "https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#A84145",
+        "#2C2B30",
+        "#F4DCDD"
+      ],
+      "glyph": "混",
+      "tags": [
+        "红围巾",
+        "算盘",
+        "企鹅挂饰"
+      ],
+      "summary": {
+        "zh": "ZipZipPipe 创作的Hunyuan模型家族拟人。识别特征为黑发、红围巾、黑白中式长袍，手持算盘，配企鹅与太极挂饰。"
+      },
+      "links": [
+        {
+          "label": "官方模型资料",
+          "url": "https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large"
+        },
+        {
+          "label": "上游素材档案",
+          "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/README.md"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 1,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>ZipZipPipe 为腾讯混元模型家族绘制的社区形象。识别特征是黑发、红围巾、黑白中式长袍，手持算盘，配企鹅与太极挂饰。 <a href=\"https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large\" rel=\"noreferrer\">官方模型资料</a></p>\n<p><a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/docs/images/portraits/hunyuan.webp\" rel=\"noreferrer\">AIgirls 展示插画</a>根据社区设计线索生成。下表列出作者的原作及上游归档。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>版本</th><th>原帖位置</th><th>文件</th></tr></thead><tbody><tr><td>初始正常比例立绘</td><td><a href=\"https://www.pixiv.net/artworks/150718881\" rel=\"noreferrer\">Pixiv P4</a></td><td><a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/adult/zipzippipe-pixiv-150718881-p03.jpg\" rel=\"noreferrer\">上游归档</a></td></tr></tbody></table></div>\n<p>上游档案提供作者立绘，Q 版与三视图仍待补充。原设署名为 <strong>ZipZipPipe</strong>，作者的分享与再创作说明见上游素材声明。 <a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/README.md\" rel=\"noreferrer\">上游角色页</a> · <a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品\" rel=\"noreferrer\">素材声明</a></p>",
+      "prompts": [],
+      "works": [
+        {
+          "id": "zipzippipe-hunyuan-p03",
+          "title": "混元娘 · 初始正常比例立绘",
+          "attribution": "pseudonym",
+          "author": "ZipZipPipe",
+          "source": "https://www.pixiv.net/artworks/150718881",
+          "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/adult/zipzippipe-pixiv-150718881-p03.jpg",
+          "permissionUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品",
+          "note": "作者合集 P4，由 ai-girls 保留原文件。可查阅作者的分享及再创作说明，标准许可与更具体的再使用条件待确认。"
+        }
+      ],
+      "sheets": []
+    },
+    {
       "id": "kimi-girl",
       "name": {
         "zh": "Kimi 娘",
@@ -821,6 +888,83 @@
           "note": "上游将设定板补全标为非商用。原设与再使用范围见授权说明。"
         }
       ]
+    },
+    {
+      "id": "llama-girl",
+      "name": {
+        "zh": "Llama 娘",
+        "en": "Llama Girl"
+      },
+      "aliases": [
+        "Meta Llama",
+        "羊驼娘",
+        "Llama娘"
+      ],
+      "owner": {
+        "name": "Llama",
+        "company": "Meta",
+        "url": "https://github.com/meta-llama/llama-models"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#8E83AA",
+        "#D5D8C1",
+        "#F4EEF2"
+      ],
+      "glyph": "羊",
+      "tags": [
+        "白发",
+        "羊驼",
+        "无穷符号"
+      ],
+      "summary": {
+        "zh": "ZipZipPipe 创作的Llama模型家族拟人。识别特征为白发、羊驼耳、宽松白外套和无穷符号，原立绘还有羊驼拖鞋。"
+      },
+      "links": [
+        {
+          "label": "官方模型资料",
+          "url": "https://github.com/meta-llama/llama-models"
+        },
+        {
+          "label": "上游素材档案",
+          "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/README.md"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 2,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>ZipZipPipe 为 Meta Llama模型家族绘制的社区形象。识别特征是白发、羊驼耳、宽松白外套和无穷符号，原立绘还有羊驼拖鞋。 <a href=\"https://github.com/meta-llama/llama-models\" rel=\"noreferrer\">官方模型资料</a></p>\n<p><a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/docs/images/portraits/llama.webp\" rel=\"noreferrer\">AIgirls 展示插画</a>根据社区设计线索生成。下表列出作者的原作及上游归档。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>版本</th><th>原帖位置</th><th>文件</th></tr></thead><tbody><tr><td>初始正常比例立绘</td><td><a href=\"https://www.pixiv.net/artworks/148186519\" rel=\"noreferrer\">Pixiv P14</a></td><td><a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p13.jpg\" rel=\"noreferrer\">上游归档</a></td></tr><tr><td>作者的另一站姿</td><td><a href=\"https://www.pixiv.net/artworks/148186519\" rel=\"noreferrer\">Pixiv P15</a></td><td><a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p14-variant.jpg\" rel=\"noreferrer\">上游归档</a></td></tr></tbody></table></div>\n<p>上游档案提供作者立绘及另一站姿，Q 版与三视图仍待补充。原设署名为 <strong>ZipZipPipe</strong>，作者的分享与再创作说明见上游素材声明。 <a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/README.md\" rel=\"noreferrer\">上游角色页</a> · <a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品\" rel=\"noreferrer\">素材声明</a></p>",
+      "prompts": [],
+      "works": [
+        {
+          "id": "zipzippipe-llama-p13",
+          "title": "Llama 娘 · 初始正常比例立绘",
+          "attribution": "pseudonym",
+          "author": "ZipZipPipe",
+          "source": "https://www.pixiv.net/artworks/148186519",
+          "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p13.jpg",
+          "permissionUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品",
+          "note": "作者合集 P14，由 ai-girls 保留原文件。可查阅作者的分享及再创作说明，标准许可与更具体的再使用条件待确认。"
+        },
+        {
+          "id": "zipzippipe-llama-p14",
+          "title": "Llama 娘 · 作者的另一站姿",
+          "attribution": "pseudonym",
+          "author": "ZipZipPipe",
+          "source": "https://www.pixiv.net/artworks/148186519",
+          "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p14-variant.jpg",
+          "permissionUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品",
+          "note": "作者合集 P15，由 ai-girls 保留原文件。可查阅作者的分享及再创作说明，标准许可与更具体的再使用条件待确认。"
+        }
+      ],
+      "sheets": []
     },
     {
       "id": "longcat-girl",
@@ -939,21 +1083,22 @@
     {
       "id": "minimax-hailuo-girl",
       "name": {
-        "zh": "MiniMax 娘",
-        "en": "MiniMax Girl"
+        "zh": "海螺 AI 娘",
+        "en": "Hailuo AI Girl"
       },
       "aliases": [
         "海螺娘",
-        "海螺 AI"
+        "Hailuo AI",
+        "MiniMax 娘"
       ],
       "owner": {
-        "name": "MiniMax / 海螺 AI",
+        "name": "海螺 AI",
         "company": "MiniMax"
       },
-      "category": "model",
+      "category": "product",
       "origin": "community",
       "status": "stub",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "license": "CC-BY-4.0",
       "palette": [
         "#A95E52",
@@ -963,7 +1108,7 @@
       "glyph": "螺",
       "tags": [],
       "summary": {
-        "zh": "图集中的海螺 AI 拟人版本，保留上游出处和设定图。"
+        "zh": "海螺 AI 应用品牌的记者造型。上游称这一版为「MiniMax 娘（海螺 AI）」。"
       },
       "links": [],
       "maintainers": [],
@@ -972,7 +1117,7 @@
         "works": 0,
         "prompts": 0
       },
-      "readmeHtml": "<p>图集中的海螺 AI 拟人版本，保留上游出处和设定图。</p>\n<h3>设定图</h3>\n<ul><li><strong>MiniMax 娘 · 海螺 AI 设定</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/minimax-hailuo-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
+      "readmeHtml": "<p>上游将记者造型标作「MiniMax 娘（海螺 AI）」。本站按它所指的海螺 AI 应用品牌收录。MiniMax 的同名视频生成模型有独立的发布资料。 <a href=\"https://hailuoai.video/\" rel=\"noreferrer\">海螺 AI</a> · <a href=\"https://www.minimax.io/news/minimax-hailuo-23\" rel=\"noreferrer\">MiniMax 模型发布</a></p>\n<h3>设定图</h3>\n<ul><li><strong>MiniMax 娘 · 海螺 AI 设定</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/minimax-hailuo-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
       "prompts": [],
       "works": [],
       "sheets": [
@@ -1054,10 +1199,10 @@
         "name": "Muse / Meta AI",
         "company": "Meta"
       },
-      "category": "model",
+      "category": "product",
       "origin": "community",
       "status": "stub",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "license": "CC-BY-4.0",
       "palette": [
         "#5D73A9",
@@ -1067,7 +1212,7 @@
       "glyph": "缪",
       "tags": [],
       "summary": {
-        "zh": "收录图集中的 Meta AI / Muse 设定板，出处保留作品页署名。"
+        "zh": "图集中标为 Meta AI／Muse 的产品品牌拟人，保留作品页署名。"
       },
       "links": [],
       "maintainers": [],
@@ -1076,7 +1221,7 @@
         "works": 0,
         "prompts": 0
       },
-      "readmeHtml": "<p>收录图集中的 Meta AI / Muse 设定板，出处保留作品页署名。</p>\n<h3>设定图</h3>\n<ul><li><strong>Muse 娘 · Meta AI</strong>。作品页标了图片署名，原作者和原图许可仍待确认。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/muse-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
+      "readmeHtml": "<p>图集把该角色标作「Muse 娘（Meta AI）」。本站按 Meta AI／Muse 品牌收录，作品页未指定 Muse Spark 模型或版本。 <a href=\"https://ai.meta.com/subscribe\" rel=\"noreferrer\">Meta AI 产品和模型</a></p>\n<h3>设定图</h3>\n<ul><li><strong>Muse 娘 · Meta AI</strong>。作品页标了图片署名，原作者和原图许可仍待确认。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/muse-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
       "prompts": [],
       "works": [],
       "sheets": [
@@ -1154,7 +1299,7 @@
         "works": 3,
         "prompts": 1
       },
-      "readmeHtml": "<p>ZipZipPipe 创作的千问拟人形象。蓝紫长发、青花锦囊和折扇是常用的识别特征。<a href=\"https://www.bilibili.com/video/BV1tE9XBbErS/\" rel=\"noreferrer\">原设发布</a></p>\n<h3>设定图与提示词</h3>\n<ul><li><strong>原始立绘和作者原版 Q 版</strong>。<code>ai-girls</code> 保存了 ZipZipPipe 正常比例立绘的原文件，另保存了作者原视频第 53 秒的 Q 版截帧。 <a href=\"https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen\" rel=\"noreferrer\">GitHub 素材目录</a></li><li><strong>社区补全三视图</strong>。<code>ai-chan-sheets</code> 根据原立绘推定侧面与背面，并整理表情、服装和道具。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">GitHub 设定板</a></li><li><strong>生图提示词</strong>。本站整理了一份正常比例三视图草案，待实测。 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/qwen-daxiaojie/prompts/turnaround.md\" rel=\"noreferrer\">提示词草案</a></li></ul>\n<h3>外观参考</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>版本</th><th>可辨认的特征</th></tr></thead><tbody><tr><td>社区立绘</td><td>蓝紫长发与粗侧辫，斜戴深蓝小帽，白色立领与蓝紫长裙，手持折扇，青花纹锦囊</td></tr><tr><td>小伙伴Ko的 MV 演绎</td><td>更圆润的 Q 版，保留蓝发、侧辫、斜帽和折扇，扇子可以抬到嘴边</td></tr></tbody></table></div>\n<h3>传播背景</h3>\n<p>ZipZipPipe 于 2026 年 5 月发布原设。10 月小伙伴Ko发布同人 MV，11 月千问APP 官号采用该形象并发布合作 MV。 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/qwen-daxiaojie/gallery/manifest.json\" rel=\"noreferrer\">作品及其出处</a> · <a href=\"https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ\" rel=\"noreferrer\">前排InFront 报道</a></p>\n<h3>署名和使用</h3>\n<p>前排InFront 报道称，千问为合作 MV 取得了形象原作者授权，官号也在评论区鼓励大家二创。该报道提供了合作与互动的线索，具体授权范围仍待原作者或发布方确认。原设、社区设定板、同人 MV 和官方合作 MV 各自保留出处和创作署名。 <a href=\"https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ\" rel=\"noreferrer\">前排InFront 报道</a></p>",
+      "readmeHtml": "<p>ZipZipPipe 创作的千问拟人形象。蓝紫长发、青花锦囊和折扇是常用的识别特征。<a href=\"https://www.bilibili.com/video/BV1tE9XBbErS/\" rel=\"noreferrer\">原设发布</a></p>\n<h3>设定图与提示词</h3>\n<ul><li><strong>原始立绘和作者原版 Q 版</strong>。<code>ai-girls</code> 保存了 ZipZipPipe 正常比例立绘的原文件，另保存了作者原视频第 53 秒的 Q 版截帧。 <a href=\"https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen\" rel=\"noreferrer\">GitHub 素材目录</a></li><li><strong>社区补全三视图</strong>。<code>ai-chan-sheets</code> 根据原立绘推定侧面与背面，并整理表情、服装和道具。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">GitHub 设定板</a></li><li><strong>生图提示词</strong>。本站整理了一份正常比例三视图草案，待实测。 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/qwen-daxiaojie/prompts/turnaround.md\" rel=\"noreferrer\">提示词草案</a></li></ul>\n<h3>外观参考</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>版本</th><th>可辨认的特征</th></tr></thead><tbody><tr><td>社区立绘</td><td>蓝紫长发与粗侧辫，斜戴深蓝小帽，白色立领与蓝紫长裙，手持折扇，青花纹锦囊</td></tr><tr><td>小伙伴Ko的 MV 演绎</td><td>更圆润的 Q 版，保留蓝发、侧辫、斜帽和折扇，扇子可以抬到嘴边</td></tr></tbody></table></div>\n<h3>传播背景</h3>\n<p>ZipZipPipe 于 2026 年 5 月发布原设。10 月小伙伴Ko发布同人 MV，11 月千问APP 官号采用该形象并发布合作 MV。 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/qwen-daxiaojie/gallery/manifest.json\" rel=\"noreferrer\">作品及其出处</a> · <a href=\"https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ\" rel=\"noreferrer\">前排InFront 报道</a></p>\n<h3>署名和使用</h3>\n<p>前排InFront 报道称，千问为合作 MV 取得了形象原作者授权，官号也在评论区鼓励大家二创。该报道提供了合作与互动的线索，具体授权范围仍待原作者或发布方确认。原设、社区设定板、同人 MV 和官方合作 MV 各自保留出处和创作署名。 <a href=\"https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ\" rel=\"noreferrer\">前排InFront 报道</a></p>",
       "prompts": [
         {
           "id": "turnaround",
@@ -1205,11 +1350,11 @@
     {
       "id": "seed-girl",
       "name": {
-        "zh": "豆包 Seed 娘",
+        "zh": "Seed 娘",
         "en": "Seed Girl"
       },
       "aliases": [
-        "Seedance 娘",
+        "豆包 Seed 娘",
         "紫发高马尾"
       ],
       "owner": {
@@ -1219,7 +1364,7 @@
       "category": "model",
       "origin": "community",
       "status": "stub",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "license": "CC-BY-4.0",
       "palette": [
         "#795796",
@@ -1229,7 +1374,7 @@
       "glyph": "芽",
       "tags": [],
       "summary": {
-        "zh": "Seed 的紫发高马尾版本，收录正常比例设定板。"
+        "zh": "ZipZipPipe 创作的 Seed 模型相关形象，识别特征是紫蓝高马尾、SEED 工牌和豆包玩偶。"
       },
       "links": [],
       "maintainers": [],
@@ -1238,7 +1383,7 @@
         "works": 0,
         "prompts": 0
       },
-      "readmeHtml": "<p>Seed 的紫发高马尾版本，收录正常比例设定板。</p>\n<h3>设定图</h3>\n<ul><li><strong>豆包 Seed 娘 · 紫发高马尾</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/seed-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
+      "readmeHtml": "<p>ZipZipPipe 的紫发高马尾角色，工牌写有 SEED，怀抱豆包玩偶。作者动态使用「Seed（豆包底模）」，固定图集快照称为「豆包 Seed 娘」，素材仓对同张原画使用「Seedance」。本站按作者动态将她归入 Seed 模型相关形象，保留各上游叫法供核对。 <a href=\"https://www.bilibili.com/opus/1236803362705375305\" rel=\"noreferrer\">作者动态</a> · <a href=\"https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/README.md\" rel=\"noreferrer\">ai-girls 原画记录</a> · <a href=\"https://seed.bytedance.com/en/models\" rel=\"noreferrer\">Seed 模型目录</a></p>\n<p>另有豆包应用的官方短发头像和独立设计的 Seedance 娘，分别来自各自的来源。 <a href=\"https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c/characters/doubao\" rel=\"noreferrer\">豆包官方头像档案</a> · <a href=\"https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/seedance/README.md\" rel=\"noreferrer\">独立 Seedance 设计资料</a></p>\n<h3>设定图</h3>\n<ul><li><strong>豆包 Seed 娘 · 紫发高马尾</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/seed-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
       "prompts": [],
       "works": [],
       "sheets": [

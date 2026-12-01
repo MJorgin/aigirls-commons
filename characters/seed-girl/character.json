@@ -1,11 +1,11 @@
 {
   "id": "seed-girl",
   "name": {
-    "zh": "豆包 Seed 娘",
+    "zh": "Seed 娘",
     "en": "Seed Girl"
   },
   "aliases": [
-    "Seedance 娘",
+    "豆包 Seed 娘",
     "紫发高马尾"
   ],
   "owner": {
@@ -15,7 +15,7 @@
   "category": "model",
   "origin": "community",
   "status": "stub",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "license": "CC-BY-4.0",
   "palette": [
     "#795796",
@@ -24,6 +24,6 @@
   ],
   "glyph": "芽",
   "summary": {
-    "zh": "Seed 的紫发高马尾版本，收录正常比例设定板。"
+    "zh": "ZipZipPipe 创作的 Seed 模型相关形象，识别特征是紫蓝高马尾、SEED 工牌和豆包玩偶。"
   }
 }

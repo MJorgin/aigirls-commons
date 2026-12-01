@@ -5,7 +5,7 @@ ZipZipPipe 创作的千问拟人形象。蓝紫长发、青花锦囊和折扇是
 ## 设定图与提示词
 
 - **原始立绘和作者原版 Q 版**。`ai-girls` 保存了 ZipZipPipe 正常比例立绘的原文件，另保存了作者原视频第 53 秒的 Q 版截帧。 [GitHub 素材目录](https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen)
-- **社区补全三视图**。`ai-chan-sheets` 根据原立绘推定侧面与背面，并整理表情、服装和道具。 [GitHub 设定板](https://github.com/lmy414/ai-chan-sheets/blob/main/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- **社区补全三视图**。`ai-chan-sheets` 根据原立绘推定侧面与背面，并整理表情、服装和道具。 [GitHub 设定板](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
 - **生图提示词**。本站整理了一份正常比例三视图草案，待实测。 [提示词草案](./prompts/turnaround.md)
 
 ## 外观参考

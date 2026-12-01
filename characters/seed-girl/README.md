@@ -1,6 +1,8 @@
-# 豆包 Seed 娘
+# Seed 娘
 
-Seed 的紫发高马尾版本，收录正常比例设定板。
+ZipZipPipe 的紫发高马尾角色，工牌写有 SEED，怀抱豆包玩偶。作者动态使用「Seed（豆包底模）」，固定图集快照称为「豆包 Seed 娘」，素材仓对同张原画使用「Seedance」。本站按作者动态将她归入 Seed 模型相关形象，保留各上游叫法供核对。 [作者动态](https://www.bilibili.com/opus/1236803362705375305) · [ai-girls 原画记录](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/README.md) · [Seed 模型目录](https://seed.bytedance.com/en/models)
+
+另有豆包应用的官方短发头像和独立设计的 Seedance 娘，分别来自各自的来源。 [豆包官方头像档案](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c/characters/doubao) · [独立 Seedance 设计资料](https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/seedance/README.md)
 
 ## 设定图
 
