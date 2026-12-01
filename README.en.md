@@ -4,7 +4,7 @@
 
 [中文](./README.md) · English
 
-AIgirls is a community catalog of personified AI models, apps, and agents. Open a character profile to find original illustrations, turnarounds, outfit variants, and image prompts. Each entry records the artist, source, and known reuse terms.
+AIgirls is a community catalog of personified AI models and agents. Open a character profile to find original illustrations, turnarounds, outfit variants, and image prompts. Each entry records the artist, source, and known reuse terms.
 
 [Browse online](https://mjorgin.github.io/aigirls-commons/) · [Character index](#character-index) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
 
@@ -44,18 +44,13 @@ These AIgirls illustrations serve as links to the character profiles. Open a por
 | [MiMo Rabbit Girl](./characters/mimo-rabbit-girl/README.md) | 甶丶's techwear design and Immyxxr's maid design |
 | [LongCat Girl](./characters/longcat-girl/README.md) | Modern jacket variant for Meituan's LongCat |
 | [Mistral Girl](./characters/mistral-girl/README.md) | Baguette cat design, original post, and community reference sheet |
-
-### AI apps and brands
-
-| ERNIE Bot | Hailuo AI | Meta AI / Muse |
-| :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/ernie.webp" width="155" alt="ERNIE Bot">](./characters/ernie-girl/README.md) | [<img src="./docs/images/portraits/hailuo.webp" width="155" alt="Hailuo AI">](./characters/minimax-hailuo-girl/README.md) | [<img src="./docs/images/portraits/muse.webp" width="155" alt="Meta AI / Muse">](./characters/muse-girl/README.md) |
-
-| Character | In the archive |
-| --- | --- |
-| [ERNIE Bot Girl](./characters/ernie-girl/README.md) | Blue-haired wheelchair user representing the ERNIE Bot app |
-| [Hailuo AI Girl](./characters/minimax-hailuo-girl/README.md) | Reporter design filed upstream as MiniMax Girl (Hailuo AI) |
-| [Muse Girl](./characters/muse-girl/README.md) | Blue-and-white techwear design labeled Meta AI / Muse upstream |
+| [StepFun Girl](./characters/stepfun-girl/README.md) | Two portraits and a prop sheet by 甶丶, with a cube lantern and pixel umbrella. |
+| [RWKV Girl](./characters/rwkv-girl/README.md) | ZipZipPipe's dark-purple, feather-winged design. |
+| [Gemma Girl](./characters/gemma-girl/README.md) | Ruby-accented catgirl with fantasy and tech turnaround sheets. |
+| [Ant Ling Girl](./characters/ling-girl/README.md) | Antennae, a key, and a shadow motif, with fantasy and tech turnarounds. |
+| [Microsoft MAI Girl](./characters/mai-girl/README.md) | Cream-white hair with pastel tips, with fantasy and tech design sheets. |
+| [Fudan MOSS Girl](./characters/moss-girl/README.md) | Fudan MOSS design with moss-green and mushroom motifs. |
+| [Nemotron Girl](./characters/nemotron-girl/README.md) | Graphite and lime design with a turbine ring, with fantasy and tech turnarounds. |
 
 ### Agent / Harness
 
@@ -64,6 +59,10 @@ These AIgirls illustrations serve as links to the character profiles. Open a por
 | [Claude Code · Clawd](./characters/claude-clawd/README.md) | Pixel design, community desktop pets, and a base prompt |
 | [Claude Code · Claudia](./characters/claude-code-claudia/README.md) | A CrossPet-based desktop pet that reacts to coding activity |
 | [DSH Agent Conductor · Fat Fish Fleet](./characters/dsh-agent-conductor/README.md) | Captain and 11 CLI crew portraits made by MJorgin |
+| [Codex Girl](./characters/codex-girl/README.md) | A spellbook mage and a blue-and-white mechanical dragon, with turnaround links. |
+| [ZCode Girl](./characters/zcode-girl/README.md) | A blindfolded fox-girl design associated with Z.ai's coding harness. |
+| [OpenCode Girl](./characters/opencode-girl/README.md) | Community portrayal of the coding agent, with a separate link to its DSH crew avatar. |
+| [WorkBuddy Girl](./characters/workbuddy-girl/README.md) | Tencent's office agent as a white-haired catgirl, with scribe and office designs. |
 
 [![Whale Girl in her everyday dress and captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md)
 
@@ -77,7 +76,7 @@ This outfit study shows Whale Girl in a captain's uniform. Open the DSH profile 
 
 ## AIgirls Skill
 
-In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer`. Use repository `MJorgin/aigirls-commons` and path `skills/aigirls`. Give it a model, app, or tool name to find character designs, sources, and available prompts.
+In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer`. Use repository `MJorgin/aigirls-commons` and path `skills/aigirls`. Give it a model or tool name to find character designs, sources, and available prompts.
 
 - “Use `$aigirls` to find Tencent Hunyuan's original character” looks up the model profile and the artist's illustration.
 - “Use `$aigirls` to design a Qwen Code uniform” looks up the tool's design and finds the linked Qwen model character as a reference.
@@ -87,13 +86,13 @@ Run the matcher directly from the repository with Node.js 20 or later.
 
 ```bash
 node skills/aigirls/scripts/match.mjs "Llama" --category model
-node skills/aigirls/scripts/match.mjs "ERNIE Bot" --category product
+node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 ```
 
 ## Sources and classification
 
-Each category describes what the original design represents. Models and model families use `model`, apps and brands use `product`, and named agents, CLIs, and harnesses use `agent-harness`. Outfit changes, chibi versions, and props from another product stay with the original character.
+Each category describes what the original design represents. Models and model families use `model`. Named agents, CLIs, and harnesses use `agent-harness`. Outfit changes, chibi versions, and props from another product stay with the original character.
 
 | Source | How AIgirls uses it |
 | --- | --- |
@@ -102,7 +101,8 @@ Each category describes what the original design represents. Models and model fa
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | A reference for portrait navigation, comparisons between different artists' designs, and model-branch indexing. |
 | [DeepSeek Whale Girl archive](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan consistency guide](https://github.com/Neko3000/deepseek-whalechan) | Whale Girl's design, prompts, and visual details. |
 | [AI Moe Atlas](https://github.com/SelinLee/ai-moe-atlas) / [ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) | Additional catalogs and community references. |
-| [Blue Fat Fish submissions](https://github.com/lmy414/ai-girl-stickers) / [petdex](https://github.com/crafter-station/petdex) | Community artwork and desktop pets for agents. |
+| [Blue Fat Fish character library](https://xn--pssy23gqgbz2d718b.com/characters) / [submissions](https://github.com/lmy414/ai-girl-stickers) | Character profiles and selected work links, including fantasy and tech variants. |
+| [petdex](https://github.com/crafter-station/petdex) | Community desktop pets for agents. |
 
 Third-party works retain their individual credits and reuse terms. Check the work's record for attribution and modification conditions. AIgirls is a community project. Product names and trademarks belong to their respective holders. [Artwork and attribution guide](./LICENSE-ASSETS.md) · [MIT code license](./LICENSE)
 

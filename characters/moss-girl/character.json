@@ -1,0 +1,38 @@
+{
+  "id": "moss-girl",
+  "name": {
+    "zh": "复旦 MOSS 娘",
+    "en": "Fudan MOSS Girl"
+  },
+  "aliases": [
+    "复旦MOSS",
+    "复旦 MOSS",
+    "苔藓娘"
+  ],
+  "owner": {
+    "name": "MOSS",
+    "company": "复旦大学",
+    "url": "https://github.com/OpenLMLab/MOSS"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#436955",
+    "#B6CE90",
+    "#2A4243"
+  ],
+  "glyph": "苔",
+  "summary": {
+    "zh": "复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。",
+    "en": "Fudan MOSS design with moss-green and mushroom motifs."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/moss"
+    }
+  ]
+}

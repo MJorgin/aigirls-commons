@@ -1,10 +1,10 @@
 {
   "meta": {
     "repo": "MJorgin/aigirls-commons",
-    "total": 21,
+    "total": 29,
     "counts": {
-      "sheets": 24,
-      "works": 10,
+      "sheets": 21,
+      "works": 12,
       "prompts": 4
     }
   },
@@ -263,6 +263,63 @@
       ]
     },
     {
+      "id": "codex-girl",
+      "name": {
+        "zh": "Codex 娘",
+        "en": "Codex Girl"
+      },
+      "aliases": [
+        "OpenAI Codex",
+        "Codex娘",
+        "法典魔导师"
+      ],
+      "owner": {
+        "name": "Codex",
+        "company": "OpenAI",
+        "url": "https://openai.com/codex/"
+      },
+      "category": "agent-harness",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#455998",
+        "#C6D5FE",
+        "#243252"
+      ],
+      "glyph": "典",
+      "tags": [],
+      "summary": {
+        "zh": "法典魔导师与蓝白机械龙娘，收录奇幻和科技三视图入口。",
+        "en": "A spellbook mage and a blue-and-white mechanical dragon, with turnaround links."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/codex"
+        },
+        {
+          "label": "奇幻三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/codex-411fff772c09.html"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/codex-e093d07283ab.html"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>法典魔导师与蓝白机械龙娘，收录奇幻和科技三视图入口。 <a href=\"https://openai.com/codex/\" rel=\"noreferrer\">工具资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/codex\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/codex-411fff772c09.html\" rel=\"noreferrer\">奇幻三视图</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/codex-e093d07283ab.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>相关档案：<a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/gpt-dragon-girl/README.md\" rel=\"noreferrer\">GPT 龙娘</a> · <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/README.md\" rel=\"noreferrer\">DSH 编队中的 Codex 头像</a></p>\n<p>两份设定在同一角色页下，分别为奇幻侧与科技侧。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
+    },
+    {
       "id": "deepseek-whale-girl",
       "name": {
         "zh": "鲸鱼娘",
@@ -490,58 +547,6 @@
       "sheets": []
     },
     {
-      "id": "ernie-girl",
-      "name": {
-        "zh": "文心一言娘",
-        "en": "ERNIE Bot Girl"
-      },
-      "aliases": [
-        "ERNIE Bot",
-        "百度文心娘"
-      ],
-      "owner": {
-        "name": "文心一言",
-        "company": "百度"
-      },
-      "category": "product",
-      "origin": "community",
-      "status": "stub",
-      "updated": "2026-12-01",
-      "license": "CC-BY-4.0",
-      "palette": [
-        "#5874A0",
-        "#A8C2EF",
-        "#26344F"
-      ],
-      "glyph": "文",
-      "tags": [],
-      "summary": {
-        "zh": "百度文心一言（ERNIE Bot）应用的社区拟人，采用蓝发轮椅造型。"
-      },
-      "links": [],
-      "maintainers": [],
-      "counts": {
-        "sheets": 1,
-        "works": 0,
-        "prompts": 0
-      },
-      "readmeHtml": "<p>图集里的蓝发轮椅少女对应百度文心一言（ERNIE Bot）应用。档案按应用收录，百度 ERNIE 模型系列的资料见官方目录。 <a href=\"https://agents.baidu.com/docs/develop/model/ERNIE_bot_introduce/\" rel=\"noreferrer\">文心一言</a> · <a href=\"https://github.com/PaddlePaddle/ERNIE\" rel=\"noreferrer\">ERNIE 模型</a></p>\n<h3>设定图</h3>\n<ul><li><strong>文心一言娘 · 蓝发轮椅少女</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/ernie-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
-      "prompts": [],
-      "works": [],
-      "sheets": [
-        {
-          "id": "ai-chan-sheets-04",
-          "title": "文心一言娘 · 蓝发轮椅少女",
-          "attribution": "pseudonym",
-          "author": "ZipZipPipe（原设） / lmy414（设定板补全）",
-          "source": "https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98",
-          "url": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
-          "permissionUrl": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
-          "note": "上游将设定板补全标为非商用。原设与再使用范围见授权说明。"
-        }
-      ]
-    },
-    {
       "id": "gemini-girl",
       "name": {
         "zh": "Gemini 娘",
@@ -592,6 +597,62 @@
           "note": "上游将设定板补全标为非商用。原设与再使用范围见授权说明。"
         }
       ]
+    },
+    {
+      "id": "gemma-girl",
+      "name": {
+        "zh": "Gemma 娘",
+        "en": "Gemma Girl"
+      },
+      "aliases": [
+        "Gemma娘",
+        "红宝石猫娘"
+      ],
+      "owner": {
+        "name": "Gemma",
+        "company": "Google DeepMind",
+        "url": "https://deepmind.google/models/gemma/"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#9B3351",
+        "#F4D8E1",
+        "#3A4065"
+      ],
+      "glyph": "珀",
+      "tags": [],
+      "summary": {
+        "zh": "红宝石猫娘，设定页有奇幻和科技两套三视图。",
+        "en": "Ruby-accented catgirl with fantasy and tech turnaround sheets."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/gemma"
+        },
+        {
+          "label": "奇幻三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemma-d1fe266d3c4a.html"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemma-254dece03023.html"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>红宝石猫娘，设定页有奇幻和科技两套三视图。 <a href=\"https://deepmind.google/models/gemma/\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/gemma\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/gemma-d1fe266d3c4a.html\" rel=\"noreferrer\">奇幻三视图</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/gemma-254dece03023.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
     },
     {
       "id": "glm-fox-girl",
@@ -890,6 +951,64 @@
       ]
     },
     {
+      "id": "ling-girl",
+      "name": {
+        "zh": "蚂蚁百灵娘",
+        "en": "Ant Ling Girl"
+      },
+      "aliases": [
+        "百灵",
+        "蚂蚁百灵",
+        "Ant Ling",
+        "Ling 娘"
+      ],
+      "owner": {
+        "name": "Ling",
+        "company": "蚂蚁集团",
+        "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#372F4D",
+        "#9D89BF",
+        "#D2CAEA"
+      ],
+      "glyph": "灵",
+      "tags": [],
+      "summary": {
+        "zh": "黑色触角、钥匙和影子，角色页收录奇幻与科技侧三视图。",
+        "en": "Antennae, a key, and a shadow motif, with fantasy and tech turnarounds."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/ling"
+        },
+        {
+          "label": "奇幻三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/ling-79a96fc9564f.html"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/ling-3370dbf8dd4d.html"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>黑色触角、钥匙和影子，角色页收录奇幻与科技侧三视图。 <a href=\"https://developer.ant-ling.com/zh-CN/docs/models/ling/\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/ling\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/ling-79a96fc9564f.html\" rel=\"noreferrer\">奇幻三视图</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/ling-3370dbf8dd4d.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
+    },
+    {
       "id": "llama-girl",
       "name": {
         "zh": "Llama 娘",
@@ -1019,6 +1138,64 @@
       ]
     },
     {
+      "id": "mai-girl",
+      "name": {
+        "zh": "微软 MAI 娘",
+        "en": "Microsoft MAI Girl"
+      },
+      "aliases": [
+        "Microsoft AI",
+        "Microsoft MAI",
+        "MAI 娘",
+        "微软MAI"
+      ],
+      "owner": {
+        "name": "MAI",
+        "company": "Microsoft",
+        "url": "https://microsoft.ai/products/"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#45768D",
+        "#D5DDD2",
+        "#C98679"
+      ],
+      "glyph": "绘",
+      "tags": [],
+      "summary": {
+        "zh": "奶油白长发和四色发尾，设定图分奇幻与科技版本。",
+        "en": "Cream-white hair with pastel tips, with fantasy and tech design sheets."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/mai"
+        },
+        {
+          "label": "奇幻三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/mai-514f9995a416.html"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/mai-c67e4bd8cf04.html"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>奶油白长发和四色发尾，设定图分奇幻与科技版本。 <a href=\"https://microsoft.ai/products/\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/mai\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/mai-514f9995a416.html\" rel=\"noreferrer\">奇幻三视图</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/mai-c67e4bd8cf04.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
+    },
+    {
       "id": "mimo-rabbit-girl",
       "name": {
         "zh": "MiMo 兔娘",
@@ -1081,59 +1258,6 @@
       ]
     },
     {
-      "id": "minimax-hailuo-girl",
-      "name": {
-        "zh": "海螺 AI 娘",
-        "en": "Hailuo AI Girl"
-      },
-      "aliases": [
-        "海螺娘",
-        "Hailuo AI",
-        "MiniMax 娘"
-      ],
-      "owner": {
-        "name": "海螺 AI",
-        "company": "MiniMax"
-      },
-      "category": "product",
-      "origin": "community",
-      "status": "stub",
-      "updated": "2026-12-01",
-      "license": "CC-BY-4.0",
-      "palette": [
-        "#A95E52",
-        "#F0A891",
-        "#4B292D"
-      ],
-      "glyph": "螺",
-      "tags": [],
-      "summary": {
-        "zh": "海螺 AI 应用品牌的记者造型。上游称这一版为「MiniMax 娘（海螺 AI）」。"
-      },
-      "links": [],
-      "maintainers": [],
-      "counts": {
-        "sheets": 1,
-        "works": 0,
-        "prompts": 0
-      },
-      "readmeHtml": "<p>上游将记者造型标作「MiniMax 娘（海螺 AI）」。本站按它所指的海螺 AI 应用品牌收录。MiniMax 的同名视频生成模型有独立的发布资料。 <a href=\"https://hailuoai.video/\" rel=\"noreferrer\">海螺 AI</a> · <a href=\"https://www.minimax.io/news/minimax-hailuo-23\" rel=\"noreferrer\">MiniMax 模型发布</a></p>\n<h3>设定图</h3>\n<ul><li><strong>MiniMax 娘 · 海螺 AI 设定</strong>。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/minimax-hailuo-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
-      "prompts": [],
-      "works": [],
-      "sheets": [
-        {
-          "id": "ai-chan-sheets-08",
-          "title": "MiniMax 娘 · 海螺 AI 设定",
-          "attribution": "pseudonym",
-          "author": "ZipZipPipe（原设） / lmy414（设定板补全）",
-          "source": "https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI",
-          "url": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
-          "permissionUrl": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
-          "note": "上游将设定板补全标为非商用。原设与再使用范围见授权说明。"
-        }
-      ]
-    },
-    {
       "id": "mistral-girl",
       "name": {
         "zh": "Mistral 娘",
@@ -1186,56 +1310,158 @@
       ]
     },
     {
-      "id": "muse-girl",
+      "id": "moss-girl",
       "name": {
-        "zh": "Muse 娘",
-        "en": "Muse Girl"
+        "zh": "复旦 MOSS 娘",
+        "en": "Fudan MOSS Girl"
       },
       "aliases": [
-        "Meta AI 娘",
-        "Meta Muse"
+        "复旦MOSS",
+        "复旦 MOSS",
+        "苔藓娘"
       ],
       "owner": {
-        "name": "Muse / Meta AI",
-        "company": "Meta"
+        "name": "MOSS",
+        "company": "复旦大学",
+        "url": "https://github.com/OpenLMLab/MOSS"
       },
-      "category": "product",
+      "category": "model",
       "origin": "community",
       "status": "stub",
       "updated": "2026-12-01",
       "license": "CC-BY-4.0",
       "palette": [
-        "#5D73A9",
-        "#ACC8ED",
-        "#243453"
+        "#436955",
+        "#B6CE90",
+        "#2A4243"
       ],
-      "glyph": "缪",
+      "glyph": "苔",
       "tags": [],
       "summary": {
-        "zh": "图集中标为 Meta AI／Muse 的产品品牌拟人，保留作品页署名。"
+        "zh": "复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。",
+        "en": "Fudan MOSS design with moss-green and mushroom motifs."
       },
-      "links": [],
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/moss"
+        }
+      ],
       "maintainers": [],
       "counts": {
-        "sheets": 1,
+        "sheets": 0,
         "works": 0,
         "prompts": 0
       },
-      "readmeHtml": "<p>图集把该角色标作「Muse 娘（Meta AI）」。本站按 Meta AI／Muse 品牌收录，作品页未指定 Muse Spark 模型或版本。 <a href=\"https://ai.meta.com/subscribe\" rel=\"noreferrer\">Meta AI 产品和模型</a></p>\n<h3>设定图</h3>\n<ul><li><strong>Muse 娘 · Meta AI</strong>。作品页标了图片署名，原作者和原图许可仍待确认。 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg\" rel=\"noreferrer\">设定板预览</a> · <a href=\"https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI\" rel=\"noreferrer\">上游目录</a></li></ul>\n<p>署名和再使用范围见 <a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/muse-girl/sheet/manifest.json\" rel=\"noreferrer\">逐件记录</a> 与 <a href=\"https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md\" rel=\"noreferrer\">上游授权说明</a>。</p>",
+      "readmeHtml": "<p>复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。 <a href=\"https://github.com/OpenLMLab/MOSS\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/moss\" rel=\"noreferrer\">角色作品索引</a></li></ul>\n<p>此条关联页面指向复旦的对话语言模型。原作页面的不同稿件各自保留版本说明。</p>",
       "prompts": [],
       "works": [],
-      "sheets": [
+      "sheets": []
+    },
+    {
+      "id": "nemotron-girl",
+      "name": {
+        "zh": "Nemotron 娘",
+        "en": "Nemotron Girl"
+      },
+      "aliases": [
+        "NVIDIA Nemotron",
+        "英伟达 Nemotron",
+        "Nemotron娘"
+      ],
+      "owner": {
+        "name": "Nemotron",
+        "company": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#50772F",
+        "#A7E453",
+        "#313F35"
+      ],
+      "glyph": "轮",
+      "tags": [],
+      "summary": {
+        "zh": "石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。",
+        "en": "Graphite and lime design with a turbine ring, with fantasy and tech turnarounds."
+      },
+      "links": [
         {
-          "id": "ai-chan-sheets-19",
-          "title": "Muse 娘 · Meta AI",
-          "attribution": "pseudonym",
-          "author": "识知不失智（作品页图片署名） / lmy414（设定板补全）",
-          "source": "https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI",
-          "url": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
-          "permissionUrl": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
-          "note": "作品页标了图片署名，原作者和原图许可仍待确认。"
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/nemotron"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/nemotron-6cd2106d5b44.html"
         }
-      ]
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。 <a href=\"https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/nemotron\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/nemotron-6cd2106d5b44.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
+    },
+    {
+      "id": "opencode-girl",
+      "name": {
+        "zh": "OpenCode 娘",
+        "en": "OpenCode Girl"
+      },
+      "aliases": [
+        "OpenCode娘",
+        "Open Code"
+      ],
+      "owner": {
+        "name": "OpenCode",
+        "company": "Anomaly",
+        "url": "https://opencode.ai/press"
+      },
+      "category": "agent-harness",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#555663",
+        "#BBB6C9",
+        "#26232F"
+      ],
+      "glyph": "码",
+      "tags": [],
+      "summary": {
+        "zh": "编程 Agent 的社区角色。独立画法和 DSH 的编队头像各有出处。",
+        "en": "Community portrayal of the coding agent, with a separate link to its DSH crew avatar."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/opencode"
+        },
+        {
+          "label": "Atlas 形象线索",
+          "url": "https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/opencode/README.md"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>编程 Agent 的社区角色。独立画法和 DSH 的编队头像各有出处。 <a href=\"https://opencode.ai/press\" rel=\"noreferrer\">工具资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/opencode\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/opencode/README.md\" rel=\"noreferrer\">Atlas 形象线索</a></li></ul>\n<p>相关档案：<a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/README.md\" rel=\"noreferrer\">DSH 编队中的 OpenCode 头像</a></p>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
     },
     {
       "id": "qwen-daxiaojie",
@@ -1348,6 +1574,72 @@
       ]
     },
     {
+      "id": "rwkv-girl",
+      "name": {
+        "zh": "RWKV 娘",
+        "en": "RWKV Girl"
+      },
+      "aliases": [
+        "鸦鸦",
+        "乌鸦娘",
+        "RWKV娘"
+      ],
+      "owner": {
+        "name": "RWKV",
+        "company": "RWKV Project",
+        "url": "https://github.com/RWKV/RWKV-LM"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#4D3368",
+        "#A985C4",
+        "#291D3A"
+      ],
+      "glyph": "鸦",
+      "tags": [],
+      "summary": {
+        "zh": "ZipZipPipe 画的深紫羽翼角色。原帖同批也发布了 Seed 娘等设计。",
+        "en": "ZipZipPipe's dark-purple, feather-winged design."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/rwkv"
+        },
+        {
+          "label": "ZipZipPipe 原动态",
+          "url": "https://www.bilibili.com/opus/1236803362705375305"
+        },
+        {
+          "label": "作者发布的角色壁纸",
+          "url": "https://www.bilibili.com/opus/1240456717734510599"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 1,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>ZipZipPipe 画的深紫羽翼角色。原帖同批也发布了 Seed 娘等设计。 <a href=\"https://github.com/RWKV/RWKV-LM\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/rwkv\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://www.bilibili.com/opus/1236803362705375305\" rel=\"noreferrer\">ZipZipPipe 原动态</a></li><li><a href=\"https://www.bilibili.com/opus/1240456717734510599\" rel=\"noreferrer\">作者发布的角色壁纸</a></li></ul>\n<p>作者的原动态和壁纸是同一角色的不同图稿，各自保留出处。</p>",
+      "prompts": [],
+      "works": [
+        {
+          "id": "zipzippipe-rwkv-portrait",
+          "title": "RWKV 娘 · 作者立绘",
+          "attribution": "pseudonym",
+          "author": "ZipZipPipe",
+          "source": "https://www.bilibili.com/opus/1236803362705375305",
+          "note": "原帖同批发布 Seed、RWKV 等设计。单件的再使用条件见作者说明。"
+        }
+      ],
+      "sheets": []
+    },
+    {
       "id": "seed-girl",
       "name": {
         "zh": "Seed 娘",
@@ -1398,6 +1690,184 @@
           "note": "上游将设定板补全标为非商用。原设与再使用范围见授权说明。"
         }
       ]
+    },
+    {
+      "id": "stepfun-girl",
+      "name": {
+        "zh": "阶跃星辰娘",
+        "en": "StepFun Girl"
+      },
+      "aliases": [
+        "StepFun",
+        "阶跃星辰",
+        "StepFun 娘"
+      ],
+      "owner": {
+        "name": "Step",
+        "company": "阶跃星辰",
+        "url": "https://huggingface.co/stepfun-ai"
+      },
+      "category": "model",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#5475AA",
+        "#A9D6F3",
+        "#242B48"
+      ],
+      "glyph": "阶",
+      "tags": [],
+      "summary": {
+        "zh": "甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。",
+        "en": "Two portraits and a prop sheet by 甶丶, with a cube lantern and pixel umbrella."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/stepfun"
+        },
+        {
+          "label": "甶丶原作者投稿",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/19"
+        },
+        {
+          "label": "作者原动态",
+          "url": "https://www.bilibili.com/opus/1250303372583501829"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 1,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。 <a href=\"https://huggingface.co/stepfun-ai\" rel=\"noreferrer\">模型资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/stepfun\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://github.com/lmy414/ai-girl-stickers/issues/19\" rel=\"noreferrer\">甶丶原作者投稿</a></li><li><a href=\"https://www.bilibili.com/opus/1250303372583501829\" rel=\"noreferrer\">作者原动态</a></li></ul>\n<p>作者投稿把两张持物立绘和一张道具图分别列出，并注明 AI 辅助创作及 CC BY-NC。原声明没有给出许可版本。</p>",
+      "prompts": [],
+      "works": [
+        {
+          "id": "stepfun-lamp-umbrella-and-props",
+          "title": "阶跃星辰娘 · 立方灯、方格伞与道具图",
+          "attribution": "pseudonym",
+          "author": "甶丶",
+          "source": "https://www.bilibili.com/opus/1250303372583501829",
+          "url": "https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/stepfun/README.md",
+          "permissionUrl": "https://github.com/lmy414/ai-girl-stickers/issues/19",
+          "note": "原作者投稿列出两张立绘与一张道具图，并声明 CC BY-NC，版本未注明。"
+        }
+      ],
+      "sheets": []
+    },
+    {
+      "id": "workbuddy-girl",
+      "name": {
+        "zh": "WorkBuddy 娘",
+        "en": "WorkBuddy Girl"
+      },
+      "aliases": [
+        "WorkBuddy娘",
+        "腾讯WorkBuddy",
+        "腾讯 WorkBuddy"
+      ],
+      "owner": {
+        "name": "WorkBuddy",
+        "company": "腾讯",
+        "url": "https://cloud.tencent.com/product/workbuddy"
+      },
+      "category": "agent-harness",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#42866E",
+        "#C6E5D7",
+        "#274938"
+      ],
+      "glyph": "伴",
+      "tags": [],
+      "summary": {
+        "zh": "腾讯办公 Agent 的奶白短发猫耳角色，设定图有奇幻书记官与办公搭档两个版本。",
+        "en": "Tencent's office agent as a white-haired catgirl, with scribe and office designs."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/workbuddy"
+        },
+        {
+          "label": "奇幻三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/workbuddy-621ec99f08b3.html"
+        },
+        {
+          "label": "科技三视图",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/workbuddy-55b83e75f361.html"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>腾讯办公 Agent 的奶白短发猫耳角色，设定图有奇幻书记官与办公搭档两个版本。 <a href=\"https://cloud.tencent.com/product/workbuddy\" rel=\"noreferrer\">工具资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/workbuddy\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/workbuddy-621ec99f08b3.html\" rel=\"noreferrer\">奇幻三视图</a></li><li><a href=\"https://xn--pssy23gqgbz2d718b.com/works/workbuddy-55b83e75f361.html\" rel=\"noreferrer\">科技三视图</a></li></ul>\n<p>相关档案：<a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/README.md\" rel=\"noreferrer\">DSH 编队中的 WorkBuddy 头像</a></p>\n<p>各图的署名和使用说明可从原作品页查看。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
+    },
+    {
+      "id": "zcode-girl",
+      "name": {
+        "zh": "ZCode 娘",
+        "en": "ZCode Girl"
+      },
+      "aliases": [
+        "Zcode娘",
+        "蒙眼狐娘",
+        "智谱 ZCode"
+      ],
+      "owner": {
+        "name": "ZCode",
+        "company": "智谱 / Z.ai",
+        "url": "https://github.com/zai-org/ZCode"
+      },
+      "category": "agent-harness",
+      "origin": "community",
+      "status": "stub",
+      "updated": "2026-12-01",
+      "license": "CC-BY-4.0",
+      "palette": [
+        "#557591",
+        "#D2E5EF",
+        "#283B52"
+      ],
+      "glyph": "狐",
+      "tags": [],
+      "summary": {
+        "zh": "智谱编程 Harness 的角色档案，保留蒙眼狐娘的图鉴入口。",
+        "en": "A blindfolded fox-girl design associated with Z.ai's coding harness."
+      },
+      "links": [
+        {
+          "label": "蓝色大肥鱼角色页",
+          "url": "https://xn--pssy23gqgbz2d718b.com/characters/zcode"
+        },
+        {
+          "label": "Atlas 形象线索",
+          "url": "https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/zcode/README.md"
+        }
+      ],
+      "maintainers": [],
+      "counts": {
+        "sheets": 0,
+        "works": 0,
+        "prompts": 0
+      },
+      "readmeHtml": "<p>智谱编程 Harness 的角色档案，保留蒙眼狐娘的图鉴入口。 <a href=\"https://github.com/zai-org/ZCode\" rel=\"noreferrer\">工具资料</a></p>\n<ul><li><a href=\"https://xn--pssy23gqgbz2d718b.com/characters/zcode\" rel=\"noreferrer\">角色作品索引</a></li><li><a href=\"https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/zcode/README.md\" rel=\"noreferrer\">Atlas 形象线索</a></li></ul>\n<p>相关档案：<a href=\"https://github.com/MJorgin/aigirls-commons/blob/main/characters/glm-fox-girl/README.md\" rel=\"noreferrer\">GLM 模型角色</a></p>\n<p>工具资料指向智谱的编程 Harness。社区作品的细节和署名以原发布页为准。</p>",
+      "prompts": [],
+      "works": [],
+      "sheets": []
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "rwkv-girl",
+  "name": {
+    "zh": "RWKV 娘",
+    "en": "RWKV Girl"
+  },
+  "aliases": [
+    "鸦鸦",
+    "乌鸦娘",
+    "RWKV娘"
+  ],
+  "owner": {
+    "name": "RWKV",
+    "company": "RWKV Project",
+    "url": "https://github.com/RWKV/RWKV-LM"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#4D3368",
+    "#A985C4",
+    "#291D3A"
+  ],
+  "glyph": "鸦",
+  "summary": {
+    "zh": "ZipZipPipe 画的深紫羽翼角色。原帖同批也发布了 Seed 娘等设计。",
+    "en": "ZipZipPipe's dark-purple, feather-winged design."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/rwkv"
+    },
+    {
+      "label": "ZipZipPipe 原动态",
+      "url": "https://www.bilibili.com/opus/1236803362705375305"
+    },
+    {
+      "label": "作者发布的角色壁纸",
+      "url": "https://www.bilibili.com/opus/1240456717734510599"
+    }
+  ]
+}

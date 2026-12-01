@@ -24,7 +24,7 @@ export const LICENSES = {
   'MIT': { commercial: true, attribution: true },
 }
 
-const CATEGORIES = ['model', 'product', 'agent-harness']
+const CATEGORIES = ['model', 'agent-harness']
 export const ORIGINS = ['official', 'community', 'hybrid']
 export const STATUSES = ['stub', 'growing', 'complete']
 

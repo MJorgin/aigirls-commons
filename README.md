@@ -4,7 +4,7 @@
 
 中文 · [English](./README.en.md)
 
-这里收录 AI 模型、应用和 Agent 的社区拟人形象。点开角色可以找原立绘、三视图、服装变体和生图提示词。各版本的作者、出处与使用条件写在档案里。
+这里收录 AI 模型和 Agent 的社区拟人形象。点开角色可以找原立绘、三视图、服装变体和生图提示词。各版本的作者、出处与使用条件写在档案里。
 
 [在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
 
@@ -44,18 +44,13 @@
 | [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 甶丶的机能外套版、Immyxxr 的女仆装版 |
 | [LongCat 娘](./characters/longcat-girl/README.md) | 美团龙猫的现代外套款 |
 | [Mistral 娘](./characters/mistral-girl/README.md) | 法棍猫猫，原帖单张立绘与社区补全 |
-
-### AI 应用与品牌
-
-| 文心一言 | 海螺 AI | Meta AI／Muse |
-| :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/ernie.webp" width="155" alt="文心一言">](./characters/ernie-girl/README.md) | [<img src="./docs/images/portraits/hailuo.webp" width="155" alt="海螺 AI">](./characters/minimax-hailuo-girl/README.md) | [<img src="./docs/images/portraits/muse.webp" width="155" alt="Meta AI／Muse">](./characters/muse-girl/README.md) |
-
-| 角色 | 档案里有什么 |
-| --- | --- |
-| [文心一言娘](./characters/ernie-girl/README.md) | ERNIE Bot 应用的蓝发轮椅少女 |
-| [海螺 AI 娘](./characters/minimax-hailuo-girl/README.md) | 上游称「MiniMax 娘（海螺 AI）」的记者造型 |
-| [Muse 娘](./characters/muse-girl/README.md) | 上游标为 Meta AI／Muse 的蓝白机能装形象 |
+| [阶跃星辰娘](./characters/stepfun-girl/README.md) | 甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。 |
+| [RWKV 娘](./characters/rwkv-girl/README.md) | ZipZipPipe 画的深紫羽翼角色。原帖同批也发布了 Seed 娘等设计。 |
+| [Gemma 娘](./characters/gemma-girl/README.md) | 红宝石猫娘，设定页有奇幻和科技两套三视图。 |
+| [蚂蚁百灵娘](./characters/ling-girl/README.md) | 黑色触角、钥匙和影子，角色页收录奇幻与科技侧三视图。 |
+| [微软 MAI 娘](./characters/mai-girl/README.md) | 奶油白长发和四色发尾，设定图分奇幻与科技版本。 |
+| [复旦 MOSS 娘](./characters/moss-girl/README.md) | 复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。 |
+| [Nemotron 娘](./characters/nemotron-girl/README.md) | 石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。 |
 
 ### Agent / Harness
 
@@ -64,6 +59,10 @@
 | [Claude Code · Clawd](./characters/claude-clawd/README.md) | 像素形象、社区桌宠版本和基础提示词 |
 | [Claude Code 娘 · Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 立绘、随编码会话做动作的桌宠 |
 | [大肥鱼指挥官 · 鱼群编队](./characters/dsh-agent-conductor/README.md) | MJorgin 为 DSH 指挥家制作的舰长和 11 位 CLI 船员头像 |
+| [Codex 娘](./characters/codex-girl/README.md) | 法典魔导师与蓝白机械龙娘，收录奇幻和科技三视图入口。 |
+| [ZCode 娘](./characters/zcode-girl/README.md) | 智谱编程 Harness 的角色档案，保留蒙眼狐娘的图鉴入口。 |
+| [OpenCode 娘](./characters/opencode-girl/README.md) | 编程 Agent 的社区角色。独立画法和 DSH 的编队头像各有出处。 |
+| [WorkBuddy 娘](./characters/workbuddy-girl/README.md) | 腾讯办公 Agent 的奶白短发猫耳角色，设定图有奇幻书记官与办公搭档两个版本。 |
 
 [![蓝发鲸鱼娘的日常装和舰长制服](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md)
 
@@ -77,7 +76,7 @@
 
 ## AIgirls Skill
 
-用 Codex 的 `$skill-installer` 安装 [`$aigirls`](./skills/aigirls/SKILL.md)，指定仓库 `MJorgin/aigirls-commons` 和目录 `skills/aigirls`。给它一个模型、应用或工具名，就能查已有角色、来源和可用提示词。
+用 Codex 的 `$skill-installer` 安装 [`$aigirls`](./skills/aigirls/SKILL.md)，指定仓库 `MJorgin/aigirls-commons` 和目录 `skills/aigirls`。给它一个模型或工具名，就能查已有角色、来源和可用提示词。
 
 - 「用 `$aigirls` 找腾讯混元的原设」会定位模型档案和作者立绘。
 - 「用 `$aigirls` 给 Qwen Code 设计制服」会找到工具形象，并给出相关的千问模型角色作为参考。
@@ -87,13 +86,13 @@
 
 ```bash
 node skills/aigirls/scripts/match.mjs "Llama" --category model
-node skills/aigirls/scripts/match.mjs "ERNIE Bot" --category product
+node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 ```
 
 ## 来源与分类
 
-分类按原设代表的对象。模型家族用 `model`，应用和品牌用 `product`，具名 Agent、CLI 或 Harness 用 `agent-harness`。同一角色换衣服、变成 Q 版或拿了另一款产品的道具，版本仍记在原角色档案里。
+分类按原设代表的对象。模型与模型家族用 `model`，具名 Agent、CLI 或 Harness 用 `agent-harness`。同一角色换衣服、变成 Q 版或拿了另一款产品的道具，版本仍记在原角色档案里。
 
 | 资料库 | 在 AIgirls 中怎么用 |
 | --- | --- |
@@ -102,7 +101,8 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | 参考图鉴入口、作者版本对照和模型子系列索引。 |
 | [鲸鱼娘资产库](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan 一致性规范](https://github.com/Neko3000/deepseek-whalechan) | 查鲸鱼娘的设定、提示词和外观细节。 |
 | [AI 萌化百科](https://github.com/SelinLee/ai-moe-atlas) / [ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) | 其他图鉴和社区创作资料。 |
-| [蓝色大肥鱼 · 投稿仓](https://github.com/lmy414/ai-girl-stickers) / [petdex](https://github.com/crafter-station/petdex) | 社区图稿与 Agent 桌宠。 |
+| [蓝色大肥鱼角色库](https://xn--pssy23gqgbz2d718b.com/characters) / [投稿仓](https://github.com/lmy414/ai-girl-stickers) | 角色档案和重点作品入口，包括奇幻与科技设定。 |
+| [petdex](https://github.com/crafter-station/petdex) | 社区 Agent 桌宠。 |
 
 每张外部作品都按其自身的来源和许可记录。使用前到作品卡核对作者、再使用条件和改编要求。本站代码采用 MIT，角色文档与图像资产的条件见说明。AIgirls 由社区维护，产品名称和商标归相应权利人。 [素材许可与署名](./LICENSE-ASSETS.md) · [代码许可](./LICENSE)
 

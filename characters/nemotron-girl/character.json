@@ -1,0 +1,42 @@
+{
+  "id": "nemotron-girl",
+  "name": {
+    "zh": "Nemotron 娘",
+    "en": "Nemotron Girl"
+  },
+  "aliases": [
+    "NVIDIA Nemotron",
+    "英伟达 Nemotron",
+    "Nemotron娘"
+  ],
+  "owner": {
+    "name": "Nemotron",
+    "company": "NVIDIA",
+    "url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#50772F",
+    "#A7E453",
+    "#313F35"
+  ],
+  "glyph": "轮",
+  "summary": {
+    "zh": "石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。",
+    "en": "Graphite and lime design with a turbine ring, with fantasy and tech turnarounds."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/nemotron"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/nemotron-6cd2106d5b44.html"
+    }
+  ]
+}

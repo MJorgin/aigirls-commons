@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util'
 const site = 'https://mjorgin.github.io/aigirls-commons/'
 const repo = 'https://github.com/MJorgin/aigirls-commons'
 const checkoutCatalog = new URL('../../../site/data/characters.json', import.meta.url)
-const categories = ['model', 'product', 'agent-harness']
+const categories = ['model', 'agent-harness']
 const modelBaseIds = new Map([
   ['claude code', 'claude-girl'],
   ['codex', 'gpt-dragon-girl'],
@@ -13,6 +13,7 @@ const modelBaseIds = new Map([
   ['grok cli', 'grok-girl'],
   ['kimi cli', 'kimi-girl'],
   ['qwen code', 'qwen-daxiaojie'],
+  ['zcode', 'glm-fox-girl'],
 ])
 
 function normalize(name) {
@@ -86,7 +87,7 @@ async function main() {
     allowPositionals: true,
   })
   if (values.help) {
-    console.log('Usage: node match.mjs "model, product, or tool name" [--category model|product|agent-harness] [--catalog FILE]')
+    console.log('Usage: node match.mjs "model or tool name" [--category model|agent-harness] [--catalog FILE]')
     return
   }
 

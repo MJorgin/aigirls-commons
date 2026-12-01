@@ -1,0 +1,42 @@
+{
+  "id": "zcode-girl",
+  "name": {
+    "zh": "ZCode 娘",
+    "en": "ZCode Girl"
+  },
+  "aliases": [
+    "Zcode娘",
+    "蒙眼狐娘",
+    "智谱 ZCode"
+  ],
+  "owner": {
+    "name": "ZCode",
+    "company": "智谱 / Z.ai",
+    "url": "https://github.com/zai-org/ZCode"
+  },
+  "category": "agent-harness",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#557591",
+    "#D2E5EF",
+    "#283B52"
+  ],
+  "glyph": "狐",
+  "summary": {
+    "zh": "智谱编程 Harness 的角色档案，保留蒙眼狐娘的图鉴入口。",
+    "en": "A blindfolded fox-girl design associated with Z.ai's coding harness."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/zcode"
+    },
+    {
+      "label": "Atlas 形象线索",
+      "url": "https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/zcode/README.md"
+    }
+  ]
+}

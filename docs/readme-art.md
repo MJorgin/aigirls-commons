@@ -54,7 +54,7 @@ Use case: stylized-concept. Create an illustrated catalog preview with EIGHT ani
 
 ## 混元与 Llama 肖像
 
-两张是根据 ZipZipPipe 的设计线索生成的 AIgirls 展示插画。红围巾和算盘对应混元，白发和羊驼耳对应 Llama。作者的初始立绘、Llama 的另一站姿与原帖页码见角色档案。 [混元](../characters/hunyuan-girl/README.md) · [Llama](../characters/llama-girl/README.md)
+两张是根据 ZipZipPipe 的设计线索生成的 AIgirls 展示插画。修订版用八角色图鉴作为线条、上色和取景参考，保留混元的红围巾与算盘、Llama 的白发和羊驼耳。原始立绘与原帖页码见角色档案。 [混元](../characters/hunyuan-girl/README.md) · [Llama](../characters/llama-girl/README.md)
 
 <details>
 <summary>生成提示词</summary>
@@ -65,9 +65,18 @@ Create a 3:2 landscape anime character catalog illustration for the AIgirls GitH
 
 </details>
 
-## 应用与品牌肖像
+<details>
+<summary>与八角色图鉴对齐的修订提示词</summary>
 
-文心一言、海螺 AI 和 Meta AI／Muse 的展示插画参考上游设定板的轮椅与短披肩、海螺与记者装、蓝白机能服与圆眼镜。 [文心一言](../characters/ernie-girl/README.md) · [海螺 AI](../characters/minimax-hailuo-girl/README.md) · [Muse](../characters/muse-girl/README.md)
+```text
+Draw two new AIgirls README character portraits as a two-column equal-width contact sheet, with each separate tile 3:4 and the full canvas 3:2. Output is cropped precisely at the 50% vertical division, so each character belongs entirely to her own half. Use IMAGE 1, the eight-character anime contact sheet, as the sole reference for rendering, line type, color, framing, face scale, and background treatment. These new cards must look like the same release as that sheet at small size. Match its clean defined manga outlines, bright clear eyes, saturated but restrained colored clothing with crisp light-and-shadow shapes, hair gloss, small graphic motifs and pale flat tinted backgrounds. Follow the original sheet's larger facial framing, similar eyes and head size and chest-to-hip composition. No desaturated fuzzy watercolor, granular paper, soft oil blending, heavy sepia or painterly scenery. Use IMAGE 2 only to identify the two characters and props. Keep identities and silhouettes as follows: LEFT, Hunyuan, black hair, rich red scarf, black-white Chinese-inspired robe, wooden abacus held high enough to show, little penguin accessory, pale warm rose background with a few sparse geometric or plum blossom motifs. RIGHT, Llama, white hair and alpaca ears, oversized ivory jacket with light lavender trim, infinity hair clip, small alpaca detail on the jacket, pale mint backdrop with delicate tiny geometric marks. Use one portrait centered at 25% x and one at 75% x with the same eye-line around y 31%, with head accessories visible. Two characters only, friendly expressions, no text, no logos, no picture frames.
+```
+
+</details>
+
+## 暂存的应用角色肖像
+
+文心一言、海螺 AI 和 Meta AI／Muse 的展示插画和来源保存在资料目录。 [文心一言](./archived-characters/ernie-girl/README.md) · [海螺 AI](./archived-characters/minimax-hailuo-girl/README.md) · [Muse](./archived-characters/muse-girl/README.md)
 
 <details>
 <summary>生成提示词</summary>

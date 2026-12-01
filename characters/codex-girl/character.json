@@ -1,0 +1,46 @@
+{
+  "id": "codex-girl",
+  "name": {
+    "zh": "Codex 娘",
+    "en": "Codex Girl"
+  },
+  "aliases": [
+    "OpenAI Codex",
+    "Codex娘",
+    "法典魔导师"
+  ],
+  "owner": {
+    "name": "Codex",
+    "company": "OpenAI",
+    "url": "https://openai.com/codex/"
+  },
+  "category": "agent-harness",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#455998",
+    "#C6D5FE",
+    "#243252"
+  ],
+  "glyph": "典",
+  "summary": {
+    "zh": "法典魔导师与蓝白机械龙娘，收录奇幻和科技三视图入口。",
+    "en": "A spellbook mage and a blue-and-white mechanical dragon, with turnaround links."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/codex"
+    },
+    {
+      "label": "奇幻三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/codex-411fff772c09.html"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/codex-e093d07283ab.html"
+    }
+  ]
+}

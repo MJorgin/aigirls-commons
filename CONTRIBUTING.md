@@ -36,7 +36,7 @@ cp -r characters/_template characters/<你的角色 id>
 | `name.zh` / `name.en` | 中文名与英文名（没有英文名就填一样的） |
 | `aliases` | 别名数组，帮助搜索 |
 | `owner.name` / `owner.company` | 属于哪个产品、哪家公司 |
-| `category` | 模型或模型家族填 `model`，AI 应用或品牌填 `product`，具名 Agent、CLI 或 Harness 填 `agent-harness`。以原设对应的对象为准，服装变体沿用角色档案。 |
+| `category` | 模型或模型家族填 `model`，具名 Agent、CLI 或 Harness 填 `agent-harness`。以原设对应的对象为准，服装变体沿用角色档案。 |
 | `origin` | `community` / `hybrid` / `official` |
 | `status` | `stub` / `growing` / `complete` |
 | `since` / `updated` | `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD`。首次出现时间待核时可省略 `since` |

@@ -1,0 +1,47 @@
+{
+  "id": "ling-girl",
+  "name": {
+    "zh": "蚂蚁百灵娘",
+    "en": "Ant Ling Girl"
+  },
+  "aliases": [
+    "百灵",
+    "蚂蚁百灵",
+    "Ant Ling",
+    "Ling 娘"
+  ],
+  "owner": {
+    "name": "Ling",
+    "company": "蚂蚁集团",
+    "url": "https://developer.ant-ling.com/zh-CN/docs/models/ling/"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#372F4D",
+    "#9D89BF",
+    "#D2CAEA"
+  ],
+  "glyph": "灵",
+  "summary": {
+    "zh": "黑色触角、钥匙和影子，角色页收录奇幻与科技侧三视图。",
+    "en": "Antennae, a key, and a shadow motif, with fantasy and tech turnarounds."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/ling"
+    },
+    {
+      "label": "奇幻三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/ling-79a96fc9564f.html"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/ling-3370dbf8dd4d.html"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "works": [
+    {
+      "id": "zipzippipe-rwkv-portrait",
+      "title": "RWKV 娘 · 作者立绘",
+      "attribution": "pseudonym",
+      "author": "ZipZipPipe",
+      "source": "https://www.bilibili.com/opus/1236803362705375305",
+      "note": "原帖同批发布 Seed、RWKV 等设计。单件的再使用条件见作者说明。"
+    }
+  ]
+}

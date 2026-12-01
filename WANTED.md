@@ -9,7 +9,7 @@
 | Llama | [已收录原立绘和作者变体](./characters/llama-girl/README.md) | 补充 Q 版立绘及三视图 |
 | 腾讯混元 | [已收录初始立绘](./characters/hunyuan-girl/README.md) | 补充 Q 版立绘及三视图 |
 | DeepSeek Harness | [已有 DSH 指挥家舰长与编队](./characters/dsh-agent-conductor/README.md) | 补充其他面向 DeepSeek Harness 的形象 |
-| Codex | Agent / Harness | 收集有出处的独立工具形象与服装变体 |
+| Codex | [已收录奇幻和科技侧三视图入口](./characters/codex-girl/README.md) | 核对其他作者版本和逐件再使用条件 |
 
 ## 认领方式
 

@@ -1,0 +1,46 @@
+{
+  "id": "stepfun-girl",
+  "name": {
+    "zh": "阶跃星辰娘",
+    "en": "StepFun Girl"
+  },
+  "aliases": [
+    "StepFun",
+    "阶跃星辰",
+    "StepFun 娘"
+  ],
+  "owner": {
+    "name": "Step",
+    "company": "阶跃星辰",
+    "url": "https://huggingface.co/stepfun-ai"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#5475AA",
+    "#A9D6F3",
+    "#242B48"
+  ],
+  "glyph": "阶",
+  "summary": {
+    "zh": "甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。",
+    "en": "Two portraits and a prop sheet by 甶丶, with a cube lantern and pixel umbrella."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/stepfun"
+    },
+    {
+      "label": "甶丶原作者投稿",
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/19"
+    },
+    {
+      "label": "作者原动态",
+      "url": "https://www.bilibili.com/opus/1250303372583501829"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "gemma-girl",
+  "name": {
+    "zh": "Gemma 娘",
+    "en": "Gemma Girl"
+  },
+  "aliases": [
+    "Gemma娘",
+    "红宝石猫娘"
+  ],
+  "owner": {
+    "name": "Gemma",
+    "company": "Google DeepMind",
+    "url": "https://deepmind.google/models/gemma/"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#9B3351",
+    "#F4D8E1",
+    "#3A4065"
+  ],
+  "glyph": "珀",
+  "summary": {
+    "zh": "红宝石猫娘，设定页有奇幻和科技两套三视图。",
+    "en": "Ruby-accented catgirl with fantasy and tech turnaround sheets."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/gemma"
+    },
+    {
+      "label": "奇幻三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/gemma-d1fe266d3c4a.html"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/gemma-254dece03023.html"
+    }
+  ]
+}

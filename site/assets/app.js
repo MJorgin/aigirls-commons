@@ -8,7 +8,7 @@ const ISSUE = (name) => `https://github.com/${REPO}/issues/new?template=${name}.
 const BLOB = (p) => `https://github.com/${REPO}/blob/main/${p}`
 
 const ORIGIN_LABEL = { community: '社区二创', official: '官方', hybrid: '社区与官方' }
-const CATEGORY_LABEL = { model: '模型与模型家族', product: 'AI 应用与品牌', 'agent-harness': 'Agent / Harness' }
+const CATEGORY_LABEL = { model: '模型与模型家族', 'agent-harness': 'Agent / Harness' }
 const STATUS_LABEL = { stub: '待补全', growing: '在长', complete: '较完整' }
 const LICENSE_URLS = {
   'CC0-1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',

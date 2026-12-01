@@ -1,0 +1,47 @@
+{
+  "id": "mai-girl",
+  "name": {
+    "zh": "微软 MAI 娘",
+    "en": "Microsoft MAI Girl"
+  },
+  "aliases": [
+    "Microsoft AI",
+    "Microsoft MAI",
+    "MAI 娘",
+    "微软MAI"
+  ],
+  "owner": {
+    "name": "MAI",
+    "company": "Microsoft",
+    "url": "https://microsoft.ai/products/"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#45768D",
+    "#D5DDD2",
+    "#C98679"
+  ],
+  "glyph": "绘",
+  "summary": {
+    "zh": "奶油白长发和四色发尾，设定图分奇幻与科技版本。",
+    "en": "Cream-white hair with pastel tips, with fantasy and tech design sheets."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/mai"
+    },
+    {
+      "label": "奇幻三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/mai-514f9995a416.html"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/mai-c67e4bd8cf04.html"
+    }
+  ]
+}

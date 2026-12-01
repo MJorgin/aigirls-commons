@@ -1,0 +1,46 @@
+{
+  "id": "workbuddy-girl",
+  "name": {
+    "zh": "WorkBuddy 娘",
+    "en": "WorkBuddy Girl"
+  },
+  "aliases": [
+    "WorkBuddy娘",
+    "腾讯WorkBuddy",
+    "腾讯 WorkBuddy"
+  ],
+  "owner": {
+    "name": "WorkBuddy",
+    "company": "腾讯",
+    "url": "https://cloud.tencent.com/product/workbuddy"
+  },
+  "category": "agent-harness",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-01",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#42866E",
+    "#C6E5D7",
+    "#274938"
+  ],
+  "glyph": "伴",
+  "summary": {
+    "zh": "腾讯办公 Agent 的奶白短发猫耳角色，设定图有奇幻书记官与办公搭档两个版本。",
+    "en": "Tencent's office agent as a white-haired catgirl, with scribe and office designs."
+  },
+  "links": [
+    {
+      "label": "蓝色大肥鱼角色页",
+      "url": "https://xn--pssy23gqgbz2d718b.com/characters/workbuddy"
+    },
+    {
+      "label": "奇幻三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/workbuddy-621ec99f08b3.html"
+    },
+    {
+      "label": "科技三视图",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/workbuddy-55b83e75f361.html"
+    }
+  ]
+}
