@@ -31,12 +31,20 @@
     "无穷符号"
   ],
   "summary": {
-    "zh": "ZipZipPipe 创作的Llama模型家族拟人。识别特征为白发、羊驼耳、宽松白外套和无穷符号，原立绘还有羊驼拖鞋。"
+    "zh": "ZipZipPipe 笔下的 Meta Llama 娘有奶白色长卷发和羊驼耳朵。蓝色无穷符号出现在发夹和宽松连帽卫衣上，帽绳末端缀着毛球。全身立绘还画出了裙摆的一圈小羊驼和毛绒拖鞋。"
   },
   "links": [
     {
       "label": "官方模型资料",
       "url": "https://github.com/meta-llama/llama-models"
+    },
+    {
+      "label": "ZipZipPipe 原立绘与署名",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html"
+    },
+    {
+      "label": "作者对再创作的说明",
+      "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
     },
     {
       "label": "上游素材档案",

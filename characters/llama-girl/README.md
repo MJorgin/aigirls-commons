@@ -1,8 +1,8 @@
 # Llama 娘
 
-ZipZipPipe 为 Meta Llama模型家族绘制的社区形象。识别特征是白发、羊驼耳、宽松白外套和无穷符号，原立绘还有羊驼拖鞋。 [官方模型资料](https://github.com/meta-llama/llama-models)
+ZipZipPipe 笔下的 Meta Llama 娘有奶白色长卷发和羊驼耳朵。蓝色无穷符号出现在发夹和宽松连帽卫衣上，帽绳末端缀着毛球。全身立绘还画出了裙摆的一圈小羊驼和毛绒拖鞋。 [官方模型资料](https://github.com/meta-llama/llama-models)
 
-[AIgirls 展示插画](../../docs/images/portraits/llama.webp)根据社区设计线索生成。下表列出作者的原作及上游归档。
+蓝色大肥鱼收录了这张立绘，来源作者记为 ZipZipPipe，单件授权标为「暂未标注」。AIgirls 的索引肖像是参照此图绘制的二创。 [原立绘与署名](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [作者对再创作的说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [AIgirls 展示肖像](../../docs/images/portraits/llama.webp)
 
 | 版本 | 原帖位置 | 文件 |
 | --- | --- | --- |

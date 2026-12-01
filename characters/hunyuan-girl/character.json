@@ -31,12 +31,24 @@
     "企鹅挂饰"
   ],
   "summary": {
-    "zh": "ZipZipPipe 创作的Hunyuan模型家族拟人。识别特征为黑发、红围巾、黑白中式长袍，手持算盘，配企鹅与太极挂饰。"
+    "zh": "ZipZipPipe 笔下的腾讯混元娘留着黑色长发，发尾泛蓝灰。红围巾垂在白毛边黑斗篷外，里面是浅蓝交领上衣和白裙。腰侧的小算盘、企鹅和蓝白太极挂坠是这版立绘容易认出的细节。"
   },
   "links": [
     {
       "label": "官方模型资料",
       "url": "https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large"
+    },
+    {
+      "label": "ZipZipPipe 原立绘与署名",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html"
+    },
+    {
+      "label": "作者 B 站原帖",
+      "url": "https://www.bilibili.com/opus/1242184338245681157"
+    },
+    {
+      "label": "作者对再创作的说明",
+      "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
     },
     {
       "label": "上游素材档案",

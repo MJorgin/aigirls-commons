@@ -6,7 +6,7 @@
 
 AIgirls is a community catalog of personified AI models and agents. Open a character profile to find original illustrations, turnarounds, outfit variants, and image prompts. Each entry records the artist, source, and known reuse terms.
 
-[Browse online](https://mjorgin.github.io/aigirls-commons/) · [Character index](#character-index) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
+[Browse online](https://mjorgin.github.io/aigirls-commons/) · [Character index](#character-index) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
 
 AIgirls generated the cover as a group portrait of eight community characters. [Lineup and prompts](./docs/readme-art.md#模型娘合照)
 
@@ -26,7 +26,7 @@ AIgirls generated the cover as a group portrait of eight community characters. [
 | :---: | :---: |
 | [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Tencent Hunyuan">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) |
 
-These AIgirls illustrations serve as links to the character profiles. Open a portrait to find the original art and its variants. [Illustration notes and prompts](./docs/readme-art.md)
+AIgirls generated these portraits for the index. The Hunyuan and Llama cards use ZipZipPipe’s original illustrations as character references. The work pages list their individual terms as unspecified. [Hunyuan original](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama original](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [Artist’s statement on fan works](https://www.bilibili.com/video/BV1bARXBYEZz/) · [Portrait notes](./docs/readme-art.md)
 
 | Character | In the archive |
 | --- | --- |
@@ -38,8 +38,8 @@ These AIgirls illustrations serve as links to the character profiles. Open a por
 | [Kimi Girl](./characters/kimi-girl/README.md) | Moonshot design |
 | [GLM Fox Girl](./characters/glm-fox-girl/README.md) | Wide-eared fox design |
 | [Qwen](./characters/qwen-daxiaojie/README.md) | Original illustration, chibi video frame, and community turnaround |
-| [Tencent Hunyuan Girl](./characters/hunyuan-girl/README.md) | ZipZipPipe's original design with a red scarf and abacus |
-| [Llama Girl](./characters/llama-girl/README.md) | ZipZipPipe's alpaca-themed design and an alternate pose |
+| [Tencent Hunyuan Girl](./characters/hunyuan-girl/README.md) | ZipZipPipe's red-scarf design with a blue-and-white outfit, small abacus, and penguin charm |
+| [Llama Girl](./characters/llama-girl/README.md) | ZipZipPipe's hoodie and alpaca slippers, plus an alternate pose |
 | [Seed Girl](./characters/seed-girl/README.md) | Purple ponytail, SEED badge, and Doubao plush |
 | [MiMo Rabbit Girl](./characters/mimo-rabbit-girl/README.md) | 甶丶's techwear design and Immyxxr's maid design |
 | [LongCat Girl](./characters/longcat-girl/README.md) | Modern jacket variant for Meituan's LongCat |
@@ -68,11 +68,39 @@ These AIgirls illustrations serve as links to the character profiles. Open a por
 
 This outfit study shows Whale Girl in a captain's uniform. Open the DSH profile for the captain and crew art used in the app. [Illustration prompt](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
-### AIgirls original character
+## Source galleries and design sheets
 
-<a href="./characters/aigirls-yeye/README.md"><img src="./characters/aigirls-yeye/sheet/turnaround.png" width="560" alt="Front, side, and back views of Yeye, the AIgirls archivist"></a>
+<details>
+<summary>Blue Fat Fish · 36 gallery links</summary>
 
-[Yeye's character profile](./characters/aigirls-yeye/README.md) · [Turnaround prompt](./characters/aigirls-yeye/prompts/turnaround.md)
+These links follow the source site's grouping, including collections such as “Git sisters.” Each work page lists its source and any published reuse terms. [Source and permissions](https://xn--pssy23gqgbz2d718b.com/about)
+
+- [DeepSeek](https://xn--pssy23gqgbz2d718b.com/characters/deepseek) · [Doubao](https://xn--pssy23gqgbz2d718b.com/characters/doubao) · [Kimi](https://xn--pssy23gqgbz2d718b.com/characters/kimi) · [Qwen](https://xn--pssy23gqgbz2d718b.com/characters/qwen)
+- [Claude](https://xn--pssy23gqgbz2d718b.com/characters/claude) · [Gemini](https://xn--pssy23gqgbz2d718b.com/characters/gemini) · [Grok](https://xn--pssy23gqgbz2d718b.com/characters/grok) · [StepFun](https://xn--pssy23gqgbz2d718b.com/characters/stepfun)
+- [GLM](https://xn--pssy23gqgbz2d718b.com/characters/glm) · [GPT](https://xn--pssy23gqgbz2d718b.com/characters/gpt) · [MiMo](https://xn--pssy23gqgbz2d718b.com/characters/mimo) · [Other characters](https://xn--pssy23gqgbz2d718b.com/characters/other)
+- [Site owner’s picks](https://xn--pssy23gqgbz2d718b.com/characters/owner-picks) · [MiniMax](https://xn--pssy23gqgbz2d718b.com/characters/minimax) · [Mistral](https://xn--pssy23gqgbz2d718b.com/characters/mistral) · [Llama](https://xn--pssy23gqgbz2d718b.com/characters/llama)
+- [Perplexity](https://xn--pssy23gqgbz2d718b.com/characters/perplexity) · [RWKV](https://xn--pssy23gqgbz2d718b.com/characters/rwkv) · [Hunyuan](https://xn--pssy23gqgbz2d718b.com/characters/hunyuan) · [Git sisters](https://xn--pssy23gqgbz2d718b.com/characters/git)
+- [NovelAI](https://xn--pssy23gqgbz2d718b.com/characters/novelai) · [Hugging Face](https://xn--pssy23gqgbz2d718b.com/characters/huggingface) · [ZCode](https://xn--pssy23gqgbz2d718b.com/characters/zcode) · [OpenCode](https://xn--pssy23gqgbz2d718b.com/characters/opencode)
+- [Codex](https://xn--pssy23gqgbz2d718b.com/characters/codex) · [Diandian](https://xn--pssy23gqgbz2d718b.com/characters/diandian) · [Gemma](https://xn--pssy23gqgbz2d718b.com/characters/gemma) · [Ling](https://xn--pssy23gqgbz2d718b.com/characters/ling)
+- [LongCat](https://xn--pssy23gqgbz2d718b.com/characters/longcat) · [MAI](https://xn--pssy23gqgbz2d718b.com/characters/mai) · [Fudan MOSS](https://xn--pssy23gqgbz2d718b.com/characters/moss) · [Muse](https://xn--pssy23gqgbz2d718b.com/characters/muse)
+- [Nemotron](https://xn--pssy23gqgbz2d718b.com/characters/nemotron) · [Unisound](https://xn--pssy23gqgbz2d718b.com/characters/unisound) · [WorkBuddy](https://xn--pssy23gqgbz2d718b.com/characters/workbuddy) · [Liangzi](https://xn--pssy23gqgbz2d718b.com/characters/liangzi)
+
+</details>
+
+<details>
+<summary>AI-chan sheets · 20 main sheets and one Grok appendix</summary>
+
+Each link opens one sheet at revision `220d256`. lmy414 credits the original artists and limits the completed material to noncommercial use. The credits table records the original image’s terms separately, including cases where the artist or terms are unknown. [Credits and permissions by sheet (Chinese)](./docs/upstream-catalog.md) · [Upstream terms](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
+
+- [01 GLM fox](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [02 GPT white dragon](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [03 DeepSeek whale girl](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [04 ERNIE Bot](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [05 Qwen](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [06 Kimi](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [07 Seed](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [08 Hailuo AI](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [09 Grok](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [10 Gemini](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [11 Claude](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [12a DeepSeek winter outfit I](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/12_DeepSeek%E5%A8%98_Q%E7%89%88%E5%86%AC%E8%A3%85/%E5%86%AC%E8%A3%85%E5%B0%8F%E8%82%A5%E9%B1%BC/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [12b DeepSeek winter outfit II](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/12_DeepSeek%E5%A8%98_Q%E7%89%88%E5%86%AC%E8%A3%85/%E5%86%AC%E8%A3%85%E5%B0%8F%E8%82%A5%E9%B1%BC2/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [13 GPT white-and-lilac chibi](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/13_GPT%E5%A8%98_Q%E7%89%88%E7%99%BD%E7%B4%AB%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [14 DeepSeek with Claude badge](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/14_DeepSeek%E5%A8%98_Claude%E5%B7%A5%E7%89%8C%E5%B7%A5%E4%BD%9C%E6%9C%8D/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [15 MiMo techwear](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [16 MiMo maid outfit](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/16_MiMo%E5%85%94%E5%A8%98_Immyxxr_%E5%A5%B3%E4%BB%86%E8%A3%85/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [17 LongCat jacket](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/17_LongCat%E5%A8%98_%E7%BE%8E%E5%9B%A2%E9%BE%99%E7%8C%AB_%E7%8E%B0%E4%BB%A3%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [18 Mistral](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/18_Mistral%E5%A8%98_%E6%B3%95%E6%A3%8D%E7%8C%AB%E7%8C%AB/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [19 Meta AI / Muse](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+
+[Appendix · Grok outfit with leg rings](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E8%85%BF%E7%8E%AF%E9%9C%B2%E8%82%A4%E7%89%88/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+
+</details>
 
 ## AIgirls Skill
 
@@ -97,7 +125,7 @@ Each category describes what the original design represents. Models and model fa
 | Source | How AIgirls uses it |
 | --- | --- |
 | [AI-chan character sheets](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | The pinned snapshot has 19 numbered entries comprising 20 main sheets and a Grok appendix. See the [classification audit](./docs/upstream-catalog.md) for their profile links. |
-| [ai-girls asset archive](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | Original illustrations, chibi video frames, turnarounds, and artist credits. This is the source for the Hunyuan and Llama records. |
+| [ai-girls asset archive](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | Original illustrations, chibi video frames, turnarounds, and artist credits. Includes the Pixiv page numbers for Hunyuan and Llama. |
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | A reference for portrait navigation, comparisons between different artists' designs, and model-branch indexing. |
 | [DeepSeek Whale Girl archive](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan consistency guide](https://github.com/Neko3000/deepseek-whalechan) | Whale Girl's design, prompts, and visual details. |
 | [AI Moe Atlas](https://github.com/SelinLee/ai-moe-atlas) / [ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) | Additional catalogs and community references. |

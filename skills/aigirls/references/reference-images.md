@@ -13,6 +13,12 @@ Inspect the images and assign each a role in the generation prompt. Pass the ima
 
 If references suggest different choices for the same role, follow the user's latest requirement for that trait. For a group, list the cast in final screen order with a short visual anchor per person. Specify the exact label spelling and case, its placement relative to each character, and the intended crop and aspect ratio. Allow room for labels and silhouettes at the final display size.
 
+## Check a character against a named archive
+
+When the user names a gallery, open the individual work page and inspect the artwork at a readable size. Record the artist, variant and work URL. Check the work-specific terms and any separate artist statement before supplying the image to the generation tool. If only a description or a previous render is available, link the source and identify which visual details remain unverified.
+
+For a redraw, pass the verified artwork as the identity reference and the approved portrait series as the rendering reference. Compare the result side by side with the original at thumbnail size. Check distinctive details such as where Hunyuan carries her small abacus and how the drawstrings on Llama’s hoodie end in pom-poms. Include the original work link with the published fan illustration.
+
 ## Revise and review
 
 - For targeted feedback, name the specific changes and preserve established decisions about identity, outfit, composition, and text unless the feedback changes them. Translate visual feedback into observable adjustments. For example, bring the waistline down and reduce oversized soles when legs look elongated. Use flat color, drawn details, and soft contact shadows when a stage looks too photographic.

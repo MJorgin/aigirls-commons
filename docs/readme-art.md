@@ -2,6 +2,8 @@
 
 以下插画由 AIgirls 使用内置图像工具生成，用于 README 展示。人物造型按社区设定演绎。原设作者、上游材料和各版使用条件见对应档案。
 
+封面与八张肖像沿用 ZipZipPipe 的角色造型。其中鲸鱼娘的原型来自上善无形，ZipZipPipe 为她设计了女仆装并加入 DeepSeek 元素。AIgirls 将她重绘为索引肖像、合照成员和舰长换装示例；这些图中的鲸鱼娘衍生内容沿用 CC BY-NC-SA 4.0。 [作者声明](https://www.bilibili.com/video/BV1tE9XBbErS/) · [许可条款](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) · [原型与二次设计署名记录](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md)
+
 ## 模型娘合照
 
 [README 横幅](./images/aigirls-model-lineup-watercolor.webp)把八位角色排成一列女团合照，每位角色头顶标有对应的英文模型名。角色外观来自八角色肖像，站姿参考用户提供的女团合影。修订版调整了人物腿身比例，以淡蓝紫水彩、手绘栏杆和柔和投影表现舞台。 [可复用的参考图流程](../skills/aigirls/references/reference-images.md)
@@ -54,25 +56,14 @@ Use case: stylized-concept. Create an illustrated catalog preview with EIGHT ani
 
 ## 混元与 Llama 肖像
 
-两张是根据 ZipZipPipe 的设计线索生成的 AIgirls 展示插画。修订版用八角色图鉴作为线条、上色和取景参考，保留混元的红围巾与算盘、Llama 的白发和羊驼耳。原始立绘与原帖页码见角色档案。 [混元](../characters/hunyuan-girl/README.md) · [Llama](../characters/llama-girl/README.md)
+角色参考使用蓝色大肥鱼收录的两张 ZipZipPipe 全身立绘。八角色肖像用于对齐取景、线条、底色和上色。两张原画的作品页标为「暂未标注」，作者在 B 站视频简介另有关于再创作的说明。 [混元原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama 原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [作者说明](https://www.bilibili.com/video/BV1bARXBYEZz/)
 
-<details>
-<summary>生成提示词</summary>
+| 展示卡 | 取自原作的细节 |
+| --- | --- |
+| [混元](./images/portraits/hunyuan.webp) | 发尾渐蓝的黑长发、红围巾、白毛边黑斗篷与浅蓝内衫。小算盘在腰侧，与企鹅、太极坠饰相邻。 |
+| [Llama](./images/portraits/llama.webp) | 羊驼耳、奶白卷发、蓝色无穷符号发夹、带毛球抽绳的宽松连帽卫衣。全身原作还画有羊驼拖鞋。 |
 
-```text
-Create a 3:2 landscape anime character catalog illustration for the AIgirls GitHub README. A two-column contact sheet with two independent equal rectangular tiles, exactly 50% vertical division, no dividers or gaps. Each tile depicts one adult female AI fan-personification from head to waist, a chest-height slightly editorial framing in the established modern detailed manga style. Illustrate from these design cues, as new outfits/poses drawn for a catalog; no text, lettering, company logos or watermarks. Left half: Hunyuan, soft black hair, vivid red long scarf, black-and-white Chinese-inspired long gown with crossed collar and modest silhouette, gently holding a small traditional wooden abacus, small penguin-shaped accessory on the scarf, understated ink-wash swirl on dusty rose and ivory behind her. Right half: Llama, pure white fluffy hair, distinct upright alpaca ears, oversized white jacket with cozy cream soft collar, soft violet eyes, tiny abstract infinity-shaped ornament, small alpaca mascot patch in cream wool, playful tender smile against soft sage and cream; blue lavender lining adds contrast. Both faces clearly distinct, silhouettes and props readable at 150-pixel tile width, no crossed boundaries. Top of each tile has breathing room. Restrained pretty ink line work and painted light, pale backdrops and coordinated expressive faces like individual project portrait cards.
-```
-
-</details>
-
-<details>
-<summary>与八角色图鉴对齐的修订提示词</summary>
-
-```text
-Draw two new AIgirls README character portraits as a two-column equal-width contact sheet, with each separate tile 3:4 and the full canvas 3:2. Output is cropped precisely at the 50% vertical division, so each character belongs entirely to her own half. Use IMAGE 1, the eight-character anime contact sheet, as the sole reference for rendering, line type, color, framing, face scale, and background treatment. These new cards must look like the same release as that sheet at small size. Match its clean defined manga outlines, bright clear eyes, saturated but restrained colored clothing with crisp light-and-shadow shapes, hair gloss, small graphic motifs and pale flat tinted backgrounds. Follow the original sheet's larger facial framing, similar eyes and head size and chest-to-hip composition. No desaturated fuzzy watercolor, granular paper, soft oil blending, heavy sepia or painterly scenery. Use IMAGE 2 only to identify the two characters and props. Keep identities and silhouettes as follows: LEFT, Hunyuan, black hair, rich red scarf, black-white Chinese-inspired robe, wooden abacus held high enough to show, little penguin accessory, pale warm rose background with a few sparse geometric or plum blossom motifs. RIGHT, Llama, white hair and alpaca ears, oversized ivory jacket with light lavender trim, infinity hair clip, small alpaca detail on the jacket, pale mint backdrop with delicate tiny geometric marks. Use one portrait centered at 25% x and one at 75% x with the same eye-line around y 31%, with head accessories visible. Two characters only, friendly expressions, no text, no logos, no picture frames.
-```
-
-</details>
+重画时，以两张原立绘分别确定人物、服装、道具位置；按八人肖像的脸部大小画到胯部，分别使用浅蓝和淡紫背景。生成后对照原图核查发夹、领口、腰间道具，并检查两张缩略图的裁切。
 
 ## 暂存的应用角色肖像
 

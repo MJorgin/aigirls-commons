@@ -75,6 +75,7 @@ function characterInfo(character) {
     archive: `${repo}/tree/main/characters/${encodeURIComponent(character.id)}`,
     profile: `${site}character.html?id=${encodeURIComponent(character.id)}`,
     summary: character.summary?.zh ?? null,
+    links: character.links ?? [],
     sheets: (character.sheets ?? []).map(assetInfo),
     works: (character.works ?? []).map(assetInfo),
     prompts: (character.prompts ?? []).map(({ id, title, raw }) => ({ id, title, text: raw })),

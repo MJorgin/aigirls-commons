@@ -6,7 +6,7 @@
 
 这里收录 AI 模型和 Agent 的社区拟人形象。点开角色可以找原立绘、三视图、服装变体和生图提示词。各版本的作者、出处与使用条件写在档案里。
 
-[在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
+[在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
 
 封面为 AIgirls 生成的社区角色合照。 [角色站位与提示词](./docs/readme-art.md#模型娘合照)
 
@@ -26,7 +26,7 @@
 | :---: | :---: |
 | [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) |
 
-上图是 AIgirls 为索引生成的展示插画。点图可查看原画出处与不同设计版本。 [插画说明与提示词](./docs/readme-art.md)
+以上肖像均为 AIgirls 生成的展示图。混元和 Llama 参考 ZipZipPipe 的原立绘绘制。两张作品页的单件授权均标为「暂未标注」，作者另在视频简介中说明自己的图可以再创作。 [混元原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama 原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [作者说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [插画与参考记录](./docs/readme-art.md)
 
 | 角色 | 档案里有什么 |
 | --- | --- |
@@ -38,8 +38,8 @@
 | [Kimi 娘](./characters/kimi-girl/README.md) | 月之暗面版本 |
 | [智谱 GLM 娘](./characters/glm-fox-girl/README.md) | 阔耳狐娘 |
 | [千问大小姐](./characters/qwen-daxiaojie/README.md) | 作者立绘、视频 Q 版截帧、社区补全三视图 |
-| [腾讯混元娘](./characters/hunyuan-girl/README.md) | ZipZipPipe 初始立绘，红围巾与算盘 |
-| [Llama 娘](./characters/llama-girl/README.md) | ZipZipPipe 羊驼娘原立绘与另一站姿 |
+| [腾讯混元娘](./characters/hunyuan-girl/README.md) | ZipZipPipe 原立绘，红围巾、蓝白衣裙，腰侧有小算盘与企鹅挂饰 |
+| [Llama 娘](./characters/llama-girl/README.md) | ZipZipPipe 羊驼娘的居家卫衣、羊驼拖鞋与另一站姿 |
 | [Seed 娘](./characters/seed-girl/README.md) | 紫发高马尾、SEED 工牌与豆包玩偶 |
 | [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 甶丶的机能外套版、Immyxxr 的女仆装版 |
 | [LongCat 娘](./characters/longcat-girl/README.md) | 美团龙猫的现代外套款 |
@@ -68,11 +68,39 @@
 
 上图是鲸鱼娘的换装示例。点图查看 DSH 项目里实际使用的舰长和船员头像。 [示例提示词](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
-### AIgirls 原创
+## 上游角色与设定板
 
-<a href="./characters/aigirls-yeye/README.md"><img src="./characters/aigirls-yeye/sheet/turnaround.png" width="560" alt="AIgirls 档案员页页的正面、侧面和背面设定图"></a>
+<details>
+<summary>蓝色大肥鱼 · 36 个角色与分组入口</summary>
 
-[页页设定卡](./characters/aigirls-yeye/README.md) · [三视图提示词](./characters/aigirls-yeye/prompts/turnaround.md)
+以下沿用原站分组，包括「Git 三姐妹」和「其他角色」等合集。打开分组，再点具体作品，即可查看原图、作者与授权记录。 [原站版权说明](https://xn--pssy23gqgbz2d718b.com/about)
+
+- [DeepSeek](https://xn--pssy23gqgbz2d718b.com/characters/deepseek) · [豆包](https://xn--pssy23gqgbz2d718b.com/characters/doubao) · [Kimi](https://xn--pssy23gqgbz2d718b.com/characters/kimi) · [通义千问](https://xn--pssy23gqgbz2d718b.com/characters/qwen)
+- [Claude](https://xn--pssy23gqgbz2d718b.com/characters/claude) · [Gemini](https://xn--pssy23gqgbz2d718b.com/characters/gemini) · [Grok](https://xn--pssy23gqgbz2d718b.com/characters/grok) · [阶跃星辰](https://xn--pssy23gqgbz2d718b.com/characters/stepfun)
+- [GLM](https://xn--pssy23gqgbz2d718b.com/characters/glm) · [GPT](https://xn--pssy23gqgbz2d718b.com/characters/gpt) · [MiMo](https://xn--pssy23gqgbz2d718b.com/characters/mimo) · [其他角色](https://xn--pssy23gqgbz2d718b.com/characters/other)
+- [站长自用](https://xn--pssy23gqgbz2d718b.com/characters/owner-picks) · [MiniMax](https://xn--pssy23gqgbz2d718b.com/characters/minimax) · [Mistral](https://xn--pssy23gqgbz2d718b.com/characters/mistral) · [Llama](https://xn--pssy23gqgbz2d718b.com/characters/llama)
+- [Perplexity](https://xn--pssy23gqgbz2d718b.com/characters/perplexity) · [RWKV](https://xn--pssy23gqgbz2d718b.com/characters/rwkv) · [混元](https://xn--pssy23gqgbz2d718b.com/characters/hunyuan) · [Git三姐妹](https://xn--pssy23gqgbz2d718b.com/characters/git)
+- [NovelAI](https://xn--pssy23gqgbz2d718b.com/characters/novelai) · [Hugging Face](https://xn--pssy23gqgbz2d718b.com/characters/huggingface) · [ZCode](https://xn--pssy23gqgbz2d718b.com/characters/zcode) · [OpenCode](https://xn--pssy23gqgbz2d718b.com/characters/opencode)
+- [Codex](https://xn--pssy23gqgbz2d718b.com/characters/codex) · [点点](https://xn--pssy23gqgbz2d718b.com/characters/diandian) · [Gemma](https://xn--pssy23gqgbz2d718b.com/characters/gemma) · [百灵](https://xn--pssy23gqgbz2d718b.com/characters/ling)
+- [LongCat](https://xn--pssy23gqgbz2d718b.com/characters/longcat) · [MAI](https://xn--pssy23gqgbz2d718b.com/characters/mai) · [复旦MOSS](https://xn--pssy23gqgbz2d718b.com/characters/moss) · [Muse](https://xn--pssy23gqgbz2d718b.com/characters/muse)
+- [Nemotron](https://xn--pssy23gqgbz2d718b.com/characters/nemotron) · [云知声](https://xn--pssy23gqgbz2d718b.com/characters/unisound) · [WorkBuddy](https://xn--pssy23gqgbz2d718b.com/characters/workbuddy) · [梁子](https://xn--pssy23gqgbz2d718b.com/characters/liangzi)
+
+</details>
+
+<details>
+<summary>AI 娘设定图集 · 20 张主设定板及 Grok 附录</summary>
+
+链接直达固定版本 `220d256` 的单张设定板。lmy414 的补全部分限非商业使用，引用须保留原作者署名。逐件表另列原图作者、出处和已知许可，未确认的项目也有标记。 [逐件署名与授权](./docs/upstream-catalog.md) · [上游授权原文](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
+
+- [01 GLM 阔耳狐](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [02 GPT 白龙](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [03 DeepSeek 鲸鱼娘](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [04 文心一言](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [05 通义千问](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [06 Kimi](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [07 Seed](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [08 海螺 AI](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/08_MiniMax%E5%A8%98_%E6%B5%B7%E8%9E%BAAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [09 Grok](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [10 Gemini](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [11 Claude](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [12a DeepSeek 冬装一](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/12_DeepSeek%E5%A8%98_Q%E7%89%88%E5%86%AC%E8%A3%85/%E5%86%AC%E8%A3%85%E5%B0%8F%E8%82%A5%E9%B1%BC/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [12b DeepSeek 冬装二](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/12_DeepSeek%E5%A8%98_Q%E7%89%88%E5%86%AC%E8%A3%85/%E5%86%AC%E8%A3%85%E5%B0%8F%E8%82%A5%E9%B1%BC2/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [13 GPT 白紫龙娘 Q 版](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/13_GPT%E5%A8%98_Q%E7%89%88%E7%99%BD%E7%B4%AB%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [14 DeepSeek · Claude 工牌工作服](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/14_DeepSeek%E5%A8%98_Claude%E5%B7%A5%E7%89%8C%E5%B7%A5%E4%BD%9C%E6%9C%8D/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [15 MiMo 机能外套](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+- [16 MiMo 女仆装](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/16_MiMo%E5%85%94%E5%A8%98_Immyxxr_%E5%A5%B3%E4%BB%86%E8%A3%85/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [17 LongCat 现代外套](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/17_LongCat%E5%A8%98_%E7%BE%8E%E5%9B%A2%E9%BE%99%E7%8C%AB_%E7%8E%B0%E4%BB%A3%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [18 Mistral](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/18_Mistral%E5%A8%98_%E6%B3%95%E6%A3%8D%E7%8C%AB%E7%8C%AB/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [19 Meta AI／Muse](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/19_Muse%E5%A8%98_Meta_AI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+
+[附录 · Grok 腿环服装变体](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E8%85%BF%E7%8E%AF%E9%9C%B2%E8%82%A4%E7%89%88/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
+
+</details>
 
 ## AIgirls Skill
 
@@ -97,7 +125,7 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 | 资料库 | 在 AIgirls 中怎么用 |
 | --- | --- |
 | [AI 娘设定图集](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | 固定快照的 19 个编号里有 20 张主设定板和一张 Grok 附录。各板的分类和档案入口见[逐项核对](./docs/upstream-catalog.md)。 |
-| [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | 核对原立绘、Q 版视频截帧、三视图与作者出处。混元和 Llama 来自这里。 |
+| [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | 核对原立绘、Q 版视频截帧、三视图与作者出处。含混元和 Llama 的 Pixiv 合集页码。 |
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | 参考图鉴入口、作者版本对照和模型子系列索引。 |
 | [鲸鱼娘资产库](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan 一致性规范](https://github.com/Neko3000/deepseek-whalechan) | 查鲸鱼娘的设定、提示词和外观细节。 |
 | [AI 萌化百科](https://github.com/SelinLee/ai-moe-atlas) / [ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) | 其他图鉴和社区创作资料。 |
