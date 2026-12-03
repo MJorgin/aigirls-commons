@@ -41,9 +41,9 @@ Preserve the present characters left to right exactly: DeepSeek (blue whale woma
 
 </details>
 
-## 八角色肖像
+## 首版八角色肖像
 
-[README 中的八角色图鉴](../README.md#模型与模型家族)用一张八格图生成后，按格导出独立 WebP。生成参考为用户提供的八角色外观图，原设出处可从每张卡片打开。
+首版八张肖像从同一张八格图导出，人物外观参考用户提供的角色图。当前图鉴共有十二张展示卡。 [模型图鉴](../README.md#模型与模型家族)
 
 <details>
 <summary>肖像生成提示词</summary>
@@ -64,6 +64,53 @@ Use case: stylized-concept. Create an illustrated catalog preview with EIGHT ani
 | [Llama](./images/portraits/llama.webp) | 羊驼耳、奶白卷发、蓝色无穷符号发夹、带毛球抽绳的宽松连帽卫衣。全身原作还画有羊驼拖鞋。 |
 
 重画时，以两张原立绘分别确定人物、服装、道具位置；按八人肖像的脸部大小画到胯部，分别使用浅蓝和淡紫背景。生成后对照原图核查发夹、领口、腰间道具，并检查两张缩略图的裁切。
+
+## 豆包与 MiMo 肖像
+
+两张图都用内置 imagegen 生成，以 README 图鉴截图中的线条、脸部比例和带纹样的浅色背景为画风参考。
+
+| 展示卡 | 造型依据与改动 |
+| --- | --- |
+| [豆包大模型 · Seed](./images/portraits/doubao.webp) | 参考中国区 App Store 16.0.0 版公开头像的深棕侧分短发、红围巾和深色上衣。把 3D 头像转绘为 2D 肖像，并补画冬装和蒸包挂件。品牌标识与原头像归相应权利人。 [豆包 App Store 页面](https://apps.apple.com/cn/app/id6459478672) · [16.0.0 版图标](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ee/99/ddee9947-4675-c455-22e8-13d699a59d94/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/512x512bb.jpg) · [豆包大模型资料](https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity) |
+| [MiMo 兔娘](./images/portraits/mimo.webp) | 参考甶丶的机能款三视图，保留橙白外套、兔耳、橙色挑染与白兔玩偶，改画为同系列的半身构图。来源页标注 CC BY-NC，版本未列明。展示图按署名、非商业方式发布。 [甶丶原设及授权记录](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) |
+
+<details>
+<summary>两张肖像的生成提示词</summary>
+
+**豆包**
+
+```text
+Create a single vertical 3:4 anime artbook character card for the AIgirls GitHub README. Image 1 is the fixed gallery style only: crisp refined outlined anime cells with colored cel shadows, intricate but readable clothing details, confident graphite-thin dark colored lines, subtle paper texture and a clear pastel patterned backdrop. Match the camera distance, adult young woman face scale, visible hands and upper-thigh crop from those portraits. Image 2 is the latest public Doubao winter app avatar, the identity reference: straight smooth jet-brown chin-length asymmetrical side-parted bob, its swept hair covering one ear, soft warm dark-brown eyes, strong simple brows, small gentle recognizable smile, wrapped warm vermilion knit scarf and plain charcoal top, pale sky blue around her. Turn that 3D avatar identity into beautiful original 2D anime line art, preserving silhouette and normal human ears. Invent a practical contemporary layered charcoal winter coat with subtle dark stitching and a white neckline, deep red scarf fitting closely with one trailing end. One relaxed hand near scarf, other holds a small understated steamed-bun enamel charm on the bag strap at waist. Background: icy pastel blue with quiet thin curving vapor motifs, delicately printed like the other existing portrait cards. Keep face distinctly dark-haired and short-haired, centered and readable at 155px. Leave breathing room on top then crop at upper thighs. No circle crop, no text, logos, watermark, frames, 3D rendering, hair clips, gold hairpins, braid, hat, headdress, animal ears, long hair, oversized eyes, school uniform, ball gown or hanfu.
+```
+
+**MiMo**
+
+```text
+Create a single vertical 3:4 portrait card of the MiMo Rabbit Girl from reference image 2, redrawn to sit comfortably in the anime artbook portrait gallery in reference image 1. Reference 1 is for rendering and layout only: crisp colored anime linework, textured but sharp cel shadows, bright clear eyes, high-quality fabric detail, subtle printed pattern over a pastel background, portrait framed from the tips of her accessories to upper thighs, with center emphasis on face and signature costume. Reference 2 alone defines MiMo's identity. Preserve very long, silver white twin tails with established bright orange inner streaks and black/orange ribbon bands, tall actual rabbit ear silhouette in white with orange inner surface and little black band hardware, clear amber orange eyes with a gentle quietly confident expression, orange X-shaped hairclip, vivid signal-orange/white color-block techwear windbreaker with black straps and buckles, plain white hood underneath with orange drawstrings, charcoal pleated skirt. Place her little plain white rabbit plush with orange inner ears in one hand at hip height visibly above the crop. Keep the outfit's recognizable techwear silhouette, including its white blocks. Aim for the adult young woman proportions and scale of the reference gallery, with bright white and orange separation and an understated apricot backdrop with tiny faint squares like a technical paper pattern. Leave a little sky above rabbit ears. A single subject in three-quarter standing pose, hands anatomically clear. No logos, lettering, text, watermark, labels, frames, additional people, maid dress, or ornate gown.
+```
+
+</details>
+
+## 十二张展示卡的修订
+
+这版用内置 imagegen 重绘。人物服装、发饰和道具按下表的原图与配饰拆解；先前的卡片只提供取景、线条和背景色。AI 娘设定板由 lmy414 整理和补全。原设的许可按各作品记录，基于设定板的展示图按署名、非商业方式使用。 [固定提交与上游授权](./upstream-catalog.md)
+
+| 展示卡 | 本次参考 | 对照部件 |
+| --- | --- | --- |
+| [DeepSeek 鲸鱼娘](./images/portraits/deepseek.webp) | [设定板 03](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E9%B2%B8%E9%B1%BC%E5%A5%B3%E4%BB%86.png) | 白色荷叶边头饰、鳍耳上的小蓝结、颈间蓝宝石和围裙鲸鱼刺绣。 |
+| [GPT 龙娘](./images/portraits/gpt.webp) | [设定板 02](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E4%B8%89%E8%A7%86%E5%9B%BE_%E7%99%BD_%E6%88%90%E5%B9%B4_GPT%E5%A8%98.png) | 白色龙角、编结白花与流苏、两侧腰饰和挂有晶坠的银链。 |
+| [Claude 娘](./images/portraits/claude.webp) | [设定板 11](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E6%A9%98%E5%8F%91%E6%8C%81%E4%B9%A6.jpg) | 橘色菊花头饰与黑蝴蝶结、菊花领针、短披肩和皮面纹章书。 |
+| [Gemini 娘](./images/portraits/gemini.webp) | [设定板 10](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/10_Gemini%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E5%9B%9B%E8%A7%92%E6%98%9F%E7%8C%AB%E8%80%B3.jpg) | 左粉右金异色瞳、侧发髻、虹彩四角星发饰与胸饰。 |
+| [Grok 娘](./images/portraits/grok.webp) | [设定板 09](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E6%8C%81X%E6%88%98%E6%96%A7.jpg) | 黑金月牙尖冠、蝙蝠翼发带、斜针圆环徽记和 X 战斧。 |
+| [Kimi 娘](./images/portraits/kimi.webp) | [设定板 06](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E5%85%A8%E8%BA%AB.png) | 银月牙与黑三棱镜、彩光、K 字领结、星空披肩和长笛。 |
+| [智谱 GLM 娘](./images/portraits/glm.webp) | [设定板 01](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E5%85%A8%E8%BA%AB.png) | 闭眼纹睡眠眼罩、Z 牌双铃、黑尾白梢和黑色 Z 书。 |
+| [千问大小姐](./images/portraits/qwen.webp) | [设定板 05](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E5%85%A8%E8%BA%AB.jpg) | 白边斜帽、蓝底三瓣徽记、白手套、蓝白折扇与手袋。 |
+| [腾讯混元娘](./images/portraits/hunyuan.webp) | [ZipZipPipe 原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) | 金簪和浅蓝坠饰、红围巾，腰侧的小算盘、企鹅和太极吊坠。 |
+| [Llama 娘](./images/portraits/llama.webp) | [ZipZipPipe 原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) | 蓝色无穷符号发夹与小白叉、毛球抽绳、袖袋与腰间吊牌。 |
+| [豆包大模型 · Seed](./images/portraits/doubao.webp) | [品牌方公开头像](https://apps.apple.com/cn/app/id6459478672) | 公开头像里的侧分短发、红围巾和深色衣领。头像以下采用简洁冬装。 |
+| [MiMo 兔娘](./images/portraits/mimo.webp) | [设定板 15](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [板件所用原图](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E8%A3%81%E5%88%87/%E6%AD%A3%E9%9D%A2.png) | 带扣件的机械兔耳头箍、橙色叉形发夹、米字瞳与白兔玩偶。 |
+
+DeepSeek 鲸鱼娘的原型由上善无形创作，ZipZipPipe 加入 DeepSeek 元素和女仆服。GPT、Claude、Gemini、Grok、Kimi、GLM、千问、混元与 Llama 的原设为 ZipZipPipe，MiMo 机能服由甶丶设计。校对时核查手部、头饰和道具，再以 README 缩略图尺寸检查裁切。 [逐件署名与使用条件](./upstream-catalog.md) · [豆包头像版本和 MiMo 授权](#豆包与-mimo-肖像)
 
 ## 暂存的应用角色肖像
 

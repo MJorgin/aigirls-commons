@@ -2,6 +2,10 @@
 
 收录甶丶的机能外套版和 Immyxxr 的女仆装，两份原设分别署名。
 
+## 机能外套肖像
+
+AIgirls 根据甶丶的三视图重画了机械兔耳头箍、橙色叉形发夹、米字瞳和橙白机能外套，用于 README 图鉴。原图作者为甶丶，作品页标注 CC BY-NC，版本未列明。本展示肖像按署名、非商业方式发布。 [展示肖像](../../docs/images/portraits/mimo.webp) · [甶丶原设及授权记录](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
+
 ## 设定图
 
 - **MiMo 兔娘 · 机能外套**。来源页把这一版原图标为 CC BY-NC，并写明允许该站收录与提供下载。 [设定板预览](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [上游目录](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97)

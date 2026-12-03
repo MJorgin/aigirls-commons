@@ -4,6 +4,10 @@ ZipZipPipe 的紫发高马尾角色，工牌写有 SEED，怀抱豆包玩偶。�
 
 另有豆包应用的官方短发头像和独立设计的 Seedance 娘，分别来自各自的来源。 [豆包官方头像档案](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c/characters/doubao) · [独立 Seedance 设计资料](https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/seedance/README.md)
 
+## 豆包冬装肖像
+
+AIgirls 为豆包大模型系列绘制的非官方肖像。参考豆包正版 App 的冬季头像，保留深棕侧分短发、红围巾和深色上衣，头像以下补画简洁冬装。原头像由品牌方发布。 [展示肖像](../../docs/images/portraits/doubao.webp) · [豆包 App Store 页面](https://apps.apple.com/cn/app/id6459478672) · [豆包大模型资料](https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
+
 ## 设定图
 
 - **豆包 Seed 娘 · 紫发高马尾**。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 [设定板预览](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [上游目录](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98)

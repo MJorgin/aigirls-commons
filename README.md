@@ -4,7 +4,7 @@
 
 中文 · [English](./README.en.md)
 
-这里收录 AI 模型和 Agent 的社区拟人形象。点开角色可以找原立绘、三视图、服装变体和生图提示词。各版本的作者、出处与使用条件写在档案里。
+AIgirls 收录 AI 模型和 Agent 的拟人形象。按角色查原画、三视图、服装变体和生图提示词，署名与使用条件随作品记录。
 
 [在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
 
@@ -16,32 +16,38 @@
 
 | DeepSeek 鲸鱼娘 | GPT 龙娘 | Claude 娘 | Gemini 娘 |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek 鲸鱼娘">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT 龙娘">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude 娘">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini 娘">](./characters/gemini-girl/README.md) |
+| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek 鲸鱼娘，白色头饰、蓝色鳍耳和鲸鱼刺绣围裙">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT 龙娘，白色龙角与银白编结花饰">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude 娘，橘色菊花头饰、黑色领结和纹章书">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini 娘，紫发猫耳与虹彩四角星">](./characters/gemini-girl/README.md) |
+| [设定板 03](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 02](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 11](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 10](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
 | Grok 娘 | Kimi 娘 | 智谱 GLM 娘 | 千问大小姐 |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok 娘">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi 娘">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="智谱 GLM 娘">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="千问大小姐">](./characters/qwen-daxiaojie/README.md) |
+| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok 娘，月牙尖冠和黑金 X 形战斧">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi 娘，银色月牙棱镜发饰与长笛">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="智谱 GLM 娘，黑色狐耳、睡眠眼罩和 Z 书">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="千问大小姐，带徽章的斜帽、白手套和折扇">](./characters/qwen-daxiaojie/README.md) |
+| [设定板 09](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 06](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 01](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [设定板 05](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
-| 腾讯混元 | Meta Llama |
-| :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) |
+| 腾讯混元 | Meta Llama | 豆包大模型 · Seed | 小米 MiMo |
+| :---: | :---: | :---: | :---: |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元娘，金簪、红围巾与腰间企鹅挂饰">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama 娘，蓝色无穷符号发夹与奶白连帽卫衣">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="深棕短发、戴红围巾的豆包娘">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="戴机械兔耳头箍和橙色叉形发夹的 MiMo 兔娘">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
+| [原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) | [原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) | [公开头像](https://apps.apple.com/cn/app/id6459478672) | [设定板 15](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
-以上肖像均为 AIgirls 生成的展示图。混元和 Llama 参考 ZipZipPipe 的原立绘绘制。两张作品页的单件授权均标为「暂未标注」，作者另在视频简介中说明自己的图可以再创作。 [混元原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama 原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [作者说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [插画与参考记录](./docs/readme-art.md)
+点肖像进角色档案，点图下链接看本卡的参考。12 张展示图按社区设定板、作者原画或品牌公开头像重绘。国内模型用暖底色，海外模型用冷底色。 [逐卡参考与署名](./docs/readme-art.md#十二张展示卡的修订)
+
+<details>
+<summary>全部模型档案</summary>
 
 | 角色 | 档案里有什么 |
 | --- | --- |
 | [DeepSeek 鲸鱼娘](./characters/deepseek-whale-girl/README.md) | 基础设定、两套冬装和 Claude 工牌工作服 |
-| [GPT 龙娘](./characters/gpt-dragon-girl/README.md) | 白龙设定、白紫龙娘 Q 版 |
+| [GPT 龙娘](./characters/gpt-dragon-girl/README.md) | 白龙三视图、编结花饰与水袖，另有白紫龙娘 Q 版 |
 | [Claude 娘](./characters/claude-girl/README.md) | 橘发花饰立绘、作者工程服变体 |
 | [Gemini 娘](./characters/gemini-girl/README.md) | 四角星猫耳设定板 |
 | [Grok 娘](./characters/grok-girl/README.md) | 金发吸血鬼、附录服装变体 |
-| [Kimi 娘](./characters/kimi-girl/README.md) | 月之暗面版本 |
-| [智谱 GLM 娘](./characters/glm-fox-girl/README.md) | 阔耳狐娘 |
+| [Kimi 娘](./characters/kimi-girl/README.md) | 银月棱镜、星空披肩与长笛 |
+| [智谱 GLM 娘](./characters/glm-fox-girl/README.md) | 阔耳狐设定，含睡眠眼罩、双铃与 Z 书 |
 | [千问大小姐](./characters/qwen-daxiaojie/README.md) | 作者立绘、视频 Q 版截帧、社区补全三视图 |
 | [腾讯混元娘](./characters/hunyuan-girl/README.md) | ZipZipPipe 原立绘，红围巾、蓝白衣裙，腰侧有小算盘与企鹅挂饰 |
 | [Llama 娘](./characters/llama-girl/README.md) | ZipZipPipe 羊驼娘的居家卫衣、羊驼拖鞋与另一站姿 |
-| [Seed 娘](./characters/seed-girl/README.md) | 紫发高马尾、SEED 工牌与豆包玩偶 |
-| [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 甶丶的机能外套版、Immyxxr 的女仆装版 |
+| [豆包大模型 · Seed](./characters/seed-girl/README.md) | 参考豆包公开头像的短发冬装肖像，以及 ZipZipPipe 的紫发 Seed 娘设定 |
+| [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 参考甶丶机能外套设定的肖像，以及甶丶和 Immyxxr 的两套设定板 |
 | [LongCat 娘](./characters/longcat-girl/README.md) | 美团龙猫的现代外套款 |
 | [Mistral 娘](./characters/mistral-girl/README.md) | 法棍猫猫，原帖单张立绘与社区补全 |
 | [阶跃星辰娘](./characters/stepfun-girl/README.md) | 甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。 |
@@ -51,6 +57,8 @@
 | [微软 MAI 娘](./characters/mai-girl/README.md) | 奶油白长发和四色发尾，设定图分奇幻与科技版本。 |
 | [复旦 MOSS 娘](./characters/moss-girl/README.md) | 复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。 |
 | [Nemotron 娘](./characters/nemotron-girl/README.md) | 石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。 |
+
+</details>
 
 ### Agent / Harness
 
@@ -124,7 +132,7 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 
 | 资料库 | 在 AIgirls 中怎么用 |
 | --- | --- |
-| [AI 娘设定图集](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | 固定快照的 19 个编号里有 20 张主设定板和一张 Grok 附录。各板的分类和档案入口见[逐项核对](./docs/upstream-catalog.md)。 |
+| [AI 娘设定图集](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | 社区设定板、三视图和配饰拆解。固定版本的逐张署名与授权见[引用记录](./docs/upstream-catalog.md)。 |
 | [ai-girls 素材档案](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | 核对原立绘、Q 版视频截帧、三视图与作者出处。含混元和 Llama 的 Pixiv 合集页码。 |
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | 参考图鉴入口、作者版本对照和模型子系列索引。 |
 | [鲸鱼娘资产库](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan 一致性规范](https://github.com/Neko3000/deepseek-whalechan) | 查鲸鱼娘的设定、提示词和外观细节。 |
