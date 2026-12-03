@@ -65,6 +65,32 @@ Use case: stylized-concept. Create an illustrated catalog preview with EIGHT ani
 
 重画时，以两张原立绘分别确定人物、服装、道具位置；按八人肖像的脸部大小画到胯部，分别使用浅蓝和淡紫背景。生成后对照原图核查发夹、领口、腰间道具，并检查两张缩略图的裁切。
 
+## 豆包与 MiMo 肖像
+
+两张图都用内置 imagegen 生成，以 README 图鉴截图中的线条、脸部比例和带纹样的浅色背景为画风参考。
+
+| 展示卡 | 造型依据与改动 |
+| --- | --- |
+| [豆包大模型 · Seed](./images/portraits/doubao.webp) | 参考中国区 App Store 16.0.0 版公开头像的深棕侧分短发、红围巾和深色上衣。把 3D 头像转绘为 2D 肖像，并补画冬装和蒸包挂件。品牌标识与原头像归相应权利人。 [豆包 App Store 页面](https://apps.apple.com/cn/app/id6459478672) · [16.0.0 版图标](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ee/99/ddee9947-4675-c455-22e8-13d699a59d94/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/512x512bb.jpg) · [豆包大模型资料](https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity) |
+| [MiMo 兔娘](./images/portraits/mimo.webp) | 参考甶丶的机能款三视图，保留橙白外套、兔耳、橙色挑染与白兔玩偶，改画为同系列的半身构图。来源页标注 CC BY-NC，版本未列明。展示图按署名、非商业方式发布。 [甶丶原设及授权记录](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) |
+
+<details>
+<summary>两张肖像的生成提示词</summary>
+
+**豆包**
+
+```text
+Create a single vertical 3:4 anime artbook character card for the AIgirls GitHub README. Image 1 is the fixed gallery style only: crisp refined outlined anime cells with colored cel shadows, intricate but readable clothing details, confident graphite-thin dark colored lines, subtle paper texture and a clear pastel patterned backdrop. Match the camera distance, adult young woman face scale, visible hands and upper-thigh crop from those portraits. Image 2 is the latest public Doubao winter app avatar, the identity reference: straight smooth jet-brown chin-length asymmetrical side-parted bob, its swept hair covering one ear, soft warm dark-brown eyes, strong simple brows, small gentle recognizable smile, wrapped warm vermilion knit scarf and plain charcoal top, pale sky blue around her. Turn that 3D avatar identity into beautiful original 2D anime line art, preserving silhouette and normal human ears. Invent a practical contemporary layered charcoal winter coat with subtle dark stitching and a white neckline, deep red scarf fitting closely with one trailing end. One relaxed hand near scarf, other holds a small understated steamed-bun enamel charm on the bag strap at waist. Background: icy pastel blue with quiet thin curving vapor motifs, delicately printed like the other existing portrait cards. Keep face distinctly dark-haired and short-haired, centered and readable at 155px. Leave breathing room on top then crop at upper thighs. No circle crop, no text, logos, watermark, frames, 3D rendering, hair clips, gold hairpins, braid, hat, headdress, animal ears, long hair, oversized eyes, school uniform, ball gown or hanfu.
+```
+
+**MiMo**
+
+```text
+Create a single vertical 3:4 portrait card of the MiMo Rabbit Girl from reference image 2, redrawn to sit comfortably in the anime artbook portrait gallery in reference image 1. Reference 1 is for rendering and layout only: crisp colored anime linework, textured but sharp cel shadows, bright clear eyes, high-quality fabric detail, subtle printed pattern over a pastel background, portrait framed from the tips of her accessories to upper thighs, with center emphasis on face and signature costume. Reference 2 alone defines MiMo's identity. Preserve very long, silver white twin tails with established bright orange inner streaks and black/orange ribbon bands, tall actual rabbit ear silhouette in white with orange inner surface and little black band hardware, clear amber orange eyes with a gentle quietly confident expression, orange X-shaped hairclip, vivid signal-orange/white color-block techwear windbreaker with black straps and buckles, plain white hood underneath with orange drawstrings, charcoal pleated skirt. Place her little plain white rabbit plush with orange inner ears in one hand at hip height visibly above the crop. Keep the outfit's recognizable techwear silhouette, including its white blocks. Aim for the adult young woman proportions and scale of the reference gallery, with bright white and orange separation and an understated apricot backdrop with tiny faint squares like a technical paper pattern. Leave a little sky above rabbit ears. A single subject in three-quarter standing pose, hands anatomically clear. No logos, lettering, text, watermark, labels, frames, additional people, maid dress, or ornate gown.
+```
+
+</details>
+
 ## 暂存的应用角色肖像
 
 文心一言、海螺 AI 和 Meta AI／Muse 的展示插画和来源保存在资料目录。 [文心一言](./archived-characters/ernie-girl/README.md) · [海螺 AI](./archived-characters/minimax-hailuo-girl/README.md) · [Muse](./archived-characters/muse-girl/README.md)

@@ -22,11 +22,11 @@ AIgirls generated the cover as a group portrait of eight community characters. [
 | :---: | :---: | :---: | :---: |
 | [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen">](./characters/qwen-daxiaojie/README.md) |
 
-| Tencent Hunyuan | Meta Llama |
-| :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Tencent Hunyuan">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) |
+| Tencent Hunyuan | Meta Llama | Doubao-Seed | Xiaomi MiMo |
+| :---: | :---: | :---: | :---: |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Tencent Hunyuan">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with silver twin tails and orange-and-white techwear">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
 
-AIgirls generated these portraits for the index. The Hunyuan and Llama cards use ZipZipPipe’s original illustrations as character references. The work pages list their individual terms as unspecified. [Hunyuan original](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama original](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [Artist’s statement on fan works](https://www.bilibili.com/video/BV1bARXBYEZz/) · [Portrait notes](./docs/readme-art.md)
+AIgirls generated these 12 portraits for the index. Hunyuan and Llama draw on ZipZipPipe’s original designs, Doubao on its public app avatar, and MiMo on 甶丶’s techwear design. [Portrait notes, sources, and reuse terms (Chinese)](./docs/readme-art.md)
 
 | Character | In the archive |
 | --- | --- |
@@ -40,8 +40,8 @@ AIgirls generated these portraits for the index. The Hunyuan and Llama cards use
 | [Qwen](./characters/qwen-daxiaojie/README.md) | Original illustration, chibi video frame, and community turnaround |
 | [Tencent Hunyuan Girl](./characters/hunyuan-girl/README.md) | ZipZipPipe's red-scarf design with a blue-and-white outfit, small abacus, and penguin charm |
 | [Llama Girl](./characters/llama-girl/README.md) | ZipZipPipe's hoodie and alpaca slippers, plus an alternate pose |
-| [Seed Girl](./characters/seed-girl/README.md) | Purple ponytail, SEED badge, and Doubao plush |
-| [MiMo Rabbit Girl](./characters/mimo-rabbit-girl/README.md) | 甶丶's techwear design and Immyxxr's maid design |
+| [Doubao-Seed](./characters/seed-girl/README.md) | A winter portrait inspired by the Doubao avatar, alongside ZipZipPipe’s purple-haired Seed design |
+| [MiMo Rabbit Girl](./characters/mimo-rabbit-girl/README.md) | A portrait based on 甶丶’s techwear design, plus reference sheets for 甶丶’s and Immyxxr’s designs |
 | [LongCat Girl](./characters/longcat-girl/README.md) | Modern jacket variant for Meituan's LongCat |
 | [Mistral Girl](./characters/mistral-girl/README.md) | Baguette cat design, original post, and community reference sheet |
 | [StepFun Girl](./characters/stepfun-girl/README.md) | Two portraits and a prop sheet by 甶丶, with a cube lantern and pixel umbrella. |

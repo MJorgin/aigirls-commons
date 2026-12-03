@@ -22,11 +22,11 @@
 | :---: | :---: | :---: | :---: |
 | [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok 娘">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi 娘">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="智谱 GLM 娘">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="千问大小姐">](./characters/qwen-daxiaojie/README.md) |
 
-| 腾讯混元 | Meta Llama |
-| :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) |
+| 腾讯混元 | Meta Llama | 豆包大模型 · Seed | 小米 MiMo |
+| :---: | :---: | :---: | :---: |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="侧分短发、戴红围巾的豆包娘">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="银白双马尾、穿橙白机能服的 MiMo 兔娘">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
 
-以上肖像均为 AIgirls 生成的展示图。混元和 Llama 参考 ZipZipPipe 的原立绘绘制。两张作品页的单件授权均标为「暂未标注」，作者另在视频简介中说明自己的图可以再创作。 [混元原立绘](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [Llama 原立绘](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) · [作者说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [插画与参考记录](./docs/readme-art.md)
+以上 12 张肖像均为 AIgirls 生成的展示图。混元和 Llama 参考 ZipZipPipe 的原立绘，豆包参考官方公开头像，MiMo 参考甶丶的机能外套设定。 [插画、原作与授权记录](./docs/readme-art.md)
 
 | 角色 | 档案里有什么 |
 | --- | --- |
@@ -40,8 +40,8 @@
 | [千问大小姐](./characters/qwen-daxiaojie/README.md) | 作者立绘、视频 Q 版截帧、社区补全三视图 |
 | [腾讯混元娘](./characters/hunyuan-girl/README.md) | ZipZipPipe 原立绘，红围巾、蓝白衣裙，腰侧有小算盘与企鹅挂饰 |
 | [Llama 娘](./characters/llama-girl/README.md) | ZipZipPipe 羊驼娘的居家卫衣、羊驼拖鞋与另一站姿 |
-| [Seed 娘](./characters/seed-girl/README.md) | 紫发高马尾、SEED 工牌与豆包玩偶 |
-| [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 甶丶的机能外套版、Immyxxr 的女仆装版 |
+| [豆包大模型 · Seed](./characters/seed-girl/README.md) | 参考豆包公开头像的短发冬装肖像，以及 ZipZipPipe 的紫发 Seed 娘设定 |
+| [MiMo 兔娘](./characters/mimo-rabbit-girl/README.md) | 参考甶丶机能外套设定的肖像，以及甶丶和 Immyxxr 的两套设定板 |
 | [LongCat 娘](./characters/longcat-girl/README.md) | 美团龙猫的现代外套款 |
 | [Mistral 娘](./characters/mistral-girl/README.md) | 法棍猫猫，原帖单张立绘与社区补全 |
 | [阶跃星辰娘](./characters/stepfun-girl/README.md) | 甶丶的持立方灯、持方格伞两张立绘，以及一张道具设定。 |
