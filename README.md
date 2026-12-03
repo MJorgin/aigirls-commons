@@ -4,7 +4,7 @@
 
 中文 · [English](./README.en.md)
 
-这里收录 AI 模型和 Agent 的社区拟人形象。点开角色可以找原立绘、三视图、服装变体和生图提示词。各版本的作者、出处与使用条件写在档案里。
+AI 模型和 Agent 的拟人图鉴。点开角色可查原画、设定图、服装变体和提示词。作者、出处与使用条件见各角色档案。
 
 [在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
 
@@ -16,17 +16,20 @@
 
 | DeepSeek 鲸鱼娘 | GPT 龙娘 | Claude 娘 | Gemini 娘 |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek 鲸鱼娘">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT 龙娘">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude 娘">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini 娘">](./characters/gemini-girl/README.md) |
+| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek 鲸鱼娘，蓝发鳍耳与白围裙">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT 龙娘，银发龙角与浮空蓝珠">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude 娘，橘色长发与深色书本">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini 娘，紫发猫耳与四角星">](./characters/gemini-girl/README.md) |
 
 | Grok 娘 | Kimi 娘 | 智谱 GLM 娘 | 千问大小姐 |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok 娘">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi 娘">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="智谱 GLM 娘">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="千问大小姐">](./characters/qwen-daxiaojie/README.md) |
+| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok 娘，金发双马尾与哥特长裙">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi 娘，银紫长发与新月发饰">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="智谱 GLM 娘，黑色狐耳与胸前书本">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="千问大小姐，蓝发侧辫与折扇">](./characters/qwen-daxiaojie/README.md) |
 
 | 腾讯混元 | Meta Llama | 豆包大模型 · Seed | 小米 MiMo |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="侧分短发、戴红围巾的豆包娘">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="银白双马尾、穿橙白机能服的 MiMo 兔娘">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="腾讯混元娘，红围巾与腰间企鹅挂饰">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama 娘，羊驼耳与连帽卫衣">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="侧分短发、戴红围巾的豆包娘">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="银白双马尾、穿橙白机能服的 MiMo 兔娘">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
 
-以上 12 张肖像均为 AIgirls 生成的展示图。混元和 Llama 参考 ZipZipPipe 的原立绘，豆包参考官方公开头像，MiMo 参考甶丶的机能外套设定。 [插画、原作与授权记录](./docs/readme-art.md)
+卡片由 AI 生成。国内模型用暖底色，海外模型用冷底色。点图查看角色档案。 [配色、原作与授权记录](./docs/readme-art.md#十二张展示卡的修订)
+
+<details>
+<summary>全部模型档案</summary>
 
 | 角色 | 档案里有什么 |
 | --- | --- |
@@ -51,6 +54,8 @@
 | [微软 MAI 娘](./characters/mai-girl/README.md) | 奶油白长发和四色发尾，设定图分奇幻与科技版本。 |
 | [复旦 MOSS 娘](./characters/moss-girl/README.md) | 复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。 |
 | [Nemotron 娘](./characters/nemotron-girl/README.md) | 石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。 |
+
+</details>
 
 ### Agent / Harness
 

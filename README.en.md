@@ -4,7 +4,7 @@
 
 [中文](./README.md) · English
 
-AIgirls is a community catalog of personified AI models and agents. Open a character profile to find original illustrations, turnarounds, outfit variants, and image prompts. Each entry records the artist, source, and known reuse terms.
+A fan-art atlas for AI models and agents. Open a character profile for source art, design sheets, outfit variants, and prompts. Each profile records the artist and known reuse terms.
 
 [Browse online](https://mjorgin.github.io/aigirls-commons/) · [Character index](#character-index) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
 
@@ -16,17 +16,20 @@ AIgirls generated the cover as a group portrait of eight community characters. [
 
 | DeepSeek Whale Girl | GPT Dragon Girl | Claude Girl | Gemini Girl |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek Whale Girl">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT Dragon Girl">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude Girl">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini Girl">](./characters/gemini-girl/README.md) |
+| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek Whale Girl with blue hair, fin ears, and a white apron">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT Dragon Girl with silver hair, dragon horns, and a floating blue orb">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude Girl with copper hair and a dark book">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini Girl with purple hair, cat ears, and four-point stars">](./characters/gemini-girl/README.md) |
 
 | Grok Girl | Kimi Girl | GLM Fox Girl | Qwen |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen">](./characters/qwen-daxiaojie/README.md) |
+| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl with blonde twin tails and a gothic dress">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl with silver-lilac hair and a crescent ornament">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl with black fox ears and a book">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen with a blue side braid and folding fan">](./characters/qwen-daxiaojie/README.md) |
 
 | Tencent Hunyuan | Meta Llama | Doubao-Seed | Xiaomi MiMo |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Tencent Hunyuan">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Meta Llama">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with silver twin tails and orange-and-white techwear">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Hunyuan Girl with a red scarf and penguin charm">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Llama Girl with alpaca ears and an ivory hoodie">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with silver twin tails and orange-and-white techwear">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
 
-AIgirls generated these 12 portraits for the index. Hunyuan and Llama draw on ZipZipPipe’s original designs, Doubao on its public app avatar, and MiMo on 甶丶’s techwear design. [Portrait notes, sources, and reuse terms (Chinese)](./docs/readme-art.md)
+These AI-generated portraits use warm backgrounds for models from Chinese developers and cool backgrounds for models from developers outside China. Click a portrait to open its profile. [Artwork notes, sources, and reuse terms (Chinese)](./docs/readme-art.md#十二张展示卡的修订)
+
+<details>
+<summary>All model profiles</summary>
 
 | Character | In the archive |
 | --- | --- |
@@ -51,6 +54,8 @@ AIgirls generated these 12 portraits for the index. Hunyuan and Llama draw on Zi
 | [Microsoft MAI Girl](./characters/mai-girl/README.md) | Cream-white hair with pastel tips, with fantasy and tech design sheets. |
 | [Fudan MOSS Girl](./characters/moss-girl/README.md) | Fudan MOSS design with moss-green and mushroom motifs. |
 | [Nemotron Girl](./characters/nemotron-girl/README.md) | Graphite and lime design with a turbine ring, with fantasy and tech turnarounds. |
+
+</details>
 
 ### Agent / Harness
 

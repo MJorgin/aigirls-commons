@@ -41,9 +41,9 @@ Preserve the present characters left to right exactly: DeepSeek (blue whale woma
 
 </details>
 
-## 八角色肖像
+## 首版八角色肖像
 
-[README 中的八角色图鉴](../README.md#模型与模型家族)用一张八格图生成后，按格导出独立 WebP。生成参考为用户提供的八角色外观图，原设出处可从每张卡片打开。
+首版八张肖像从同一张八格图导出，人物外观参考用户提供的角色图。当前图鉴共有十二张展示卡。 [模型图鉴](../README.md#模型与模型家族)
 
 <details>
 <summary>肖像生成提示词</summary>
@@ -90,6 +90,14 @@ Create a single vertical 3:4 portrait card of the MiMo Rabbit Girl from referenc
 ```
 
 </details>
+
+## 十二张展示卡的修订
+
+本轮用内置 imagegen 对照现有卡片修订背景和手部。国内模型 DeepSeek、Kimi、GLM、Qwen、混元、豆包和 MiMo 用浅玫瑰色、胭脂粉或杏桃色。海外模型 GPT、Claude、Gemini、Grok 和 Llama 用雾蓝或蓝紫色。衣服、头发和道具沿用各角色原设色彩。
+
+修订图以原卡为参照。手掌、指节和手腕连到对应的袖口，握书、折扇、算盘和玩偶时，手指与道具的遮挡按动作处理。浏览时可点开每张卡查找原设和署名。
+
+[首版八角色肖像](#首版八角色肖像) · [混元与 Llama 的参考](#混元与-llama-肖像) · [豆包与 MiMo 的参考](#豆包与-mimo-肖像)
 
 ## 暂存的应用角色肖像
 
