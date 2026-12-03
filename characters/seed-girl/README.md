@@ -6,7 +6,7 @@ ZipZipPipe 的紫发高马尾角色，工牌写有 SEED，怀抱豆包玩偶。�
 
 ## 豆包冬装肖像
 
-AIgirls 为豆包大模型系列绘制的非官方肖像。参考豆包正版 App 的冬季头像，保留深棕侧分短发、红围巾和深色上衣，扩绘了冬装和蒸包挂件。原头像由品牌方发布。 [展示肖像](../../docs/images/portraits/doubao.webp) · [豆包 App Store 页面](https://apps.apple.com/cn/app/id6459478672) · [豆包大模型资料](https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
+AIgirls 为豆包大模型系列绘制的非官方肖像。参考豆包正版 App 的冬季头像，保留深棕侧分短发、红围巾和深色上衣，头像以下补画简洁冬装。原头像由品牌方发布。 [展示肖像](../../docs/images/portraits/doubao.webp) · [豆包 App Store 页面](https://apps.apple.com/cn/app/id6459478672) · [豆包大模型资料](https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
 
 ## 设定图
 

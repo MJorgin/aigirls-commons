@@ -4,7 +4,7 @@
 
 [中文](./README.md) · English
 
-A fan-art atlas for AI models and agents. Open a character profile for source art, design sheets, outfit variants, and prompts. Each profile records the artist and known reuse terms.
+AIgirls is an atlas of personified AI models and agents. Character profiles bring together source art, turnarounds, outfit variants, and prompts, with credits and reuse terms for each work.
 
 [Browse online](https://mjorgin.github.io/aigirls-commons/) · [Character index](#character-index) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
 
@@ -16,17 +16,20 @@ AIgirls generated the cover as a group portrait of eight community characters. [
 
 | DeepSeek Whale Girl | GPT Dragon Girl | Claude Girl | Gemini Girl |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek Whale Girl with blue hair, fin ears, and a white apron">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT Dragon Girl with silver hair, dragon horns, and a floating blue orb">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude Girl with copper hair and a dark book">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini Girl with purple hair, cat ears, and four-point stars">](./characters/gemini-girl/README.md) |
+| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek Whale Girl with a white headpiece, fin ears, and whale embroidery">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT Dragon Girl with white horns and a silver-white knot ornament">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude Girl with an orange chrysanthemum, black bow, and decorated book">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini Girl with violet cat ears and iridescent four-point stars">](./characters/gemini-girl/README.md) |
+| [Sheet 03](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 02](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 11](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 10](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
 | Grok Girl | Kimi Girl | GLM Fox Girl | Qwen |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl with blonde twin tails and a gothic dress">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl with silver-lilac hair and a crescent ornament">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl with black fox ears and a book">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen with a blue side braid and folding fan">](./characters/qwen-daxiaojie/README.md) |
+| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl with a crescent crown and a black-and-gold X-shaped axe">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl with a silver crescent prism hairpiece and flute">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl with a sleep mask and Z-marked book">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen with a tilted cap and emblem, ivory gloves, and folding fan">](./characters/qwen-daxiaojie/README.md) |
+| [Sheet 09](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 06](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 01](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 05](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
 | Tencent Hunyuan | Meta Llama | Doubao-Seed | Xiaomi MiMo |
 | :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Hunyuan Girl with a red scarf and penguin charm">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Llama Girl with alpaca ears and an ivory hoodie">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with silver twin tails and orange-and-white techwear">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
+| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Hunyuan Girl with a gold hairpin, red scarf, and penguin charm">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Llama Girl with a blue infinity hairclip and ivory hoodie">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a dark side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with a mechanical rabbit-ear headband and orange X clip">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
+| [Original art](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) | [Original art](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) | [App avatar](https://apps.apple.com/cn/app/id6459478672) | [Sheet 15](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
 
-These AI-generated portraits use warm backgrounds for models from Chinese developers and cool backgrounds for models from developers outside China. Click a portrait to open its profile. [Artwork notes, sources, and reuse terms (Chinese)](./docs/readme-art.md#十二张展示卡的修订)
+Select a portrait for its profile, or follow the link beneath it to see the reference. These 12 AI-assisted illustrations draw on community design sheets, original artwork, or a public brand avatar. Backgrounds are warm for Chinese model developers and cool for others. [References and credits (Chinese)](./docs/readme-art.md#十二张展示卡的修订)
 
 <details>
 <summary>All model profiles</summary>
@@ -34,12 +37,12 @@ These AI-generated portraits use warm backgrounds for models from Chinese develo
 | Character | In the archive |
 | --- | --- |
 | [DeepSeek Whale Girl](./characters/deepseek-whale-girl/README.md) | Base design, two winter outfits, and workwear with a Claude badge |
-| [GPT Dragon Girl](./characters/gpt-dragon-girl/README.md) | White dragon design and a white-and-lilac chibi variant |
+| [GPT Dragon Girl](./characters/gpt-dragon-girl/README.md) | White dragon turnaround with knotted rosettes and draped sleeves, plus a chibi variant |
 | [Claude Girl](./characters/claude-girl/README.md) | Orange-haired floral design and the artist's workwear variant |
 | [Gemini Girl](./characters/gemini-girl/README.md) | Cat ears and four-point stars |
 | [Grok Girl](./characters/grok-girl/README.md) | Blonde vampire design and an outfit variant from the appendix |
-| [Kimi Girl](./characters/kimi-girl/README.md) | Moonshot design |
-| [GLM Fox Girl](./characters/glm-fox-girl/README.md) | Wide-eared fox design |
+| [Kimi Girl](./characters/kimi-girl/README.md) | Crescent prism, star-patterned cape, and silver flute |
+| [GLM Fox Girl](./characters/glm-fox-girl/README.md) | Wide-eared fox with a sleep mask, twin bells, and a Z-marked book |
 | [Qwen](./characters/qwen-daxiaojie/README.md) | Original illustration, chibi video frame, and community turnaround |
 | [Tencent Hunyuan Girl](./characters/hunyuan-girl/README.md) | ZipZipPipe's red-scarf design with a blue-and-white outfit, small abacus, and penguin charm |
 | [Llama Girl](./characters/llama-girl/README.md) | ZipZipPipe's hoodie and alpaca slippers, plus an alternate pose |
@@ -129,7 +132,7 @@ Each category describes what the original design represents. Models and model fa
 
 | Source | How AIgirls uses it |
 | --- | --- |
-| [AI-chan character sheets](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | The pinned snapshot has 19 numbered entries comprising 20 main sheets and a Grok appendix. See the [classification audit](./docs/upstream-catalog.md) for their profile links. |
+| [AI-chan character sheets](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | Community turnarounds and accessory breakdowns. See the [citation record](./docs/upstream-catalog.md) for credits and terms at the pinned revision. |
 | [ai-girls asset archive](https://github.com/shuaizenge/ai-girls/tree/0e4d101171fa1ee6034288748343346131cff62c) | Original illustrations, chibi video frames, turnarounds, and artist credits. Includes the Pixiv page numbers for Hunyuan and Llama. |
 | [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/tree/main) | A reference for portrait navigation, comparisons between different artists' designs, and model-branch indexing. |
 | [DeepSeek Whale Girl archive](https://github.com/TreapGoGo/deepseek-whale-girl) / [Whale-chan consistency guide](https://github.com/Neko3000/deepseek-whalechan) | Whale Girl's design, prompts, and visual details. |
