@@ -150,12 +150,15 @@ See the [wanted list](./WANTED.md) for missing illustrations and prompts. For pu
 
 ## Local validation
 
-Character records live in `characters/<character-id>/`. The validation and build scripts are in `scripts/`, and the site is in `site/`. Use Node.js 20 or later.
+Character records live in `characters/<character-id>/`. The validation and build scripts are in `scripts/`, and the site is in `site/`. Use Node.js 22 or later.
 
 ```bash
+node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
 python3 -m http.server 4173 --directory site
 ```
+
+`build.mjs` rewrites `site/data/characters.json`. Commit it together with your `characters/` changes; CI checks that the two agree.
 
 Open the [local preview](http://localhost:4173). If you are building from a fork, update `REPO` in `scripts/lib.mjs` and `site/assets/app.js`.

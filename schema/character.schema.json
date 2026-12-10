@@ -34,7 +34,7 @@
       "properties": {
         "name": { "type": "string" },
         "company": { "type": "string" },
-        "url": { "type": "string", "format": "uri" },
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
         "brandColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
       },
       "additionalProperties": false
@@ -98,7 +98,7 @@
         "required": ["label", "url"],
         "properties": {
           "label": { "type": "string" },
-          "url": { "type": "string", "format": "uri" }
+          "url": { "type": "string", "format": "uri", "pattern": "^https?://" }
         },
         "additionalProperties": false
       }

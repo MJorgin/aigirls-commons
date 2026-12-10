@@ -30,10 +30,26 @@ export const STATUSES = ['stub', 'growing', 'complete']
 
 const HEX = /^#[0-9a-fA-F]{6}$/
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/
+const ID_PATTERN = /^[a-z0-9][a-z0-9-]*$/
+
+/** character.json 允许出现的字段，与 schema/character.schema.json 的 additionalProperties: false 对应。 */
+const META_KEYS = new Set([
+  'id', 'name', 'aliases', 'owner', 'category', 'origin', 'status',
+  'since', 'updated', 'license', 'palette', 'glyph', 'tags', 'summary', 'links', 'maintainers',
+])
+const NESTED_KEYS = {
+  name: new Set(['zh', 'en']),
+  owner: new Set(['name', 'company', 'url', 'brandColor']),
+  summary: new Set(['zh', 'en']),
+  link: new Set(['label', 'url']),
+}
 
 export function isWebUrl(value) {
   return typeof value === 'string' && /^https?:\/\/[^\s]+$/i.test(value) && URL.canParse(value)
 }
+
+const isPlainObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
+const isNonEmptyString = (v) => typeof v === 'string' && v.trim() !== ''
 
 export function localAssetPath(src) {
   if (typeof src !== 'string') return null
@@ -122,6 +138,8 @@ export function validateCharacter(entry) {
     return { errors, warnings }
   }
 
+  checkMetaShape(meta, err)
+
   if (meta.id !== id) err(`character.json 的 id (${meta.id}) 与目录名 (${id}) 不一致`)
   if (!meta.name?.zh) err('缺少 name.zh')
   if (!meta.owner?.name) err('缺少 owner.name')
@@ -159,6 +177,13 @@ export function validateCharacter(entry) {
   if (!readme.trim()) err('缺少 README.md（设定卡正文）')
   if (prompts.length === 0 && meta.status !== 'stub') warn('还没有本库整理的提示词')
 
+  for (const [where, body] of [['README.md', readme], ...prompts.map((p) => [`prompts/${p.id}.md`, p.body])]) {
+    const bad = findUnsafeLinks(body)
+    if (bad.length) {
+      err(`${where} 里有不允许的链接协议：${bad.join(' / ')}（只接受 http、https、mailto、锚点和相对路径）`)
+    }
+  }
+
   checkAssets(entry, 'works', works, { err, warn })
   checkAssets(entry, 'sheets', sheets, { err, warn })
 
@@ -172,6 +197,80 @@ export function validateCharacter(entry) {
 
 
   return { errors, warnings }
+}
+
+/**
+ * schema/character.schema.json 里写了、但过去没有落到校验器里的规则。
+ * 站点会把 links[].url 直接渲染成 href，所以这里只放行 http(s)。
+ */
+function checkMetaShape(meta, err) {
+  const unknown = Object.keys(meta).filter((k) => !META_KEYS.has(k))
+  if (unknown.length) {
+    err(`character.json 有未定义的字段：${unknown.join(' / ')}（拼错了？schema 不允许额外字段）`)
+  }
+
+  for (const [key, allowed] of [
+    ['name', NESTED_KEYS.name],
+    ['owner', NESTED_KEYS.owner],
+    ['summary', NESTED_KEYS.summary],
+  ]) {
+    if (meta[key] === undefined) continue
+    if (!isPlainObject(meta[key])) {
+      err(`${key} 必须是对象`)
+      continue
+    }
+    const extra = Object.keys(meta[key]).filter((k) => !allowed.has(k))
+    if (extra.length) err(`${key} 有未定义的字段：${extra.join(' / ')}`)
+  }
+
+  if (typeof meta.id === 'string' && meta.id !== '_template' && !ID_PATTERN.test(meta.id)) {
+    err('id 只能是小写字母、数字和连字符，且以字母或数字开头')
+  }
+
+  for (const key of ['zh', 'en']) {
+    if (meta.name?.[key] !== undefined && typeof meta.name[key] !== 'string') err(`name.${key} 必须是字符串`)
+    if (meta.summary?.[key] !== undefined && typeof meta.summary[key] !== 'string') err(`summary.${key} 必须是字符串`)
+  }
+
+  if (meta.owner?.company !== undefined && typeof meta.owner.company !== 'string') err('owner.company 必须是字符串')
+  if (meta.owner?.url !== undefined && !isWebUrl(meta.owner.url)) {
+    err(`owner.url 必须是 http(s) 网页链接：${meta.owner.url}`)
+  }
+  if (meta.owner?.brandColor !== undefined && !HEX.test(meta.owner.brandColor)) {
+    err(`owner.brandColor 不是 #rrggbb：${meta.owner.brandColor}`)
+  }
+
+  for (const key of ['aliases', 'tags', 'maintainers']) {
+    if (meta[key] === undefined) continue
+    if (!Array.isArray(meta[key]) || meta[key].some((v) => typeof v !== 'string')) {
+      err(`${key} 必须是字符串数组`)
+    }
+  }
+  if (Array.isArray(meta.tags) && meta.tags.length > 8) {
+    err(`tags 最多 8 项，现在 ${meta.tags.length} 项`)
+  }
+  if (Array.isArray(meta.palette) && meta.palette.length > 4) {
+    err(`palette 最多 4 项，现在 ${meta.palette.length} 项`)
+  }
+  if (typeof meta.summary?.zh === 'string' && [...meta.summary.zh].length < 8) {
+    err('summary.zh 至少 8 个字（卡片和详情页都用它）')
+  }
+
+  if (meta.links === undefined) return
+  if (!Array.isArray(meta.links)) {
+    err('links 必须是数组')
+    return
+  }
+  meta.links.forEach((link, i) => {
+    if (!isPlainObject(link)) {
+      err(`links[${i}] 必须是对象`)
+      return
+    }
+    const extra = Object.keys(link).filter((k) => !NESTED_KEYS.link.has(k))
+    if (extra.length) err(`links[${i}] 有未定义的字段：${extra.join(' / ')}`)
+    if (!isNonEmptyString(link.label)) err(`links[${i}] 缺少 label`)
+    if (!isWebUrl(link.url)) err(`links[${i}].url 必须是 http(s) 网页链接：${link.url}`)
+  })
 }
 
 function checkAssets(entry, kind, list, { err, warn }) {
@@ -221,8 +320,12 @@ function checkAssets(entry, kind, list, { err, warn }) {
     if (item.src && !isWebUrl(item.src)) {
       const relative = localAssetPath(item.src)
       const file = relative && path.join(entry.dir, ASSET_DIRS[kind], relative)
-      const assetRoot = path.join(realpathSync(entry.dir), ASSET_DIRS[kind])
-      if (!file || !statSync(file, { throwIfNoEntry: false })?.isFile() || !realpathSync(file).startsWith(`${assetRoot}${path.sep}`)) {
+      // 目录或文件不存在时只报错，不抛异常：校验器要能一次跑完所有条目
+      const assetRoot = statSync(entry.dir, { throwIfNoEntry: false })?.isDirectory()
+        ? path.join(realpathSync(entry.dir), ASSET_DIRS[kind])
+        : null
+      const resolved = file && statSync(file, { throwIfNoEntry: false })?.isFile() ? realpathSync(file) : null
+      if (!assetRoot || !resolved || !resolved.startsWith(`${assetRoot}${path.sep}`)) {
         err(`${where} 的 src 必须指向 ${ASSET_DIRS[kind]}/ 里的图片：${item.src}`)
       }
     }
@@ -230,29 +333,72 @@ function checkAssets(entry, kind, list, { err, warn }) {
   return true
 }
 
+/* ------------------------------------------------------------- 链接安全 */
+
+const MD_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g
+const HAS_SCHEME = /^[a-z][a-z0-9+.-]*:/i
+const LINK_SCHEMES = new Set(['http:', 'https:', 'mailto:'])
+
+/**
+ * 把 Markdown 的链接目标解析成可以安全写进 href 的地址。
+ * 协议不在白名单里（javascript:、data:、vbscript: 等）返回 null，调用方应退化成纯文本。
+ *
+ * 站点会把角色 README 和提示词原样渲染成 HTML，条目又来自社区 PR，
+ * 所以这里不能只做 HTML 转义：转义挡不住 `javascript:` 这类可执行协议。
+ */
+export function safeHref(href, linkBase) {
+  if (HAS_SCHEME.test(href)) {
+    try {
+      return LINK_SCHEMES.has(new URL(href).protocol) ? href : null
+    } catch {
+      return null
+    }
+  }
+  // 没有协议：锚点和站内绝对路径原样保留，相对路径按 base 解析。
+  // 这两类都不会执行脚本，协议相对地址（//host）也只会是一次普通跳转。
+  if (!linkBase || href.startsWith('#') || href.startsWith('/')) return href
+  try {
+    const url = new URL(href, linkBase)
+    return LINK_SCHEMES.has(url.protocol) ? url.href : null
+  } catch {
+    return href
+  }
+}
+
+/** 找出 Markdown 里协议不安全的链接目标，校验时用来把问题挡在 CI。 */
+export function findUnsafeLinks(markdown) {
+  const text = markdown.replace(/```[\s\S]*?```/g, '').replace(/`[^`]+`/g, '')
+  const bad = new Set()
+  for (const [, , href] of text.matchAll(MD_LINK)) {
+    if (safeHref(href, 'https://example.invalid/') === null) bad.add(href)
+  }
+  return [...bad]
+}
+
 /* --------------------------------------------------- 迷你 Markdown 渲染 */
 
 const escapeHtml = (s) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+function formatInline(text, linkBase) {
+  return text
+    .replace(MD_LINK, (_, label, href) => {
+      const h = safeHref(href, linkBase)
+      return h === null ? label : `<a href="${h}" rel="noreferrer">${label}</a>`
+    })
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+}
+
 function inline(text, linkBase) {
-  let out = escapeHtml(text)
-  out = out.replace(/`([^`]+)`/g, '<code>$1</code>')
-  out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
-    let h = href
-    // 条目 README 里的相对链接（../../LICENSE-ASSETS.md 之类）指不到站点，
-    // 直接解析成 GitHub 上的真实地址
-    if (linkBase && !/^(https?:|mailto:|#|\/)/i.test(h)) {
-      try {
-        h = new URL(h, linkBase).href
-      } catch {
-        /* 保持原样 */
-      }
-    }
-    return `<a href="${h}" rel="noreferrer">${label}</a>`
-  })
-  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-  return out
+  // 行内代码整段保护：里面的 [a](b) 和 **b** 不该再被当成链接和加粗
+  return escapeHtml(text)
+    .split(/(`[^`]+`)/)
+    .map((part) =>
+      part.length > 2 && part.startsWith('`') && part.endsWith('`')
+        ? `<code>${part.slice(1, -1)}</code>`
+        : formatInline(part, linkBase)
+    )
+    .join('')
 }
 
 /**

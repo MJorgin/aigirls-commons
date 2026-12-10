@@ -150,12 +150,15 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 
 ## 本地校验
 
-角色资料放在 `characters/<角色 ID>/`，校验和构建入口在 `scripts/`，站点在 `site/`。需要 Node.js 20+。
+角色资料放在 `characters/<角色 ID>/`，校验和构建入口在 `scripts/`，站点在 `site/`。需要 Node.js 22+。
 
 ```bash
+node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
 python3 -m http.server 4173 --directory site
 ```
+
+`build.mjs` 会重写 `site/data/characters.json`，改过 `characters/` 就把它一起提交，CI 会检查两者是否一致。
 
 打开 [本地预览](http://localhost:4173)。如在 Fork 中构建，在 `scripts/lib.mjs` 和 `site/assets/app.js` 里更新 `REPO`。

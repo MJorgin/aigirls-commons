@@ -109,11 +109,14 @@ gallery/manifest.json
 ### 5. 校验
 
 ```bash
+node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
 ```
 
-两个都过了再提交。CI 会再跑一遍，一样的要求。
+三个都过了再提交。CI 会再跑一遍，一样的要求。
+
+正文和提示词里的链接只接受 http、https、mailto、锚点和相对路径。写成 `javascript:`、`data:` 这类可执行协议会被校验拦下，渲染时也会退化成纯文本。
 
 ## 署名与许可
 

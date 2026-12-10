@@ -22,13 +22,21 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
+      - name: 单元测试
+        run: node --test tests/lib.test.mjs
       - name: 校验条目
         run: node scripts/validate.mjs
       - name: 生成站点数据
         run: node scripts/build.mjs
       - name: 确认数据文件已生成
         run: test -s site/data/characters.json
+      - name: 确认提交的数据文件与构建一致
+        run: |
+          if ! git diff --exit-code -- site/data/characters.json; then
+            echo "::error::site/data/characters.json 与 characters/ 不一致。请在本地跑 node scripts/build.mjs 后一并提交。"
+            exit 1
+          fi
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
