@@ -6,9 +6,23 @@
 
 AIgirls 收录 AI 模型和 Agent 的拟人形象。按角色查原画、三视图、服装变体和生图提示词，署名与使用条件随作品记录。
 
-[角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
+29 个角色档案 · 21 套设定图 · 12 件社区作品 · 4 份提示词。26 个档案还在待补状态，缺口见 [待补清单](./WANTED.md)。
+
+[角色索引](#角色索引) · [AIgirls Skill](#aigirls-skill) · [上游角色与设定板](#上游角色与设定板) · [投稿](#投稿)
 
 封面为 AIgirls 生成的社区角色合照。 [角色站位与提示词](./docs/readme-art.md#模型娘合照)
+
+## 想找什么
+
+| 你想做的事 | 从哪进 |
+| --- | --- |
+| 看某个模型或 Agent 的形象 | [角色索引](#角色索引) |
+| 找设定图、三视图和服装变体 | 角色索引里的「全部模型档案」 |
+| 找能复现的生图提示词 | 各角色档案的 `prompts/`，现有 4 份 |
+| 核对作者、出处和再使用条件 | [逐件署名与授权](./docs/upstream-catalog.md) · [许可与署名](./LICENSE-ASSETS.md) |
+| 让 agent 帮你查，或照着已有形象生成 | [AIgirls Skill](#aigirls-skill) |
+| 补一张图、一条提示词或一个新角色 | [投稿](#投稿) · [待补清单](./WANTED.md) |
+| 追溯上游设定板和原立绘 | [上游角色与设定板](#上游角色与设定板) |
 
 ## 角色索引
 
@@ -76,6 +90,22 @@ AIgirls 收录 AI 模型和 Agent 的拟人形象。按角色查原画、三视�
 
 上图是鲸鱼娘的换装示例。点图查看 DSH 项目里实际使用的舰长和船员头像。 [示例提示词](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
+## AIgirls Skill
+
+用 Codex 的 `$skill-installer` 安装 [`$aigirls`](./skills/aigirls/SKILL.md)，指定仓库 `MJorgin/aigirls-commons` 和目录 `skills/aigirls`。给它一个模型或工具名，就能查已有角色、来源和可用提示词。
+
+- 「用 `$aigirls` 找腾讯混元的原设」会定位模型档案和作者立绘。
+- 「用 `$aigirls` 给 Qwen Code 设计制服」会找到工具形象，并给出相关的千问模型角色作为参考。
+- 做合照时，可以分别指定角色参考和站位参考。 [参考图与修订流程](./skills/aigirls/references/reference-images.md)
+
+在仓库根目录也可以直接运行匹配器，需要 Node.js 22+。
+
+```bash
+node skills/aigirls/scripts/match.mjs "Llama" --category model
+node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
+node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+```
+
 ## 上游角色与设定板
 
 <details>
@@ -110,22 +140,6 @@ AIgirls 收录 AI 模型和 Agent 的拟人形象。按角色查原画、三视�
 
 </details>
 
-## AIgirls Skill
-
-用 Codex 的 `$skill-installer` 安装 [`$aigirls`](./skills/aigirls/SKILL.md)，指定仓库 `MJorgin/aigirls-commons` 和目录 `skills/aigirls`。给它一个模型或工具名，就能查已有角色、来源和可用提示词。
-
-- 「用 `$aigirls` 找腾讯混元的原设」会定位模型档案和作者立绘。
-- 「用 `$aigirls` 给 Qwen Code 设计制服」会找到工具形象，并给出相关的千问模型角色作为参考。
-- 做合照时，可以分别指定角色参考和站位参考。 [参考图与修订流程](./skills/aigirls/references/reference-images.md)
-
-在仓库根目录也可以直接运行匹配器，需要 Node.js 20+。
-
-```bash
-node skills/aigirls/scripts/match.mjs "Llama" --category model
-node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
-node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
-```
-
 ## 来源与分类
 
 分类按原设代表的对象。模型与模型家族用 `model`，具名 Agent、CLI 或 Harness 用 `agent-harness`。同一角色换衣服、变成 Q 版或拿了另一款产品的道具，版本仍记在原角色档案里。
@@ -140,7 +154,7 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 | [蓝色大肥鱼角色库](https://xn--pssy23gqgbz2d718b.com/characters) / [投稿仓](https://github.com/lmy414/ai-girl-stickers) | 角色档案和重点作品入口，包括奇幻与科技设定。 |
 | [petdex](https://github.com/crafter-station/petdex) | 社区 Agent 桌宠。 |
 
-每张外部作品都按其自身的来源和许可记录。使用前到作品卡核对作者、再使用条件和改编要求。本站代码采用 MIT，角色文档与图像资产的条件见说明。AIgirls 由社区维护，产品名称和商标归相应权利人。 [素材许可与署名](./LICENSE-ASSETS.md) · [代码许可](./LICENSE)
+每张外部作品都按其自身的来源和许可记录。使用前到作品卡核对作者、再使用条件和改编要求。仓库代码采用 MIT，角色文档与图像资产的条件见说明。AIgirls 由社区维护，产品名称和商标归相应权利人。 [素材许可与署名](./LICENSE-ASSETS.md) · [代码许可](./LICENSE)
 
 ## 投稿
 

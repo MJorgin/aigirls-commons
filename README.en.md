@@ -6,9 +6,23 @@
 
 AIgirls is an atlas of personified AI models and agents. Character profiles bring together source art, turnarounds, outfit variants, and prompts, with credits and reuse terms for each work.
 
-[Character index](#character-index) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
+29 character profiles · 21 design sheets · 12 community works · 4 prompts. 26 profiles are still stubs; see the [wanted list](./WANTED.md) for the gaps.
+
+[Character index](#character-index) · [AIgirls Skill](#aigirls-skill) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [Contribute](#contribute)
 
 AIgirls generated the cover as a group portrait of eight community characters. [Lineup and prompts](./docs/readme-art.md#模型娘合照)
+
+## What are you looking for
+
+| Goal | Start here |
+| --- | --- |
+| See a model or agent's design | [Character index](#character-index) |
+| Find design sheets, turnarounds, and outfit variants | "All model profiles" inside the character index |
+| Find a reproducible prompt | `prompts/` in each profile; 4 exist today |
+| Check credits, sources, and reuse terms | [Credits and permissions by sheet (Chinese)](./docs/upstream-catalog.md) · [Artwork and attribution guide](./LICENSE-ASSETS.md) |
+| Have an agent look it up, or generate from an existing design | [AIgirls Skill](#aigirls-skill) |
+| Add artwork, a prompt, or a new character | [Contribute](#contribute) · [wanted list](./WANTED.md) |
+| Trace upstream sheets and original art | [Source galleries and sheets](#source-galleries-and-design-sheets) |
 
 ## Character index
 
@@ -76,6 +90,22 @@ Select a portrait for its profile, or follow the link beneath it to see the refe
 
 This outfit study shows Whale Girl in a captain's uniform. Open the DSH profile for the captain and crew art used in the app. [Illustration prompt](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
+## AIgirls Skill
+
+In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer`. Use repository `MJorgin/aigirls-commons` and path `skills/aigirls`. Give it a model or tool name to find character designs, sources, and available prompts.
+
+- “Use `$aigirls` to find Tencent Hunyuan's original character” looks up the model profile and the artist's illustration.
+- “Use `$aigirls` to design a Qwen Code uniform” looks up the tool's design and finds the linked Qwen model character as a reference.
+- For a group illustration, you can provide separate references for the cast and the composition. [Reference and revision workflow](./skills/aigirls/references/reference-images.md)
+
+Run the matcher directly from the repository with Node.js 22 or later.
+
+```bash
+node skills/aigirls/scripts/match.mjs "Llama" --category model
+node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
+node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+```
+
 ## Source galleries and design sheets
 
 <details>
@@ -109,22 +139,6 @@ Each link opens one sheet at revision `220d256`. lmy414 credits the original art
 [Appendix · Grok outfit with leg rings](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E8%85%BF%E7%8E%AF%E9%9C%B2%E8%82%A4%E7%89%88/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg)
 
 </details>
-
-## AIgirls Skill
-
-In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer`. Use repository `MJorgin/aigirls-commons` and path `skills/aigirls`. Give it a model or tool name to find character designs, sources, and available prompts.
-
-- “Use `$aigirls` to find Tencent Hunyuan's original character” looks up the model profile and the artist's illustration.
-- “Use `$aigirls` to design a Qwen Code uniform” looks up the tool's design and finds the linked Qwen model character as a reference.
-- For a group illustration, you can provide separate references for the cast and the composition. [Reference and revision workflow](./skills/aigirls/references/reference-images.md)
-
-Run the matcher directly from the repository with Node.js 20 or later.
-
-```bash
-node skills/aigirls/scripts/match.mjs "Llama" --category model
-node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
-node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
-```
 
 ## Sources and classification
 
