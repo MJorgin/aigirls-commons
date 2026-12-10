@@ -6,7 +6,7 @@
 
 AIgirls 收录 AI 模型和 Agent 的拟人形象。按角色查原画、三视图、服装变体和生图提示词，署名与使用条件随作品记录。
 
-[在线图鉴](https://mjorgin.github.io/aigirls-commons/) · [角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
+[角色索引](#角色索引) · [上游角色与设定板](#上游角色与设定板) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
 
 封面为 AIgirls 生成的社区角色合照。 [角色站位与提示词](./docs/readme-art.md#模型娘合照)
 
@@ -150,15 +150,14 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 
 ## 本地校验
 
-角色资料放在 `characters/<角色 ID>/`，校验和构建入口在 `scripts/`，站点在 `site/`。需要 Node.js 22+。
+角色资料放在 `characters/<角色 ID>/`，校验和构建入口在 `scripts/`，目录数据在 `site/data/`。需要 Node.js 22+。
 
 ```bash
 node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
-python3 -m http.server 4173 --directory site
 ```
 
 `build.mjs` 会重写 `site/data/characters.json`，改过 `characters/` 就把它一起提交，CI 会检查两者是否一致。
 
-打开 [本地预览](http://localhost:4173)。如在 Fork 中构建，在 `scripts/lib.mjs` 和 `site/assets/app.js` 里更新 `REPO`。
+角色的设定卡、设定图和提示词都在 `characters/<角色 ID>/` 里，直接在 GitHub 上看。如在 Fork 中构建，在 `scripts/lib.mjs` 和 `skills/aigirls/scripts/match.mjs` 里更新仓库地址。

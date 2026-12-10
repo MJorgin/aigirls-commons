@@ -2,8 +2,8 @@
 import { readFile } from 'node:fs/promises'
 import { parseArgs } from 'node:util'
 
-const site = 'https://mjorgin.github.io/aigirls-commons/'
 const repo = 'https://github.com/MJorgin/aigirls-commons'
+const raw = 'https://raw.githubusercontent.com/MJorgin/aigirls-commons/main'
 const checkoutCatalog = new URL('../../../site/data/characters.json', import.meta.url)
 const categories = ['model', 'agent-harness']
 const modelBaseIds = new Map([
@@ -49,7 +49,7 @@ async function loadCatalog(filename) {
     if (error.code !== 'ENOENT') throw error
   }
 
-  const response = await fetch(new URL('data/characters.json', site), { signal: AbortSignal.timeout(8000) })
+  const response = await fetch(`${raw}/site/data/characters.json`, { signal: AbortSignal.timeout(8000) })
   if (!response.ok) throw new Error(`Public catalog returned HTTP ${response.status}`)
   return response.json()
 }
@@ -60,7 +60,7 @@ function assetInfo(asset) {
     title: asset.title,
     author: asset.author ?? null,
     source: asset.source ?? null,
-    image: asset.src ? new URL(asset.src, site).href : asset.url ?? null,
+    image: asset.src ? new URL(asset.src, `${raw}/`).href : asset.url ?? null,
     license: asset.license ?? null,
     permissionUrl: asset.permissionUrl ?? null,
     note: asset.note ?? null,
@@ -73,7 +73,7 @@ function characterInfo(character) {
     name: character.name,
     category: character.category ?? null,
     archive: `${repo}/tree/main/characters/${encodeURIComponent(character.id)}`,
-    profile: `${site}character.html?id=${encodeURIComponent(character.id)}`,
+    profile: `${repo}/blob/main/characters/${encodeURIComponent(character.id)}/README.md`,
     summary: character.summary?.zh ?? null,
     links: character.links ?? [],
     sheets: (character.sheets ?? []).map(assetInfo),

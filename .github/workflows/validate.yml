@@ -1,4 +1,4 @@
-name: validate-and-deploy
+name: validate
 
 on:
   push:
@@ -8,11 +8,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: validate
   cancel-in-progress: false
 
 jobs:
@@ -27,7 +25,7 @@ jobs:
         run: node --test tests/lib.test.mjs
       - name: 校验条目
         run: node scripts/validate.mjs
-      - name: 生成站点数据
+      - name: 生成目录数据
         run: node scripts/build.mjs
       - name: 确认数据文件已生成
         run: test -s site/data/characters.json
@@ -37,18 +35,3 @@ jobs:
             echo "::error::site/data/characters.json 与 characters/ 不一致。请在本地跑 node scripts/build.mjs 后一并提交。"
             exit 1
           fi
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main'
-        with:
-          path: site
-
-  deploy:
-    if: github.ref == 'refs/heads/main'
-    needs: check
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4

@@ -66,7 +66,7 @@
           "author": "AIgirls（构想与整理）",
           "source": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/aigirls-yeye/prompts/turnaround.md",
           "url": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/aigirls-yeye/sheet/turnaround.png",
-          "src": "./data/media/aigirls-yeye/sheet/turnaround.png",
+          "src": "https://raw.githubusercontent.com/MJorgin/aigirls-commons/main/characters/aigirls-yeye/sheet/turnaround.png",
           "license": "CC-BY-4.0",
           "handmade": false,
           "creationType": "ImageGen 生成",

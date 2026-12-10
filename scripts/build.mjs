@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * 把 characters/ 编译成站点用的 site/data/characters.json。
+ * 把 characters/ 编译成给 skill 用的 site/data/characters.json。
  * 顺带跑一遍校验：有 error 直接中断，不产出半成品数据。
  *
  *   node scripts/build.mjs
  */
-import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises'
+import { mkdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
   REPO,
@@ -26,22 +26,19 @@ if (ids.length === 0) {
 }
 
 const characters = []
-const copies = []
-const siteMedia = path.join(SITE_DATA, 'media')
 let errors = 0
 
+/** 仓库里图片的公开地址。没有站点之后，本地图片直接指这里。 */
+const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/main/characters`
+
 function prepareAssets(entry, kind) {
+  const folder = ASSET_DIRS[kind]
   return entry[kind].map((asset) => {
     if (!asset.src || isWebUrl(asset.src)) return asset
 
     const relative = localAssetPath(asset.src)
-    const folder = ASSET_DIRS[kind]
     const publicPath = [entry.id, folder, ...relative.split('/')]
-    copies.push({
-      source: path.join(entry.dir, folder, relative),
-      destination: path.join(siteMedia, ...publicPath),
-    })
-    return { ...asset, src: `./data/media/${publicPath.map(encodeURIComponent).join('/')}` }
+    return { ...asset, src: `${RAW_BASE}/${publicPath.map(encodeURIComponent).join('/')}` }
   })
 }
 
@@ -115,11 +112,6 @@ const payload = {
 }
 
 await mkdir(SITE_DATA, { recursive: true })
-await rm(siteMedia, { recursive: true, force: true })
-for (const { source, destination } of copies) {
-  await mkdir(path.dirname(destination), { recursive: true })
-  await copyFile(source, destination)
-}
 const out = path.join(SITE_DATA, 'characters.json')
 await writeFile(out, JSON.stringify(payload, null, 2) + '\n', 'utf8')
 
