@@ -11,23 +11,31 @@
 [![AIgirls group portrait, with DeepSeek, GPT, Claude, Gemini, Grok, Kimi, GLM, and Qwen standing in one row](./docs/images/aigirls-model-lineup-watercolor.webp)](./docs/readme-art.md#模型娘合照)
 
 <p align="center">
-  Community art of AI models and agents, with credits and prompts.<br>
+  AI models and agents as characters, with sources and prompts.<br>
   <sub><strong>30</strong> profiles · <strong>22</strong> sheets · <strong>20</strong> works · <strong>7</strong> prompts</sub>
 </p>
 
 ## Character index
 
-| Gallery | Open a profile |
+[Portraits](#models-and-model-families) · [Agents](#agent--harness) · [Chibis](#dsh-commander) · [Yeye](#yeye-the-archivist)
+
+<details>
+<summary>Find all 30 profiles by name</summary>
+
+| Group | Character profiles |
 | --- | --- |
-| [Models](#models-and-model-families) | [Claude](./characters/claude-girl/README.md), [DeepSeek](./characters/deepseek-whale-girl/README.md), [Doubao/Seed](./characters/seed-girl/README.md), [Gemma](./characters/gemma-girl/README.md), [Gemini](./characters/gemini-girl/README.md), [GLM](./characters/glm-fox-girl/README.md), [GPT](./characters/gpt-dragon-girl/README.md), [Grok](./characters/grok-girl/README.md), [Hunyuan](./characters/hunyuan-girl/README.md), [Kimi](./characters/kimi-girl/README.md), [Ling](./characters/ling-girl/README.md), [Llama](./characters/llama-girl/README.md), [LongCat](./characters/longcat-girl/README.md), [MAI](./characters/mai-girl/README.md), [MiMo](./characters/mimo-rabbit-girl/README.md), [MiniMax](./characters/minimax-girl/README.md), [Mistral](./characters/mistral-girl/README.md), [MOSS](./characters/moss-girl/README.md), [Nemotron](./characters/nemotron-girl/README.md), [Qwen](./characters/qwen-daxiaojie/README.md), [RWKV](./characters/rwkv-girl/README.md), [StepFun](./characters/stepfun-girl/README.md) |
-| [Agents](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md), [Clawd](./characters/claude-clawd/README.md), [Codex](./characters/codex-girl/README.md), [DSH crew](./characters/dsh-agent-conductor/README.md), [OpenCode](./characters/opencode-girl/README.md), [WorkBuddy](./characters/workbuddy-girl/README.md), [ZCode](./characters/zcode-girl/README.md) |
-| [Original](#yeye-the-archivist) | [Yeye](./characters/aigirls-yeye/README.md) · The archivist |
+| Models C–G | [Claude](./characters/claude-girl/README.md) · [DeepSeek](./characters/deepseek-whale-girl/README.md) · [Doubao/Seed](./characters/seed-girl/README.md) · [Gemma](./characters/gemma-girl/README.md) · [Gemini](./characters/gemini-girl/README.md) · [GLM](./characters/glm-fox-girl/README.md) · [GPT](./characters/gpt-dragon-girl/README.md) · [Grok](./characters/grok-girl/README.md) |
+| Models H–L | [Hunyuan](./characters/hunyuan-girl/README.md) · [Kimi](./characters/kimi-girl/README.md) · [Ling](./characters/ling-girl/README.md) · [Llama](./characters/llama-girl/README.md) · [LongCat](./characters/longcat-girl/README.md) |
+| Models M | [MAI](./characters/mai-girl/README.md) · [MiMo](./characters/mimo-rabbit-girl/README.md) · [MiniMax](./characters/minimax-girl/README.md) · [Mistral](./characters/mistral-girl/README.md) · [MOSS](./characters/moss-girl/README.md) |
+| Models N–Z | [Nemotron](./characters/nemotron-girl/README.md) · [Qwen](./characters/qwen-daxiaojie/README.md) · [RWKV](./characters/rwkv-girl/README.md) · [StepFun](./characters/stepfun-girl/README.md) |
+| Agent | [Claudia](./characters/claude-code-claudia/README.md) · [Clawd](./characters/claude-clawd/README.md) · [Codex](./characters/codex-girl/README.md) · [DSH crew](./characters/dsh-agent-conductor/README.md) · [OpenCode](./characters/opencode-girl/README.md) · [WorkBuddy](./characters/workbuddy-girl/README.md) · [ZCode](./characters/zcode-girl/README.md) |
+| Original | [Yeye](./characters/aigirls-yeye/README.md) |
+
+</details>
 
 ### Models and model families
 
-Select a portrait to open its profile. The link below leads to the source image.
-
-[Art credits](./docs/readme-art.md) · [Sheet credits](./docs/upstream-catalog.md) · [Reuse terms](./LICENSE-ASSETS.md)
+Select a portrait for its profile or the link below for the design reference.
 
 <table>
   <tr>
@@ -89,7 +97,7 @@ Select a portrait to open its profile. The link below leads to the source image.
   </tr>
   <tr>
     <th width="33%" align="center">Meta Llama</th>
-    <th width="33%" align="center">Doubao-Seed</th>
+    <th width="33%" align="center">Doubao</th>
     <th width="33%" align="center">Xiaomi MiMo</th>
   </tr>
   <tr>
@@ -107,6 +115,8 @@ Select a portrait to open its profile. The link below leads to the source image.
     </td>
   </tr>
 </table>
+
+[Doubao and MiMo](./docs/readme-art.md#豆包与-mimo-肖像) · [Hand and prop revisions](./docs/readme-art.md#手部与道具修订) · [Art credits](./docs/readme-art.md) · [Sheet credits](./docs/upstream-catalog.md)
 
 <details>
 <summary>Compare designs and outfit variants across all 22 models</summary>
@@ -134,7 +144,7 @@ Select a portrait to open its profile. The link below leads to the source image.
 | [Microsoft MAI Girl](./characters/mai-girl/README.md) | Cream-white hair with pastel tips, with fantasy and tech design sheets. |
 | [Fudan MOSS Girl](./characters/moss-girl/README.md) | Fudan MOSS design with moss-green and mushroom motifs. |
 | [Nemotron Girl](./characters/nemotron-girl/README.md) | Graphite and lime design with a turbine ring, with fantasy and tech turnarounds. |
-| [MiniMax](./characters/minimax-girl/README.md) | DSH’s red-haired character with matching waveforms on her headphones and sleeve. |
+| [MiniMax](./characters/minimax-girl/README.md) | [DSH avatar and full-body chibi](./docs/dsh-chibi.md#minimax), with matching waveforms on the headphones, sleeves and shoes. |
 
 </details>
 
@@ -144,6 +154,9 @@ Select a portrait to open its profile. The link below leads to the source image.
 | :---: | :---: |
 | [![Codex compares two blueprints with a red pencil](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![Whale Girl in her everyday dress and a captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 | [Prompt](./characters/codex-girl/prompts/proofreader.md) · [Fixing the pencil grip](./characters/codex-girl/prompts/proofreader.md#握笔手修订) | [Outfit study and prompt](./docs/readme-art.md#鲸鱼娘的舰长换装) |
+
+<details>
+<summary>Compare all seven agent and tool profiles</summary>
 
 | Character | In the archive |
 | --- | --- |
@@ -155,7 +168,11 @@ Select a portrait to open its profile. The link below leads to the source image.
 | [OpenCode](./characters/opencode-girl/README.md) | An independent community design and a separate DSH crew portrait. |
 | [WorkBuddy](./characters/workbuddy-girl/README.md) | A cat-eared scribe and an office companion. |
 
+</details>
+
 ### DSH Commander
+
+Select a [full-body chibi](./characters/dsh-agent-conductor/README.md#全身-q-版) for its prompt or the DSH original below it for a closer look.
 
 <table>
   <tr>
@@ -170,15 +187,21 @@ Select a portrait to open its profile. The link below leads to the source image.
     <td align="center"><a href="./docs/dsh-chibi.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/chibi/ark.webp" width="188" alt="Ark Code adjusts brass goggles with a black glove, wearing a white flight jacket"></a></td>
     <td align="center"><a href="./docs/dsh-chibi.md#oh-my-pi"><img src="./characters/dsh-agent-conductor/gallery/chibi/oh-my-pi.webp" width="188" alt="Silver-haired Oh My Pi with an orange π hair clip and a blue whale charm"></a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="./characters/dsh-agent-conductor/gallery/captain.webp"><img src="./characters/dsh-agent-conductor/gallery/captain.webp" width="50%" alt="DSH’s original captain"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp"><img src="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp" width="50%" alt="MiniMax wearing headphones"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/gallery/avatars/ark.webp"><img src="./characters/dsh-agent-conductor/gallery/avatars/ark.webp" width="50%" alt="Ark Code with flight goggles"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/gallery/avatars/omp.webp"><img src="./characters/dsh-agent-conductor/gallery/avatars/omp.webp" width="50%" alt="The original Oh My Pi whale"></a></td>
+  </tr>
 </table>
 
-[See all four AIgirls chibis up close](./characters/dsh-agent-conductor/README.md#全身-q-版) or click a character to compare designs. Look for DSH’s blue whale on Oh My Pi’s belt.
+AIgirls completed the outfits for MiniMax and Ark Code from their portraits. Oh My Pi borrows [Pi-chan’s silver hair and orange π clip](./docs/dsh-chibi.md#oh-my-pi) and wears the original blue whale on her belt.
 
-[Compare the designs and see prompts](./docs/dsh-chibi.md) · [21 original avatars](./characters/dsh-agent-conductor/README.md#经典头像) · [Credits](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH project](https://github.com/MJorgin/dsh-agent-conductor)
+[Designs and prompts](./docs/dsh-chibi.md) · [21 original avatars](./characters/dsh-agent-conductor/README.md#经典头像) · [Credits](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH project](https://github.com/MJorgin/dsh-agent-conductor)
 
 ## Image prompts
 
-These four prompts were tested with ImageGen in Codex. Open a prompt for the exact input or follow a result link for the full-size image. Most notes are in Chinese.
+Four of the seven character prompts have samples made with ImageGen in Codex. Open a prompt for the exact input or a result for the full-size image. Most notes are in Chinese.
 
 | Prompt | Input | Result |
 | --- | --- | --- |
@@ -188,6 +211,8 @@ These four prompts were tested with ImageGen in Codex. Open a prompt for the exa
 | [Yeye at closing time](./characters/aigirls-yeye/prompts/closing-time.md) | [Turnaround](./characters/aigirls-yeye/sheet/turnaround.png) | [Closing time](./characters/aigirls-yeye/gallery/closing-time.webp) |
 
 **Drafts without samples** &nbsp; [Whale Girl portrait](./characters/deepseek-whale-girl/prompts/base.md) · [Clawd pixel pet](./characters/claude-clawd/prompts/base.md) · [Qwen with a folding fan](./characters/qwen-daxiaojie/prompts/turnaround.md)
+
+**Illustration prompts** &nbsp; [Chibis](./docs/dsh-chibi.md) · [Cover](./docs/readme-art.md#模型娘合照) · [Portraits](./docs/readme-art.md#首版八角色肖像) · [Captain’s uniform](./docs/readme-art.md#鲸鱼娘的舰长换装)
 
 ### From one portrait to three views
 
@@ -219,7 +244,7 @@ The apron embroidery and fin ears come from the [Whale Girl portrait](./characte
 
 [AIgirls’ original archivist](./characters/aigirls-yeye/README.md) keeps a record of who drew each picture. Use the turnaround as the sole character reference. Ask for one person in the room so the three poses stay on the sheet.
 
-[Group portrait and outfit prompts](./docs/readme-art.md) · [Using reference images](./skills/aigirls/references/reference-images.md) · [Image credits and reuse](./LICENSE-ASSETS.md)
+[Using reference images](./skills/aigirls/references/reference-images.md) · [Image credits and reuse](./LICENSE-ASSETS.md)
 
 ## AIgirls Skill
 
@@ -240,12 +265,19 @@ The lookup finds [Claudia](./characters/claude-code-claudia/README.md), a deskto
 <details>
 <summary>Look up a name from the command line with Node.js 22+</summary>
 
-Run these commands at the repository root. The first looks up a model family. The other two look up tools.
+Run from the repository root. Each command prints JSON. For a DSH avatar, `matchedAvatar.image` gives the image URL and `matchedAvatar.atlas` lists its source and credits.
 
 ```bash
+# Whale Girl, matched by model family
 node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
+
+# WorkBuddy profile and DSH avatar
 node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
+
+# Claudia, Clawd and the DSH crew portrait
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+
+# Cursor on the DSH crew sheet, row 1, column 4
 node skills/aigirls/scripts/match.mjs "DSH Cursor"
 ```
 
@@ -295,7 +327,7 @@ Each link opens one sheet at revision `220d256`. lmy414 credits the original art
 
 </details>
 
-## Sources and classification
+### Sources and classification
 
 Each category describes what the original design represents. Models and model families use `model`. Named agents, CLIs, and harnesses use `agent-harness`. Outfit changes, chibi versions, and props from another product stay with the original character.
 
