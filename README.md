@@ -1,31 +1,33 @@
-# AIgirls · AI 拟人形象图鉴
+<h1 align="center">AIgirls · AI 拟人图鉴</h1>
 
-**中文** · [English](./README.en.md)　 [模型图鉴](#模型与模型家族) · [Agent](#agent--harness) · [生图提示词](#生图提示词) · [AIgirls Skill](#aigirls-skill) · [投稿](#投稿)
+<p align="center">
+  <strong>中文</strong> · <a href="./README.en.md">English</a> &nbsp;
+  <a href="#角色索引">角色</a> ·
+  <a href="#生图提示词">提示词</a> ·
+  <a href="#aigirls-skill">Skill</a> ·
+  <a href="#投稿">投稿</a>
+</p>
 
 [![AIgirls 女团合照。DeepSeek、GPT、Claude、Gemini、Grok、Kimi、GLM、Qwen 从左到右一字排开](./docs/images/aigirls-model-lineup-watercolor.webp)](./docs/readme-art.md#模型娘合照)
 
-按角色查 AI 模型和 Agent 的原画、三视图、换装与作品署名。 [封面站位与提示词](./docs/readme-art.md#模型娘合照)
-
-**[29 个角色](#角色索引)** · 22 套设定图 · 14 件作品 · **[7 份提示词](#生图提示词)**
-
-<details>
-<summary>找原画、查授权，或帮忙补全档案</summary>
-
-| 想找什么 | 从这里开始 |
-| --- | --- |
-| 三视图、服装和道具 | [模型图鉴](#模型与模型家族) · [Agent 图鉴](#agent--harness) · [档案员页页](#档案员页页) |
-| 原设、作者和使用条件 | [上游画廊](#上游角色与设定板) · [逐件署名与授权](./docs/upstream-catalog.md) · [许可说明](./LICENSE-ASSETS.md) |
-| 有样图的提示词 | [鲸鱼娘三视图实测](./characters/deepseek-whale-girl/prompts/turnaround.md) · [全部提示词](#生图提示词) |
-| 按模型或工具名查资料 | [AIgirls Skill](#aigirls-skill) |
-| 帮忙补全 25 份档案 | [待补清单](./WANTED.md) · [投稿](#投稿) |
-
-</details>
+<p align="center">
+  从一张立绘，找到角色原设、作者与画法。<br>
+  <sub><strong>29</strong> 个角色 · <strong>22</strong> 套设定图 · <strong>14</strong> 件作品 · <strong>7</strong> 份提示词</sub>
+</p>
 
 ## 角色索引
 
+| 图鉴 | 点名字查看角色档案 |
+| --- | --- |
+| [模型](#模型与模型家族) | [Claude](./characters/claude-girl/README.md)、[DeepSeek](./characters/deepseek-whale-girl/README.md)、[豆包 Seed](./characters/seed-girl/README.md)、[Gemma](./characters/gemma-girl/README.md)、[Gemini](./characters/gemini-girl/README.md)、[GLM](./characters/glm-fox-girl/README.md)、[GPT](./characters/gpt-dragon-girl/README.md)、[Grok](./characters/grok-girl/README.md)、[混元](./characters/hunyuan-girl/README.md)、[Kimi](./characters/kimi-girl/README.md)、[百灵](./characters/ling-girl/README.md)、[Llama](./characters/llama-girl/README.md)、[LongCat](./characters/longcat-girl/README.md)、[MAI](./characters/mai-girl/README.md)、[MiMo](./characters/mimo-rabbit-girl/README.md)、[Mistral](./characters/mistral-girl/README.md)、[MOSS](./characters/moss-girl/README.md)、[Nemotron](./characters/nemotron-girl/README.md)、[千问 Qwen](./characters/qwen-daxiaojie/README.md)、[RWKV](./characters/rwkv-girl/README.md)、[阶跃星辰](./characters/stepfun-girl/README.md) |
+| [Agent](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md)、[Clawd](./characters/claude-clawd/README.md)、[Codex](./characters/codex-girl/README.md)、[DSH](./characters/dsh-agent-conductor/README.md)、[OpenCode](./characters/opencode-girl/README.md)、[WorkBuddy](./characters/workbuddy-girl/README.md)、[ZCode](./characters/zcode-girl/README.md) |
+| [原创](#档案员页页) | [页页](./characters/aigirls-yeye/README.md) · 图鉴档案员 |
+
 ### 模型与模型家族
 
-点肖像进档案，点图下链接看原作。 [重绘与署名](./docs/readme-art.md#十二张展示卡的修订)
+点肖像看档案，点图下链接看参考原图。
+
+[封面与肖像署名](./docs/readme-art.md) · [设定板出处](./docs/upstream-catalog.md) · [素材许可](./LICENSE-ASSETS.md)
 
 <table>
   <tr>
@@ -107,7 +109,7 @@
 </table>
 
 <details>
-<summary>展开全部 21 份模型档案，含 LongCat、Mistral、Gemma 等</summary>
+<summary>对照 21 个模型的原画、服装和道具</summary>
 
 | 角色 | 档案里有什么 |
 | --- | --- |
@@ -137,56 +139,86 @@
 
 ### Agent / Harness
 
-| Codex · 代码校对员 | DSH · 鲸鱼娘的舰长制服 |
+| Codex · 代码校对员 | DSH · 鲸鱼舰长 |
 | :---: | :---: |
 | [![Codex 娘用红笔比对两张蓝图](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![蓝发鲸鱼娘的日常装和舰长制服](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md) |
-| [独立设计与提示词](./characters/codex-girl/prompts/proofreader.md) | [换装示例与提示词](./docs/readme-art.md#鲸鱼娘的舰长换装) |
+| [提示词](./characters/codex-girl/prompts/proofreader.md) · [握笔修正](./characters/codex-girl/prompts/proofreader.md#握笔手修订) | [舰长换装提示词](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 
 | 角色 | 档案里有什么 |
 | --- | --- |
-| [Claude Code · Clawd](./characters/claude-clawd/README.md) | 像素形象、社区桌宠版本和基础提示词 |
-| [Claude Code 娘 · Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 立绘、随编码会话做动作的桌宠 |
-| [大肥鱼指挥官 · 鱼群编队](./characters/dsh-agent-conductor/README.md) | MJorgin 为 DSH 指挥家制作的舰长和 11 位 CLI 船员头像 |
-| [Codex 娘](./characters/codex-girl/README.md) | 代码校对员插画，另有法典魔导师和机械龙娘三视图入口 |
-| [ZCode 娘](./characters/zcode-girl/README.md) | 智谱编程 Harness 的角色档案，保留蒙眼狐娘的图鉴入口。 |
-| [OpenCode 娘](./characters/opencode-girl/README.md) | 编程 Agent 的社区角色。独立画法和 DSH 的编队头像各有出处。 |
-| [WorkBuddy 娘](./characters/workbuddy-girl/README.md) | 腾讯办公 Agent 的奶白短发猫耳角色，设定图有奇幻书记官与办公搭档两个版本。 |
-
-### 档案员页页
-
-[![闭馆前，页页提着小灯，在木制卡片柜旁核对画稿的索引卡](./characters/aigirls-yeye/gallery/closing-time.webp)](./characters/aigirls-yeye/README.md)
-
-[**页页**](./characters/aigirls-yeye/README.md)是 AIgirls 原创的档案员。她给每张画留一张卡片，记下作者和出处。上图以她的[三视图](./characters/aigirls-yeye/sheet/turnaround.png)为参考。 [从三视图到场景插画](./characters/aigirls-yeye/prompts/closing-time.md)
+| [Clawd](./characters/claude-clawd/README.md) | Claude Code 的像素小生物，钳子和触角等细节还在核实。 |
+| [Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 立绘的 Claude Code 桌宠，随会话切换看书、写代码等动作。 |
+| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin 为工具面板制作的舰长与 11 位 CLI 船员头像。 |
+| [Codex 娘](./characters/codex-girl/README.md) | 海边工作室的代码校对员，另有法典魔导师和机械龙娘两套三视图。 |
+| [ZCode](./characters/zcode-girl/README.md) | 智谱编程工具的蒙眼狐娘形象。 |
+| [OpenCode](./characters/opencode-girl/README.md) | 社区独立设计和 DSH 船员头像，分别记录出处。 |
+| [WorkBuddy](./characters/workbuddy-girl/README.md) | 同一位白发猫耳角色的奇幻书记官和办公搭档两种造型。 |
 
 ## 生图提示词
 
-前四份用 ImageGen 实测过。点提示词看完整输入，点样图看原尺寸。
+这四份提示词都用 Codex 内置的 ImageGen 实测过。点提示词看完整输入，点成图看原尺寸。
 
-| 角色 | 提示词 | 样图或进度 |
+| 提示词 | 输入 | 成图 |
 | --- | --- | --- |
-| DeepSeek 鲸鱼娘 | [蓝裙三视图](./characters/deepseek-whale-girl/prompts/turnaround.md) | [正面、侧面与背面](./characters/deepseek-whale-girl/sheet/turnaround.webp) |
-| Codex 娘 | [代码校对员](./characters/codex-girl/prompts/proofreader.md) | [海边工作室](./characters/codex-girl/gallery/proofreader.webp) |
-| 页页 | [原创角色三视图](./characters/aigirls-yeye/prompts/turnaround.md) | [三面站姿](./characters/aigirls-yeye/sheet/turnaround.png) |
-| 页页 | [闭馆前的最后一张卡片](./characters/aigirls-yeye/prompts/closing-time.md) | [档案室场景](./characters/aigirls-yeye/gallery/closing-time.webp) |
-| DeepSeek 鲸鱼娘 | [蓝发半身像](./characters/deepseek-whale-girl/prompts/base.md) | 基础底稿 |
-| Clawd | [像素桌宠](./characters/claude-clawd/prompts/base.md) | 特征待核实 |
-| 千问大小姐 | [折扇与锦囊三视图](./characters/qwen-daxiaojie/prompts/turnaround.md) | 草案，待实测 |
+| [鲸鱼娘](./characters/deepseek-whale-girl/prompts/turnaround.md) | [蓝裙肖像](./docs/images/portraits/deepseek.webp) | [蓝裙三视图](./characters/deepseek-whale-girl/sheet/turnaround.webp) |
+| [Codex](./characters/codex-girl/prompts/proofreader.md) | 文字起稿 | [代码校对员](./characters/codex-girl/gallery/proofreader.webp) |
+| [页页立绘](./characters/aigirls-yeye/prompts/turnaround.md) | 纯文字 | [档案员三视图](./characters/aigirls-yeye/sheet/turnaround.png) |
+| [页页场景](./characters/aigirls-yeye/prompts/closing-time.md) | [三视图](./characters/aigirls-yeye/sheet/turnaround.png) | [闭馆前的档案室](./characters/aigirls-yeye/gallery/closing-time.webp) |
 
-另有[封面合照和舰长换装的提示词](./docs/readme-art.md)。使用参考图前，先核对[图像署名与许可](./LICENSE-ASSETS.md)。
+**待实测**　[鲸鱼娘半身像](./characters/deepseek-whale-girl/prompts/base.md) · [Clawd 桌宠](./characters/claude-clawd/prompts/base.md) · [千问三视图](./characters/qwen-daxiaojie/prompts/turnaround.md)
+
+### 从一张肖像画出三视图
+
+<table>
+  <tr>
+    <td width="30%" align="center"><a href="./characters/deepseek-whale-girl/README.md"><img src="./docs/images/portraits/deepseek.webp" alt="鲸鱼娘肖像，深蓝鳍耳，白围裙下摆绣着小鲸鱼"></a></td>
+    <td width="70%" align="center"><a href="./characters/deepseek-whale-girl/sheet/turnaround.webp"><img src="./characters/deepseek-whale-girl/sheet/turnaround.webp" alt="鲸鱼娘蓝裙三视图，侧面与背面可见鲸尾和白色系带"></a></td>
+  </tr>
+  <tr>
+    <td align="center">参考肖像</td>
+    <td align="center"><a href="./characters/deepseek-whale-girl/prompts/turnaround.md">三视图提示词</a> · <a href="./characters/deepseek-whale-girl/prompts/turnaround.md#手势修订">手势修订</a></td>
+  </tr>
+</table>
+
+[鲸鱼娘](./characters/deepseek-whale-girl/README.md)的鳍耳和围裙刺绣照着肖像画。背后的蝴蝶结、裙长和搭扣鞋是这版补上的细节。对照正背面，能看到手臂稍稍张开，指尖和鲸尾之间留了一道空隙。
+
+### 档案员页页
+
+<table>
+  <tr>
+    <td width="40%" align="center"><a href="./characters/aigirls-yeye/sheet/turnaround.png"><img src="./docs/images/yeye-turnaround.webp" alt="页页三视图，深青外套、砖红百褶裙、挎包和提灯"></a></td>
+    <td width="60%" align="center"><a href="./characters/aigirls-yeye/gallery/closing-time.webp"><img src="./characters/aigirls-yeye/gallery/closing-time.webp" alt="闭馆前，页页在木质卡片柜旁提灯核对画稿的索引卡"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="./characters/aigirls-yeye/prompts/turnaround.md">三视图提示词</a></td>
+    <td align="center"><a href="./characters/aigirls-yeye/prompts/closing-time.md">档案室场景提示词</a></td>
+  </tr>
+</table>
+
+[页页](./characters/aigirls-yeye/README.md)是 AIgirls 的原创档案员。闭馆前，她还在提灯核对最后一张署名卡。画这个场景时，只用三视图做人物参考，写明「档案室里只有一个人」，避免把三个站姿都画进画面。
+
+[合照与换装提示词](./docs/readme-art.md) · [参考图用法](./skills/aigirls/references/reference-images.md) · [素材许可](./LICENSE-ASSETS.md)
 
 ## AIgirls Skill
 
-把下面这句话发给 Codex，安装 [`$aigirls`](./skills/aigirls/SKILL.md)。
+把下面这行发给 Codex，安装 [`$aigirls`](./skills/aigirls/SKILL.md)。
 
 ```text
 请用 $skill-installer 从 MJorgin/aigirls-commons 安装 skills/aigirls
 ```
 
-- 「用 `$aigirls` 找腾讯混元的原设」会定位模型档案和作者立绘。
-- 「用 `$aigirls` 给 Qwen Code 设计制服」会找到工具形象，并给出相关的千问模型角色作为参考。
-- 做合照时，可以分别指定角色参考和站位参考。 [参考图与修订流程](./skills/aigirls/references/reference-images.md)
+装好后，试试找同一个工具的几种画法。
 
-在仓库根目录也可以直接运行匹配器，需要 Node.js 22+。
+```text
+用 $aigirls 找 Claude Code 的不同形象，附上各自的出处。
+```
+
+这个名字会匹配到桌宠 [Claudia](./characters/claude-code-claudia/README.md)、像素伙伴 [Clawd](./characters/claude-clawd/README.md) 和 [DSH 船员头像](./characters/dsh-agent-conductor/README.md)。要找模型本身的形象，可以直接看 [Claude 娘](./characters/claude-girl/README.md)。
+
+<details>
+<summary>在本地按模型或工具名查找 · Node.js 22+</summary>
+
+在仓库根目录运行。第一行查模型家族，后两行查工具。
 
 ```bash
 node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
@@ -194,7 +226,19 @@ node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 ```
 
+</details>
+
+## 投稿
+
+推荐他人作品请在表单里附上原帖链接，无需上传原图。想帮忙实测提示词，可以从[待补清单](./WANTED.md)挑一项，写明模型、参数和完整输入，欢迎附上成图。
+
+[分享作品](https://github.com/MJorgin/aigirls-commons/issues/new?template=artwork.yml) · [提交提示词](https://github.com/MJorgin/aigirls-commons/issues/new?template=prompt.yml) · [新增角色](https://github.com/MJorgin/aigirls-commons/issues/new?template=new-character.yml) · [纠错](https://github.com/MJorgin/aigirls-commons/issues/new?template=fix.yml) · [更正署名或下架](https://github.com/MJorgin/aigirls-commons/issues/new?template=takedown.yml)
+
+[提交 PR 的格式](./CONTRIBUTING.md) · [下架说明](./TAKEDOWN.md)
+
 ## 上游角色与设定板
+
+引用或改图前，请在作品卡里核对作者与使用条件。代码采用 [MIT](./LICENSE)，文档和图像见[素材许可](./LICENSE-ASSETS.md)与[设定板逐张署名](./docs/upstream-catalog.md)。
 
 <details>
 <summary>蓝色大肥鱼 · 36 个角色与分组入口</summary>
@@ -232,6 +276,9 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 
 分类按原设代表的对象。模型与模型家族用 `model`，具名 Agent、CLI 或 Harness 用 `agent-harness`。同一角色换衣服、变成 Q 版或拿了另一款产品的道具，版本仍记在原角色档案里。
 
+<details>
+<summary>各资料库收录了什么</summary>
+
 | 资料库 | 在 AIgirls 中怎么用 |
 | --- | --- |
 | [AI 娘设定图集](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | 社区设定板、三视图和配饰拆解。固定版本的逐张署名与授权见[引用记录](./docs/upstream-catalog.md)。 |
@@ -242,17 +289,13 @@ node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 | [蓝色大肥鱼角色库](https://xn--pssy23gqgbz2d718b.com/characters) / [投稿仓](https://github.com/lmy414/ai-girl-stickers) | 角色档案和重点作品入口，包括奇幻与科技设定。 |
 | [petdex](https://github.com/crafter-station/petdex) | 社区 Agent 桌宠。 |
 
-每张外部作品都按其自身的来源和许可记录。使用前到作品卡核对作者、再使用条件和改编要求。仓库代码采用 MIT，角色文档与图像资产的条件见说明。AIgirls 由社区维护，产品名称和商标归相应权利人。 [素材许可与署名](./LICENSE-ASSETS.md) · [代码许可](./LICENSE)
+</details>
 
-## 投稿
-
-[分享作品](https://github.com/MJorgin/aigirls-commons/issues/new?template=artwork.yml) · [提交提示词](https://github.com/MJorgin/aigirls-commons/issues/new?template=prompt.yml) · [新增角色](https://github.com/MJorgin/aigirls-commons/issues/new?template=new-character.yml) · [纠错](https://github.com/MJorgin/aigirls-commons/issues/new?template=fix.yml) · [更正署名或下架](https://github.com/MJorgin/aigirls-commons/issues/new?template=takedown.yml)
-
-可以在 [待补清单](./WANTED.md) 找到缺少的设定图或提示词。直接提 PR 的格式见 [投稿指南](./CONTRIBUTING.md)，权利请求见 [下架说明](./TAKEDOWN.md)。
+AIgirls 由社区维护，产品名称和商标归相应权利人。
 
 ## 本地校验
 
-角色资料放在 `characters/<角色 ID>/`，校验和构建入口在 `scripts/`，目录数据在 `site/data/`。需要 Node.js 22+。
+在仓库根目录使用 Node.js 22 或更高版本。修改 `characters/` 后，请一并提交重新生成的 `site/data/characters.json`，CI 会核对两者是否一致。
 
 ```bash
 node scripts/validate.mjs
@@ -260,6 +303,6 @@ node scripts/build.mjs
 node --test tests/lib.test.mjs
 ```
 
-`build.mjs` 会重写 `site/data/characters.json`，改过 `characters/` 就把它一起提交，CI 会检查两者是否一致。
+在 Fork 中构建时，请更新 `scripts/lib.mjs` 和 `skills/aigirls/scripts/match.mjs` 中的仓库地址。
 
-角色的设定卡、设定图和提示词都在 `characters/<角色 ID>/` 里，直接在 GitHub 上看。如在 Fork 中构建，在 `scripts/lib.mjs` 和 `skills/aigirls/scripts/match.mjs` 里更新仓库地址。
+[↑ 返回角色索引](#角色索引)

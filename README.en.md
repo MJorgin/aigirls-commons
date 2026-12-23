@@ -1,31 +1,33 @@
-# AIgirls · Character Atlas
+<h1 align="center">AIgirls · Art Atlas</h1>
 
-[中文](./README.md) · **English**　 [Models](#models-and-model-families) · [Agents](#agent--harness) · [Prompts](#image-prompts) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
+<p align="center">
+  <a href="./README.md">中文</a> · <strong>EN</strong> &nbsp;
+  <a href="#character-index">Cast</a> ·
+  <a href="#image-prompts">Prompts</a> ·
+  <a href="#aigirls-skill">Skill</a> ·
+  <a href="#contribute">Join</a>
+</p>
 
 [![AIgirls group portrait, with DeepSeek, GPT, Claude, Gemini, Grok, Kimi, GLM, and Qwen standing in one row](./docs/images/aigirls-model-lineup-watercolor.webp)](./docs/readme-art.md#模型娘合照)
 
-Browse community designs for AI models and agents. Open a profile for turnarounds, outfits, and artist credits. [Cover lineup and prompts](./docs/readme-art.md#模型娘合照)
-
-**[29 character profiles](#character-index)** · 22 design sheets · 14 community works · **[7 prompts](#image-prompts)**
-
-<details>
-<summary>Find an original, check credits, or help complete a profile</summary>
-
-| Looking for | Start here |
-| --- | --- |
-| Turnarounds, outfits, and props | [Model gallery](#models-and-model-families) · [Agent gallery](#agent--harness) · [Yeye, the archivist](#yeye-the-archivist) |
-| Original art and reuse terms | [Source galleries](#source-galleries-and-design-sheets) · [Sheet credits](./docs/upstream-catalog.md) · [Artwork guide](./LICENSE-ASSETS.md) |
-| A prompt with a sample | [Whale Girl turnaround](./characters/deepseek-whale-girl/prompts/turnaround.md) · [All prompts](#image-prompts) |
-| A lookup by model or tool name | [AIgirls Skill](#aigirls-skill) |
-| Help with the 25 stub profiles | [Wanted list](./WANTED.md) · [Contribute](#contribute) |
-
-</details>
+<p align="center">
+  Community art of AI models and agents, with credits and prompts.<br>
+  <sub><strong>29</strong> profiles · <strong>22</strong> sheets · <strong>14</strong> works · <strong>7</strong> prompts</sub>
+</p>
 
 ## Character index
 
+| Gallery | Open a profile |
+| --- | --- |
+| [Models](#models-and-model-families) | [Claude](./characters/claude-girl/README.md), [DeepSeek](./characters/deepseek-whale-girl/README.md), [Doubao/Seed](./characters/seed-girl/README.md), [Gemma](./characters/gemma-girl/README.md), [Gemini](./characters/gemini-girl/README.md), [GLM](./characters/glm-fox-girl/README.md), [GPT](./characters/gpt-dragon-girl/README.md), [Grok](./characters/grok-girl/README.md), [Hunyuan](./characters/hunyuan-girl/README.md), [Kimi](./characters/kimi-girl/README.md), [Ling](./characters/ling-girl/README.md), [Llama](./characters/llama-girl/README.md), [LongCat](./characters/longcat-girl/README.md), [MAI](./characters/mai-girl/README.md), [MiMo](./characters/mimo-rabbit-girl/README.md), [Mistral](./characters/mistral-girl/README.md), [MOSS](./characters/moss-girl/README.md), [Nemotron](./characters/nemotron-girl/README.md), [Qwen](./characters/qwen-daxiaojie/README.md), [RWKV](./characters/rwkv-girl/README.md), [StepFun](./characters/stepfun-girl/README.md) |
+| [Agents](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md), [Clawd](./characters/claude-clawd/README.md), [Codex](./characters/codex-girl/README.md), [DSH](./characters/dsh-agent-conductor/README.md), [OpenCode](./characters/opencode-girl/README.md), [WorkBuddy](./characters/workbuddy-girl/README.md), [ZCode](./characters/zcode-girl/README.md) |
+| [Original](#yeye-the-archivist) | [Yeye](./characters/aigirls-yeye/README.md) · The archivist |
+
 ### Models and model families
 
-Select a portrait to open the profile. The link below it leads to the original reference. [Credits for all 12 redraws](./docs/readme-art.md#十二张展示卡的修订)
+Select a portrait to open its profile. The link below leads to the source image.
+
+[Art credits](./docs/readme-art.md) · [Sheet credits](./docs/upstream-catalog.md) · [Reuse terms](./LICENSE-ASSETS.md)
 
 <table>
   <tr>
@@ -107,7 +109,7 @@ Select a portrait to open the profile. The link below it leads to the original r
 </table>
 
 <details>
-<summary>All 21 model profiles, including LongCat, Mistral, and Gemma</summary>
+<summary>Compare designs and outfit variants across all 21 models</summary>
 
 | Character | In the archive |
 | --- | --- |
@@ -140,53 +142,83 @@ Select a portrait to open the profile. The link below it leads to the original r
 | Codex · The code reviewer | DSH · The captain's uniform |
 | :---: | :---: |
 | [![Codex compares two blueprints with a red pencil](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![Whale Girl in her everyday dress and a captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md) |
-| [AIgirls design and prompt](./characters/codex-girl/prompts/proofreader.md) | [Outfit study and prompt](./docs/readme-art.md#鲸鱼娘的舰长换装) |
+| [Prompt](./characters/codex-girl/prompts/proofreader.md) · [Fixing the pencil grip](./characters/codex-girl/prompts/proofreader.md#握笔手修订) | [Outfit study and prompt](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 
 | Character | In the archive |
 | --- | --- |
-| [Claude Code · Clawd](./characters/claude-clawd/README.md) | Pixel design, community desktop pets, and a base prompt |
-| [Claude Code · Claudia](./characters/claude-code-claudia/README.md) | A CrossPet-based desktop pet that reacts to coding activity |
-| [DSH Agent Conductor · Fat Fish Fleet](./characters/dsh-agent-conductor/README.md) | Captain and 11 CLI crew portraits made by MJorgin |
-| [Codex Girl](./characters/codex-girl/README.md) | Code reviewer illustration, plus spellbook mage and mechanical dragon turnarounds |
-| [ZCode Girl](./characters/zcode-girl/README.md) | A blindfolded fox-girl design associated with Z.ai's coding harness. |
-| [OpenCode Girl](./characters/opencode-girl/README.md) | Community portrayal of the coding agent, with a separate link to its DSH crew avatar. |
-| [WorkBuddy Girl](./characters/workbuddy-girl/README.md) | Tencent's office agent as a white-haired catgirl, with scribe and office designs. |
-
-### Yeye the archivist
-
-[![Yeye holds a lantern and reads a card beside a drawer of illustration records](./characters/aigirls-yeye/gallery/closing-time.webp)](./characters/aigirls-yeye/README.md)
-
-[**Yeye**](./characters/aigirls-yeye/README.md) keeps the credits for each drawing. AIgirls used her [original turnaround](./characters/aigirls-yeye/sheet/turnaround.png) as the character reference for this scene. [See how it was made](./characters/aigirls-yeye/prompts/closing-time.md)
+| [Clawd](./characters/claude-clawd/README.md) | Pixel companion for Claude Code. Some design details still need a source. |
+| [Claudia](./characters/claude-code-claudia/README.md) | Claude Code desktop pet based on CrossPet. She reads or writes code as the session changes. |
+| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin’s captain and eleven CLI crew portraits. |
+| [Codex](./characters/codex-girl/README.md) | The code reviewer, a spellbook mage and a mechanical dragon. |
+| [ZCode](./characters/zcode-girl/README.md) | A blindfolded fox representing Z.ai’s coding tool. |
+| [OpenCode](./characters/opencode-girl/README.md) | An independent community design and a separate DSH crew portrait. |
+| [WorkBuddy](./characters/workbuddy-girl/README.md) | A cat-eared scribe and an office companion. |
 
 ## Image prompts
 
-Each tested prompt includes the actual input and a link to the result. The character files and prompts are in Chinese, with some prompts in English.
+These four prompts were tested with ImageGen in Codex. Open a prompt for the exact input or follow a result link for the full-size image. Most notes are in Chinese.
 
-| Character | Prompt | Result or status |
+| Prompt | Input | Result |
 | --- | --- | --- |
-| DeepSeek | [Blue dress turnaround](./characters/deepseek-whale-girl/prompts/turnaround.md) | [Three views](./characters/deepseek-whale-girl/sheet/turnaround.webp) |
-| Codex | [The code reviewer](./characters/codex-girl/prompts/proofreader.md) | [Studio illustration](./characters/codex-girl/gallery/proofreader.webp) |
-| Yeye | [Character turnaround](./characters/aigirls-yeye/prompts/turnaround.md) | [Three views](./characters/aigirls-yeye/sheet/turnaround.png) |
-| Yeye | [The last file before closing](./characters/aigirls-yeye/prompts/closing-time.md) | [Archive illustration](./characters/aigirls-yeye/gallery/closing-time.webp) |
-| DeepSeek | [Half-length portrait](./characters/deepseek-whale-girl/prompts/base.md) | Starter prompt |
-| Clawd | [Pixel desktop pet](./characters/claude-clawd/prompts/base.md) | Draft |
-| Qwen | [Turnaround with fan and pouch](./characters/qwen-daxiaojie/prompts/turnaround.md) | Untested draft |
+| [Whale Girl](./characters/deepseek-whale-girl/prompts/turnaround.md) | [Portrait](./docs/images/portraits/deepseek.webp) | [Blue dress turnaround](./characters/deepseek-whale-girl/sheet/turnaround.webp) |
+| [Codex](./characters/codex-girl/prompts/proofreader.md) | Text only | [The code reviewer](./characters/codex-girl/gallery/proofreader.webp) |
+| [Yeye](./characters/aigirls-yeye/prompts/turnaround.md) | Text only | [Character turnaround](./characters/aigirls-yeye/sheet/turnaround.png) |
+| [Yeye at closing time](./characters/aigirls-yeye/prompts/closing-time.md) | [Turnaround](./characters/aigirls-yeye/sheet/turnaround.png) | [Closing time](./characters/aigirls-yeye/gallery/closing-time.webp) |
 
-For more examples see the [cover and outfit prompts](./docs/readme-art.md). Check [image credits and reuse terms](./LICENSE-ASSETS.md) before reusing the artwork.
+**Drafts without samples** &nbsp; [Whale Girl portrait](./characters/deepseek-whale-girl/prompts/base.md) · [Clawd pixel pet](./characters/claude-clawd/prompts/base.md) · [Qwen with a folding fan](./characters/qwen-daxiaojie/prompts/turnaround.md)
+
+### From one portrait to three views
+
+<table>
+  <tr>
+    <td width="30%" align="center"><a href="./characters/deepseek-whale-girl/README.md"><img src="./docs/images/portraits/deepseek.webp" alt="Whale Girl with blue fin ears and an embroidered apron"></a></td>
+    <td width="70%" align="center"><a href="./characters/deepseek-whale-girl/sheet/turnaround.webp"><img src="./characters/deepseek-whale-girl/sheet/turnaround.webp" alt="Front, side and rear views of Whale Girl in the same blue dress"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Reference portrait</td>
+    <td align="center"><a href="./characters/deepseek-whale-girl/prompts/turnaround.md">Turnaround prompt</a> · <a href="./characters/deepseek-whale-girl/prompts/turnaround.md#手势修订">Hand revisions</a></td>
+  </tr>
+</table>
+
+The apron embroidery and fin ears come from the [Whale Girl portrait](./characters/deepseek-whale-girl/README.md). AIgirls added the bow at the back, chose the hemline and designed the shoes. Compare the front and rear views to see how the fingers stay clear of the tail.
+
+### Yeye the archivist
+
+<table>
+  <tr>
+    <td width="40%" align="center"><a href="./characters/aigirls-yeye/sheet/turnaround.png"><img src="./docs/images/yeye-turnaround.webp" alt="Yeye in a teal jacket and rust pleated skirt, carrying a satchel and lantern"></a></td>
+    <td width="60%" align="center"><a href="./characters/aigirls-yeye/gallery/closing-time.webp"><img src="./characters/aigirls-yeye/gallery/closing-time.webp" alt="Yeye reads an index card by lantern light beside an open drawer"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="./characters/aigirls-yeye/prompts/turnaround.md">Turnaround prompt</a></td>
+    <td align="center"><a href="./characters/aigirls-yeye/prompts/closing-time.md">Archive scene prompt</a></td>
+  </tr>
+</table>
+
+[AIgirls’ original archivist](./characters/aigirls-yeye/README.md) keeps a record of who drew each picture. Use the turnaround as the sole character reference. Ask for one person in the room so the three poses stay on the sheet.
+
+[Group portrait and outfit prompts](./docs/readme-art.md) · [Using reference images](./skills/aigirls/references/reference-images.md) · [Image credits and reuse](./LICENSE-ASSETS.md)
 
 ## AIgirls Skill
 
-To install [`$aigirls`](./skills/aigirls/SKILL.md), paste this request into Codex.
+Ask Codex to install [`$aigirls`](./skills/aigirls/SKILL.md).
 
 ```text
 Use $skill-installer to install skills/aigirls from MJorgin/aigirls-commons
 ```
 
-- “Use `$aigirls` to find Tencent Hunyuan's original character” looks up the model profile and the artist's illustration.
-- “Use `$aigirls` to design a Qwen Code uniform” looks up the tool's design and finds the linked Qwen model character as a reference.
-- For a group illustration, you can provide separate references for the cast and the composition. [Reference and revision workflow](./skills/aigirls/references/reference-images.md)
+Try a name that has several designs.
 
-Run the matcher directly from the repository with Node.js 22 or later.
+```text
+Use $aigirls to find Claude Code designs and link to each source.
+```
+
+The lookup finds [Claudia](./characters/claude-code-claudia/README.md), a desktop pet, [Clawd](./characters/claude-clawd/README.md), a pixel companion, and the [DSH crew portrait](./characters/dsh-agent-conductor/README.md). For the model itself, see [Claude](./characters/claude-girl/README.md).
+
+<details>
+<summary>Look up a name from the command line with Node.js 22+</summary>
+
+Run these commands at the repository root. The first looks up a model family. The other two look up tools.
 
 ```bash
 node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
@@ -194,7 +226,19 @@ node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 ```
 
+</details>
+
+## Contribute
+
+To recommend someone else’s work, link to the original post in the form. You can leave the upload blank. For prompt tests, include the model, settings and input. Sample images are welcome. See the [wanted list](./WANTED.md) for gaps.
+
+[Share artwork](https://github.com/MJorgin/aigirls-commons/issues/new?template=artwork.yml) · [Submit a prompt](https://github.com/MJorgin/aigirls-commons/issues/new?template=prompt.yml) · [Add a character](https://github.com/MJorgin/aigirls-commons/issues/new?template=new-character.yml) · [Report a correction](https://github.com/MJorgin/aigirls-commons/issues/new?template=fix.yml) · [Request attribution changes or removal](https://github.com/MJorgin/aigirls-commons/issues/new?template=takedown.yml)
+
+[Pull request guide](./CONTRIBUTING.md) · [Takedown process](./TAKEDOWN.md)
+
 ## Source galleries and design sheets
+
+Check the artist and terms for each work before reuse. The [MIT license](./LICENSE) covers the code. See [artwork and document terms](./LICENSE-ASSETS.md) and [credits by sheet](./docs/upstream-catalog.md) for the rest.
 
 <details>
 <summary>Blue Fat Fish · 36 gallery links</summary>
@@ -232,6 +276,9 @@ Each link opens one sheet at revision `220d256`. lmy414 credits the original art
 
 Each category describes what the original design represents. Models and model families use `model`. Named agents, CLIs, and harnesses use `agent-harness`. Outfit changes, chibi versions, and props from another product stay with the original character.
 
+<details>
+<summary>Community archives and their contributions</summary>
+
 | Source | How AIgirls uses it |
 | --- | --- |
 | [AI-chan character sheets](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec) | Community turnarounds and accessory breakdowns. See the [citation record](./docs/upstream-catalog.md) for credits and terms at the pinned revision. |
@@ -242,17 +289,13 @@ Each category describes what the original design represents. Models and model fa
 | [Blue Fat Fish character library](https://xn--pssy23gqgbz2d718b.com/characters) / [submissions](https://github.com/lmy414/ai-girl-stickers) | Character profiles and selected work links, including fantasy and tech variants. |
 | [petdex](https://github.com/crafter-station/petdex) | Community desktop pets for agents. |
 
-Third-party works retain their individual credits and reuse terms. Check the work's record for attribution and modification conditions. AIgirls is a community project. Product names and trademarks belong to their respective holders. [Artwork and attribution guide](./LICENSE-ASSETS.md) · [MIT code license](./LICENSE)
+</details>
 
-## Contribute
-
-[Share artwork](https://github.com/MJorgin/aigirls-commons/issues/new?template=artwork.yml) · [Submit a prompt](https://github.com/MJorgin/aigirls-commons/issues/new?template=prompt.yml) · [Add a character](https://github.com/MJorgin/aigirls-commons/issues/new?template=new-character.yml) · [Report a correction](https://github.com/MJorgin/aigirls-commons/issues/new?template=fix.yml) · [Request attribution changes or removal](https://github.com/MJorgin/aigirls-commons/issues/new?template=takedown.yml)
-
-See the [wanted list](./WANTED.md) for missing illustrations and prompts. For pull requests, use the [contribution guide](./CONTRIBUTING.md). For rights requests, see the [takedown process](./TAKEDOWN.md).
+AIgirls is a community project. Product names and trademarks belong to their respective owners.
 
 ## Local validation
 
-Character records live in `characters/<character-id>/`. The validation and build scripts are in `scripts/`, and the catalog data is in `site/data/`. Use Node.js 22 or later.
+Run these commands at the repository root with Node.js 22 or later. If you edit a profile in `characters/`, commit the regenerated `site/data/characters.json` with it. CI compares the two.
 
 ```bash
 node scripts/validate.mjs
@@ -260,6 +303,6 @@ node scripts/build.mjs
 node --test tests/lib.test.mjs
 ```
 
-`build.mjs` rewrites `site/data/characters.json`. Commit it together with your `characters/` changes; CI checks that the two agree.
+For a fork, update the repository URL in `scripts/lib.mjs` and `skills/aigirls/scripts/match.mjs`.
 
-A character's sheet, artwork, and prompts all live in `characters/<character-id>/`; read them on GitHub. If you are building from a fork, update the repository URL in `scripts/lib.mjs` and `skills/aigirls/scripts/match.mjs`.
+[↑ Back to the index](#character-index)
