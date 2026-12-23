@@ -12,7 +12,7 @@
 
 <p align="center">
   从一张立绘，找到角色原设、作者与画法。<br>
-  <sub><strong>30</strong> 个角色 · <strong>22</strong> 套设定图 · <strong>16</strong> 件作品 · <strong>7</strong> 份提示词</sub>
+  <sub><strong>30</strong> 个角色 · <strong>22</strong> 套设定图 · <strong>20</strong> 件作品 · <strong>7</strong> 份提示词</sub>
 </p>
 
 ## 角色索引
@@ -160,19 +160,21 @@
 <table>
   <tr>
     <th width="25%" align="center">舰长</th>
-    <th width="25%" align="center">MiniMax</th>
+    <th width="25%" align="center">Mini<wbr>Max</th>
     <th width="25%" align="center">Ark Code</th>
-    <th width="25%" align="center">Oh My Pi</th>
+    <th width="25%" align="center">Oh My&nbsp;Pi</th>
   </tr>
   <tr>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#舰长立绘"><img src="./characters/dsh-agent-conductor/gallery/captain.webp" width="188" alt="戴锚徽帽、抬手敬礼的蓝发舰长"></a></td>
-    <td align="center"><a href="./characters/minimax-girl/README.md"><img src="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp" width="188" alt="耳罩带声波纹的红发 MiniMax"></a></td>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/avatars/ark.webp" width="188" alt="戴黑手套扶飞行镜的 Ark Code"></a></td>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#经典头像"><img src="./characters/dsh-agent-conductor/gallery/avatars/omp.webp" width="188" alt="戴海军帽和金星领结的 Oh My Pi 蓝鲸"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#舰长"><img src="./characters/dsh-agent-conductor/gallery/chibi/captain.webp" width="188" alt="蓝色鳍耳的舰长举手敬礼，海浪披风后露出鲸尾"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#minimax"><img src="./characters/minimax-girl/gallery/chibi/minimax.webp" width="188" alt="MiniMax 轻触耳机，袖口与鞋舌上都有粉色声波"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/chibi/ark.webp" width="188" alt="Ark Code 戴黑手套扶着金边飞行镜，穿白色飞行夹克"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#oh-my-pi"><img src="./characters/dsh-agent-conductor/gallery/chibi/oh-my-pi.webp" width="188" alt="银发的 Oh My Pi 戴橙色 π 发卡，腰间挂着戴帽小蓝鲸"></a></td>
   </tr>
 </table>
 
-[查看全部 21 枚头像](./characters/dsh-agent-conductor/README.md) · [署名与来源](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH 原项目](https://github.com/MJorgin/dsh-agent-conductor)
+[放大看四张全身 Q 版](./characters/dsh-agent-conductor/README.md#全身-q-版)，或点图对照原设。DSH 的小蓝鲸就挂在 Oh My Pi 腰间。
+
+[原图对照与提示词](./docs/dsh-chibi.md) · [21 枚原头像](./characters/dsh-agent-conductor/README.md#经典头像) · [署名与来源](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH 原项目](https://github.com/MJorgin/dsh-agent-conductor)
 
 ## 生图提示词
 

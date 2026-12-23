@@ -328,6 +328,39 @@
       "src": "commander-zh.webp",
       "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md#舰长立绘",
       "note": "参考舰长立绘生成的项目横幅。这里收录中文封面，英文版与分享卡见署名页。"
+    },
+    {
+      "id": "dsh-captain-chibi",
+      "title": "大肥鱼舰长 · 全身 Q 版",
+      "attribution": "named",
+      "author": "AIgirls",
+      "creationType": "ImageGen 生成",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#舰长",
+      "src": "chibi/captain.webp",
+      "license": "CC-BY-NC-SA-4.0",
+      "note": "按鲸鱼娘的舰长换装图重绘，保留 DSH 的敬礼手势。上善无形原型，ZipZipPipe 二次设计，MJorgin 设计 DSH 舰长。"
+    },
+    {
+      "id": "dsh-ark-chibi",
+      "title": "Ark Code · 全身 Q 版",
+      "attribution": "named",
+      "author": "AIgirls",
+      "creationType": "ImageGen 生成",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#ark-code",
+      "src": "chibi/ark.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#署名与使用",
+      "note": "沿用 MJorgin 的 DSH 半身头像。飞行工装裤和双扣靴由 AIgirls 补画。"
+    },
+    {
+      "id": "dsh-oh-my-pi-chibi",
+      "title": "Oh My Pi · 全身 Q 版",
+      "attribution": "named",
+      "author": "AIgirls",
+      "creationType": "ImageGen 生成",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#oh-my-pi",
+      "src": "chibi/oh-my-pi.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#署名与使用",
+      "note": "AIgirls 的拟人演绎。银发与橙色 π 发卡参考 zheznanohana 的 π娘，腰间的蓝鲸挂件取自 MJorgin 的 DSH 头像。"
     }
   ]
 }

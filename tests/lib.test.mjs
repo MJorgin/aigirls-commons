@@ -122,6 +122,12 @@ describe('AIgirls 角色匹配器', () => {
 describe('图鉴目录', () => {
   const root = new URL('../', import.meta.url)
   const { characters } = JSON.parse(readFileSync(new URL('site/data/characters.json', root), 'utf8'))
+  const homepages = ['README.md', 'README.en.md'].map(name => {
+    const page = readFileSync(new URL(name, root), 'utf8')
+    const imageLinks = new Map([...page.matchAll(/<a href="([^"]+)">\s*<img src="([^"]+)"/g)]
+      .map(([, href, src]) => [src, href]))
+    return { name, page, imageLinks }
+  })
 
   test('DSH 每格都有独立预览，关联档案指向同一张图片', () => {
     const fleet = characters.find(c => c.id === 'dsh-agent-conductor')
@@ -139,13 +145,30 @@ describe('图鉴目录', () => {
     assert.equal(images.size, 21)
   })
 
+  test('两版首页的 DSH 全身 Q 版与独立作品、原图对照一致', () => {
+    const comparison = readFileSync(new URL('docs/dsh-chibi.md', root), 'utf8')
+    const fleet = characters.find(c => c.id === 'dsh-agent-conductor')
+    const works = characters.flatMap(c => c.works)
+    const paths = new Set()
+    for (const id of ['dsh-captain-chibi', 'minimax-chibi', 'dsh-ark-chibi', 'dsh-oh-my-pi-chibi']) {
+      const work = works.find(w => w.id === id)
+      assert.ok(work, id)
+      const path = work.src.split('/main/')[1]
+      const source = work.source.split('/main/')[1]
+      assert.match(path, /\/gallery\/chibi\/.+\.webp$/)
+      assert.ok(existsSync(new URL(path, root)), path)
+      assert.ok(fleet.readmeHtml.includes(path), id)
+      assert.ok(comparison.includes('../' + path), id)
+      for (const { imageLinks } of homepages) {
+        assert.equal(imageLinks.get('./' + path), './' + source, id)
+      }
+      paths.add(path)
+    }
+    assert.equal(paths.size, 4)
+  })
+
   test('中英文首页均能进入所有档案与提示词，肖像文件和档案一致', () => {
-    for (const name of ['README.md', 'README.en.md']) {
-      const page = readFileSync(new URL(name, root), 'utf8')
-      const imageLinks = new Map(
-        [...page.matchAll(/<a href="([^"#]+)(?:#[^"]*)?">\s*<img src="([^"]+)"/g)]
-          .map(([, profile, src]) => [src, profile])
-      )
+    for (const { name, page, imageLinks } of homepages) {
       for (const { id, prompts, portrait } of characters) {
         const profile = `./characters/${id}/README.md`
         assert.ok(page.includes(profile), `${name} 缺少 ${profile}`)
@@ -156,7 +179,7 @@ describe('图鉴目录', () => {
         if (!portrait) continue
         const path = './docs/images/portraits/' + new URL(portrait.image).pathname.split('/').at(-1)
         assert.ok(existsSync(new URL(path, root)), path)
-        assert.equal(imageLinks.get(path), profile, `${name} 肖像与 ${id} 档案不对应`)
+        assert.equal(imageLinks.get(path)?.split('#')[0], profile, `${name} 肖像与 ${id} 档案不对应`)
       }
     }
   })

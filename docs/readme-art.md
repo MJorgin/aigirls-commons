@@ -179,6 +179,8 @@ RIGHT 1/3, Meta AI / Muse persona: distinct white-and-blue alpaca-eared characte
 
 ## 鲸鱼娘的舰长换装
 
+AIgirls 按换装图右侧的造型重画了[全身 Q 版舰长](./dsh-chibi.md#舰长)。同页还收录了 MiniMax、Ark Code 和 Oh My Pi 的对照图与生成提示词。
+
 [换装示例](./images/whale-captain-wardrobe.webp)用同一角色演示鲸鳍、蓝发和尾鳍在换装时的延续。 [鲸鱼娘档案](../characters/deepseek-whale-girl/README.md) · [DSH 项目实际头像](../characters/dsh-agent-conductor/README.md)
 
 <details>

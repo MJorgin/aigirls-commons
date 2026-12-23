@@ -4,6 +4,8 @@ MJorgin 为 [DSH 指挥家](https://github.com/MJorgin/dsh-agent-conductor) 制�
 
 原画与角色设计保留各自的署名和使用条件。DSH 的代码许可和本库的文档许可都不涵盖这些插画。转载、改图或另作素材包时，请按[原项目头像说明](https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/NOTICE.md)逐项核对。未写明的用途请联系相应作者。
 
+AIgirls 另绘了舰长、MiniMax、Ark Code 和 Oh My Pi 的[全身 Q 版](../../../docs/dsh-chibi.md)。新版的[参考来源与使用条件](../../../docs/dsh-chibi.md#署名与使用)单独记录。
+
 ## 舰长立绘
 
 - [舰长原图](https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/captain.webp)为 MJorgin 制作的蓝白制服版。AIgirls 保留了透明 WebP。鲸鱼娘原型来自上善无形，ZipZipPipe 加入女仆装与 DeepSeek 元素。[原型和二次设计记录](../../deepseek-whale-girl/README.md)

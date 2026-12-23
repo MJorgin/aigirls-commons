@@ -12,7 +12,7 @@
 
 <p align="center">
   Community art of AI models and agents, with credits and prompts.<br>
-  <sub><strong>30</strong> profiles · <strong>22</strong> sheets · <strong>16</strong> works · <strong>7</strong> prompts</sub>
+  <sub><strong>30</strong> profiles · <strong>22</strong> sheets · <strong>20</strong> works · <strong>7</strong> prompts</sub>
 </p>
 
 ## Character index
@@ -159,20 +159,22 @@ Select a portrait to open its profile. The link below leads to the source image.
 
 <table>
   <tr>
-    <th width="25%" align="center">Captain</th>
-    <th width="25%" align="center">MiniMax</th>
+    <th width="25%" align="center">Cap<wbr>tain</th>
+    <th width="25%" align="center">Mini<wbr>Max</th>
     <th width="25%" align="center">Ark Code</th>
-    <th width="25%" align="center">Oh My Pi</th>
+    <th width="25%" align="center">Oh My&nbsp;Pi</th>
   </tr>
   <tr>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#舰长立绘"><img src="./characters/dsh-agent-conductor/gallery/captain.webp" width="188" alt="The saluting captain in blue and white"></a></td>
-    <td align="center"><a href="./characters/minimax-girl/README.md"><img src="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp" width="188" alt="MiniMax with pink waveforms on her headphones"></a></td>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/avatars/ark.webp" width="188" alt="Ark Code touching her flight goggles"></a></td>
-    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#经典头像"><img src="./characters/dsh-agent-conductor/gallery/avatars/omp.webp" width="188" alt="Oh My Pi, a blue whale with a star on its bow tie"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#舰长"><img src="./characters/dsh-agent-conductor/gallery/chibi/captain.webp" width="188" alt="The captain salutes in a wave-patterned cape, with blue fin ears and a whale tail"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#minimax"><img src="./characters/minimax-girl/gallery/chibi/minimax.webp" width="188" alt="MiniMax touches her headphones, with matching pink waveforms on her jacket and shoes"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/chibi/ark.webp" width="188" alt="Ark Code adjusts brass goggles with a black glove, wearing a white flight jacket"></a></td>
+    <td align="center"><a href="./docs/dsh-chibi.md#oh-my-pi"><img src="./characters/dsh-agent-conductor/gallery/chibi/oh-my-pi.webp" width="188" alt="Silver-haired Oh My Pi with an orange π hair clip and a blue whale charm"></a></td>
   </tr>
 </table>
 
-[All 21 avatars](./characters/dsh-agent-conductor/README.md) · [Credits](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH project](https://github.com/MJorgin/dsh-agent-conductor)
+[See all four AIgirls chibis up close](./characters/dsh-agent-conductor/README.md#全身-q-版) or click a character to compare designs. Look for DSH’s blue whale on Oh My Pi’s belt.
+
+[Compare the designs and see prompts](./docs/dsh-chibi.md) · [21 original avatars](./characters/dsh-agent-conductor/README.md#经典头像) · [Credits](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH project](https://github.com/MJorgin/dsh-agent-conductor)
 
 ## Image prompts
 

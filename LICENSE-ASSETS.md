@@ -7,6 +7,7 @@
 | 设定图和社区作品 | 按该作品及其上游素材的授权，见作品卡和原出处 |
 | README 的封面、肖像和换装图 | AIgirls 生成的展示插画，涉及的角色原设和来源见 [插画说明](./docs/readme-art.md) |
 | DSH 舰长、夜航封面和两组头像 | MJorgin 为指挥官项目制作。收录范围和各角色原设见 [DSH 图像署名](./characters/dsh-agent-conductor/gallery/CREDITS.md) |
+| AIgirls 全身 Q 版 | 舰长、MiniMax、Ark Code 和 Oh My Pi 的[原图对照、署名与使用条件](./docs/dsh-chibi.md#署名与使用) |
 | 厂商形象与商标 | 归各权利人，品牌名用于识别角色来源 |
 
 ## 分享作品

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-12-23",
+  "works": [
+    {
+      "id": "minimax-chibi",
+      "title": "MiniMax · 全身 Q 版",
+      "attribution": "named",
+      "author": "AIgirls",
+      "creationType": "ImageGen 生成",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#minimax",
+      "src": "chibi/minimax.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/docs/dsh-chibi.md#署名与使用",
+      "note": "沿用 MJorgin 的 DSH 半身头像。粉边百褶裙、黑色连裤袜和高帮鞋由 AIgirls 补画。"
+    }
+  ]
+}

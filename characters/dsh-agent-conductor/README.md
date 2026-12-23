@@ -2,9 +2,21 @@
 
 ![蓝发舰长在夜色中敬礼，发光的纸船排成一队驶过海面](./gallery/commander-zh.webp)
 
-[经典头像](#经典头像) · [模型头像](#模型头像) · [舰长](#舰长立绘) · [署名](./gallery/CREDITS.md) · [图鉴](../../README.md#agent--harness)
+[全身 Q 版](#全身-q-版) · [经典头像](#经典头像) · [模型头像](#模型头像) · [舰长](#舰长立绘) · [署名](./gallery/CREDITS.md) · [图鉴](../../README.md#agent--harness)
 
 [MJorgin](https://github.com/MJorgin) 为 [DSH 指挥家](https://github.com/MJorgin/dsh-agent-conductor) 制作了这组形象。舰长出现在项目封面和插件界面，圆形头像用来辨认群里的 Bot。打开[群聊截图](https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/docs/images/group-chat.png)，可以对照消息旁的头像找船员。
+
+## 全身 Q 版
+
+AIgirls 按[舰长换装图](../../docs/readme-art.md#鲸鱼娘的舰长换装)重画了鳍耳和鲸尾，给 MiniMax 和 Ark Code 补上全身服装。Oh My Pi 借鉴了[π娘的银发造型](../../docs/dsh-chibi.md#oh-my-pi)，原头像里的小蓝鲸变成了腰间的挂件。
+
+| [舰长](../../docs/dsh-chibi.md#舰长) | [MiniMax](../minimax-girl/README.md) |
+| :---: | :---: |
+| ![舰长抬手敬礼，海浪披风后露出鲸尾](./gallery/chibi/captain.webp) | ![MiniMax 戴声波耳机，黑粉高帮鞋轻轻点地](../minimax-girl/gallery/chibi/minimax.webp) |
+| **[Ark Code](../../docs/dsh-chibi.md#ark-code)** | **[Oh My Pi](../../docs/dsh-chibi.md#oh-my-pi)** |
+| ![Ark Code 穿白色夹克和飞行裤，戴黑手套扶镜](./gallery/chibi/ark.webp) | ![银发的 Oh My Pi 别着橙色 π 发卡，腰间挂着蓝鲸](./gallery/chibi/oh-my-pi.webp) |
+
+[四组原图对照与提示词](../../docs/dsh-chibi.md) · [新版署名与使用](../../docs/dsh-chibi.md#署名与使用)
 
 ## 经典头像
 
