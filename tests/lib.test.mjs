@@ -33,6 +33,8 @@ describe('AIgirls 角色匹配器', () => {
       ['Claude Sonnet4.5', 'claude-girl'],
       ['Qwen3.5', 'qwen-daxiaojie'],
       ['MetaLlama3.1', 'llama-girl'],
+      ['MiniMax-M3', 'minimax-girl'],
+      ['MiniMax M2.5', 'minimax-girl'],
     ]) {
       const { matches } = lookup(query)
       assert.deepEqual(matches.map(m => [m.id, m.match]), [[id, 'model-family']], query)
@@ -59,6 +61,52 @@ describe('AIgirls 角色匹配器', () => {
     }
   })
 
+  test('DSH 可列出两张图集，工具名能查到对应单图、行列和出处', () => {
+    const [fleet] = lookup('DSH').matches
+    assert.equal(fleet.id, 'dsh-agent-conductor')
+    const crew = fleet.works.find(w => w.id === 'dsh-crew-atlas')
+    const models = fleet.works.find(w => w.id === 'dsh-model-atlas')
+    assert.equal(crew.tiles.length, 12)
+    assert.equal(models.tiles.length, 9)
+    for (const [query, id, row, column, atlas] of [
+      ['Cursor CLI', 'cursor', 1, 4, crew],
+      ['DSH Cursor', 'cursor', 1, 4, crew],
+      ['OpenCode', 'opencode', 2, 2, crew],
+      ['Claude Code', 'claude-code', 1, 2, crew],
+      ['Oh My Pi', 'omp', 3, 4, crew],
+      ['Ark Code', 'ark', 3, 3, models],
+    ]) {
+      const match = lookup(query).matches.find(c => c.id === fleet.id)
+      assert.equal(match.match, 'alias', query)
+      const avatar = match.matchedAvatar
+      assert.deepEqual([avatar.id, avatar.row, avatar.column], [id, row, column], query)
+      assert.match(avatar.image, /^https:\/\/raw\.githubusercontent\.com\//)
+      assert.equal(avatar.image, atlas.tiles.find(t => t.id === id).image)
+      assert.equal(avatar.atlas.source, atlas.source)
+      assert.equal(avatar.atlas.license, atlas.license)
+      assert.ok(avatar.atlas.permissionUrl.endsWith(atlas === crew ? '#经典头像' : '#模型头像'))
+    }
+  })
+
+  test('同名工具的独立档案优先，裸模型名只返回模型，指定 DSH 直达复用头像', () => {
+    const codex = lookup('Codex CLI').matches
+    assert.deepEqual(codex.map(c => c.id), ['codex-girl', 'dsh-agent-conductor'])
+    for (const query of ['GPT', 'DeepSeek', 'MiniMax', 'Qwen']) {
+      assert.deepEqual(lookup(query).matches.map(c => c.category), ['model'], query)
+    }
+    const [gpt] = lookup('GPT').matches
+    const scoped = lookup('DSH GPT').matches
+    assert.deepEqual(scoped.map(c => c.id), ['dsh-agent-conductor'])
+    assert.equal(scoped[0].matchedAvatar.id, 'codex')
+    assert.equal(gpt.relatedAvatars.find(a => a.id === 'codex').image, scoped[0].matchedAvatar.image)
+    assert.deepEqual(lookup('DSH Cursor', '--category', 'model').matches, [])
+    assert.deepEqual(lookup('GPT', '--category', 'agent-harness').matches, [])
+    assert.equal(lookup('ark-code-latest').matches[0].matchedAvatar.id, 'ark')
+    assert.equal(lookup('omp').matches[0].matchedAvatar.id, 'omp')
+    assert.equal(lookup('DSH MiniMax').matches[0].matchedAvatar.id, 'minimax')
+    assert.equal(lookup('大肥鱼指挥官').matches[0].id, 'dsh-agent-conductor')
+  })
+
   test('别名定位到的图鉴肖像和提示词可追溯到对应档案', () => {
     const [seed] = lookup('豆包').matches
     assert.equal(seed.id, 'seed-girl')
@@ -74,6 +122,22 @@ describe('AIgirls 角色匹配器', () => {
 describe('图鉴目录', () => {
   const root = new URL('../', import.meta.url)
   const { characters } = JSON.parse(readFileSync(new URL('site/data/characters.json', root), 'utf8'))
+
+  test('DSH 每格都有独立预览，关联档案指向同一张图片', () => {
+    const fleet = characters.find(c => c.id === 'dsh-agent-conductor')
+    const images = new Set()
+    for (const tile of fleet.works.flatMap(work => work.tiles ?? [])) {
+      const path = `characters/${fleet.id}/gallery/avatars/${tile.id}.webp`
+      assert.ok(tile.src.endsWith('/' + path), tile.id)
+      assert.ok(existsSync(new URL(path, root)), path)
+      assert.ok(fleet.readmeHtml.includes(path), tile.id)
+      for (const id of tile.profiles ?? []) {
+        assert.ok(characters.find(c => c.id === id)?.readmeHtml.includes(path), id)
+      }
+      images.add(tile.src)
+    }
+    assert.equal(images.size, 21)
+  })
 
   test('中英文首页均能进入所有档案与提示词，肖像文件和档案一致', () => {
     for (const name of ['README.md', 'README.en.md']) {
@@ -452,6 +516,18 @@ describe('validateCharacter 资产', () => {
   test('展示图片必须登记许可或授权', () => {
     const errors = errorsOf(makeEntry({}, { sheets: [asset({ src: './a.webp' })] }))
     assert.ok(errors.some((e) => /展示图片需登记作品许可/.test(e)), errors)
+  })
+
+  test('图集校验单格来源路径、坐标、别名和整组展示授权', () => {
+    const tile = { id: 'cat', name: '猫', description: '白猫', row: 1, column: 1, src: 'https://example.com/cat.webp' }
+    const check = (tiles, license = 'CC-BY-4.0') => errorsOf(makeEntry({}, { works: [asset({ tiles, license })] })).join('\n')
+    assert.equal(check([tile]), '')
+    assert.match(check([tile], null), /展示图片需登记/)
+    assert.match(check([tile, tile]), /图格位置重复/)
+    assert.match(check([tile, { ...tile, column: 2 }]), /图格 id 重复/)
+    assert.match(check([{ ...tile, src: '../cat.webp' }]), /src 必须指向/)
+    assert.match(check([{ ...tile, column: 0 }]), /行列从 1 开始/)
+    assert.match(check([{ ...tile, aliases: [false] }]), /aliases 必须是字符串数组/)
   })
 
   test('资产 id 跨作品和设定图不能重复', () => {

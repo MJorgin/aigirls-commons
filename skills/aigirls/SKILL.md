@@ -23,9 +23,11 @@ When the user's images already establish the exact designs or existing cover to 
 - **New tool outfit:** Match the tool's own designs first. If a new outfit is requested and the catalog returns a related model, confirm the relationship from the archive or the user's brief. For a tool based on a same-vendor model, carry over the model persona's identifying features and change the clothes, accessories, or proportions as requested. A third-party tool's ability to call a model alone does not make that persona its design base.
 - **New character:** If neither a suitable design nor a confirmed model base is present, generate an original community interpretation tied to the product's role. If image generation is unavailable, deliver the prepared prompt and identify it as a prompt. Save generated or selected assets where the task needs them. Adding a design to the public catalog requires a request to publish or contribute it.
 
-The matcher accepts joined and spaced names, so `ClaudeCode` and `Claude Code` both find Claudia, Clawd, and the DSH fleet. Use `Claude Code 娘` to narrow the results to Claudia and the fleet variant. `Cursor CLI` finds the fleet entry, whose archive identifies Cursor's individual tile.
+The matcher accepts joined and spaced names, so `ClaudeCode` and `Claude Code` both find Claudia, Clawd, and the DSH fleet. Use `Claude Code 娘` to narrow the results to Claudia and the fleet variant.
 
-Queries such as `DeepSeek R1`, `GPT-4o`, `Kimi K2`, and `Qwen3.5` resolve to their model families. A family match does not establish that a separate design exists for that release.
+For DSH avatars, pass `DSH` to the matcher to browse `works[].tiles`, or `DSH Cursor` to get the individual image in `matchedAvatar.image`. Its `row` and `column` start at 1. Check `matchedAvatar.atlas` for attribution, source, and permissions. `GPT` finds the model profile with its `relatedAvatars`, while `DSH GPT` selects the Codex tile reused for GPT. On older catalogs without tiles, consult the linked fleet archive.
+
+Queries such as `DeepSeek R1`, `GPT-4o`, `Kimi K2`, `MiniMax-M3`, and `Qwen3.5` resolve to their model families. A family match does not establish that a separate design exists for that release.
 
 When present, `portrait` is an AIgirls redraw. Check its `description` and `credits` to identify the variant. For instance, the Seed profile has a short-haired Doubao portrait and a separate purple-haired Seed design. For prompt inputs and samples, open the prompt's `source` and resolve relative links from that file.
 

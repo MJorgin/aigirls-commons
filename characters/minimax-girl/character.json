@@ -1,0 +1,52 @@
+{
+  "id": "minimax-girl",
+  "name": {
+    "zh": "MiniMax 娘",
+    "en": "MiniMax Girl"
+  },
+  "aliases": [
+    "MiniMax",
+    "稀宇",
+    "MiniMax 耳机少女",
+    "DSH 耳机少女"
+  ],
+  "owner": {
+    "name": "MiniMax",
+    "url": "https://www.minimax.io/"
+  },
+  "category": "model",
+  "origin": "community",
+  "status": "stub",
+  "updated": "2026-12-23",
+  "license": "CC-BY-4.0",
+  "palette": [
+    "#872341",
+    "#282636",
+    "#FFA5B5"
+  ],
+  "glyph": "音",
+  "tags": [
+    "DSH",
+    "耳机",
+    "声波",
+    "模型头像"
+  ],
+  "summary": {
+    "zh": "DSH 指挥家的 MiniMax 模型头像。莓红长发配黑色头戴耳机，耳罩和袖子上都有粉色声波纹。",
+    "en": "The MiniMax portrait made for DSH Commander. Pink waveforms repeat on her headphones and jacket sleeve."
+  },
+  "links": [
+    {
+      "label": "DSH 头像来源",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/NOTICE.md"
+    },
+    {
+      "label": "DSH 模型头像九宫格",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/chibi.webp"
+    },
+    {
+      "label": "MiniMax 模型资料",
+      "url": "https://www.minimax.io/models/text/m3"
+    }
+  ]
+}

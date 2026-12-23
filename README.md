@@ -12,15 +12,15 @@
 
 <p align="center">
   从一张立绘，找到角色原设、作者与画法。<br>
-  <sub><strong>29</strong> 个角色 · <strong>22</strong> 套设定图 · <strong>14</strong> 件作品 · <strong>7</strong> 份提示词</sub>
+  <sub><strong>30</strong> 个角色 · <strong>22</strong> 套设定图 · <strong>16</strong> 件作品 · <strong>7</strong> 份提示词</sub>
 </p>
 
 ## 角色索引
 
 | 图鉴 | 点名字查看角色档案 |
 | --- | --- |
-| [模型](#模型与模型家族) | [Claude](./characters/claude-girl/README.md)、[DeepSeek](./characters/deepseek-whale-girl/README.md)、[豆包 Seed](./characters/seed-girl/README.md)、[Gemma](./characters/gemma-girl/README.md)、[Gemini](./characters/gemini-girl/README.md)、[GLM](./characters/glm-fox-girl/README.md)、[GPT](./characters/gpt-dragon-girl/README.md)、[Grok](./characters/grok-girl/README.md)、[混元](./characters/hunyuan-girl/README.md)、[Kimi](./characters/kimi-girl/README.md)、[百灵](./characters/ling-girl/README.md)、[Llama](./characters/llama-girl/README.md)、[LongCat](./characters/longcat-girl/README.md)、[MAI](./characters/mai-girl/README.md)、[MiMo](./characters/mimo-rabbit-girl/README.md)、[Mistral](./characters/mistral-girl/README.md)、[MOSS](./characters/moss-girl/README.md)、[Nemotron](./characters/nemotron-girl/README.md)、[千问 Qwen](./characters/qwen-daxiaojie/README.md)、[RWKV](./characters/rwkv-girl/README.md)、[阶跃星辰](./characters/stepfun-girl/README.md) |
-| [Agent](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md)、[Clawd](./characters/claude-clawd/README.md)、[Codex](./characters/codex-girl/README.md)、[DSH](./characters/dsh-agent-conductor/README.md)、[OpenCode](./characters/opencode-girl/README.md)、[WorkBuddy](./characters/workbuddy-girl/README.md)、[ZCode](./characters/zcode-girl/README.md) |
+| [模型](#模型与模型家族) | [Claude](./characters/claude-girl/README.md)、[DeepSeek](./characters/deepseek-whale-girl/README.md)、[豆包 Seed](./characters/seed-girl/README.md)、[Gemma](./characters/gemma-girl/README.md)、[Gemini](./characters/gemini-girl/README.md)、[GLM](./characters/glm-fox-girl/README.md)、[GPT](./characters/gpt-dragon-girl/README.md)、[Grok](./characters/grok-girl/README.md)、[混元](./characters/hunyuan-girl/README.md)、[Kimi](./characters/kimi-girl/README.md)、[百灵](./characters/ling-girl/README.md)、[Llama](./characters/llama-girl/README.md)、[LongCat](./characters/longcat-girl/README.md)、[MAI](./characters/mai-girl/README.md)、[MiMo](./characters/mimo-rabbit-girl/README.md)、[MiniMax](./characters/minimax-girl/README.md)、[Mistral](./characters/mistral-girl/README.md)、[MOSS](./characters/moss-girl/README.md)、[Nemotron](./characters/nemotron-girl/README.md)、[千问 Qwen](./characters/qwen-daxiaojie/README.md)、[RWKV](./characters/rwkv-girl/README.md)、[阶跃星辰](./characters/stepfun-girl/README.md) |
+| [Agent](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md)、[Clawd](./characters/claude-clawd/README.md)、[Codex](./characters/codex-girl/README.md)、[DSH 编队](./characters/dsh-agent-conductor/README.md)、[OpenCode](./characters/opencode-girl/README.md)、[WorkBuddy](./characters/workbuddy-girl/README.md)、[ZCode](./characters/zcode-girl/README.md) |
 | [原创](#档案员页页) | [页页](./characters/aigirls-yeye/README.md) · 图鉴档案员 |
 
 ### 模型与模型家族
@@ -109,7 +109,7 @@
 </table>
 
 <details>
-<summary>对照 21 个模型的原画、服装和道具</summary>
+<summary>对照 22 个模型的原画、服装和道具</summary>
 
 | 角色 | 档案里有什么 |
 | --- | --- |
@@ -134,25 +134,45 @@
 | [微软 MAI 娘](./characters/mai-girl/README.md) | 奶油白长发和四色发尾，设定图分奇幻与科技版本。 |
 | [复旦 MOSS 娘](./characters/moss-girl/README.md) | 复旦 MOSS 的菌菇和苔藓绿造型，角色页另列不同版本的设定。 |
 | [Nemotron 娘](./characters/nemotron-girl/README.md) | 石墨黑与荧光绿造型，带涡轮环，角色页有奇幻和科技三视图。 |
+| [MiniMax 娘](./characters/minimax-girl/README.md) | DSH 的耳机少女，耳罩和袖子上都有粉红色声波纹。 |
 
 </details>
 
 ### Agent / Harness
 
-| Codex · 代码校对员 | DSH · 鲸鱼舰长 |
+| Codex · 代码校对员 | 鲸鱼娘 · 舰长换装 |
 | :---: | :---: |
-| [![Codex 娘用红笔比对两张蓝图](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![蓝发鲸鱼娘的日常装和舰长制服](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md) |
+| [![Codex 娘用红笔比对两张蓝图](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![蓝发鲸鱼娘的日常装和舰长制服](./docs/images/whale-captain-wardrobe.webp)](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 | [提示词](./characters/codex-girl/prompts/proofreader.md) · [握笔修正](./characters/codex-girl/prompts/proofreader.md#握笔手修订) | [舰长换装提示词](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 
 | 角色 | 档案里有什么 |
 | --- | --- |
 | [Clawd](./characters/claude-clawd/README.md) | Claude Code 的像素小生物，钳子和触角等细节还在核实。 |
 | [Claudia](./characters/claude-code-claudia/README.md) | 沿用 CrossPet 立绘的 Claude Code 桌宠，随会话切换看书、写代码等动作。 |
-| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin 为工具面板制作的舰长与 11 位 CLI 船员头像。 |
+| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin 制作的舰长、夜航封面、12 枚经典头像和 9 枚模型头像。 |
 | [Codex 娘](./characters/codex-girl/README.md) | 海边工作室的代码校对员，另有法典魔导师和机械龙娘两套三视图。 |
 | [ZCode](./characters/zcode-girl/README.md) | 智谱编程工具的蒙眼狐娘形象。 |
 | [OpenCode](./characters/opencode-girl/README.md) | 社区独立设计和 DSH 船员头像，分别记录出处。 |
 | [WorkBuddy](./characters/workbuddy-girl/README.md) | 同一位白发猫耳角色的奇幻书记官和办公搭档两种造型。 |
+
+### 大肥鱼指挥官
+
+<table>
+  <tr>
+    <th width="25%" align="center">舰长</th>
+    <th width="25%" align="center">MiniMax</th>
+    <th width="25%" align="center">Ark Code</th>
+    <th width="25%" align="center">Oh My Pi</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#舰长立绘"><img src="./characters/dsh-agent-conductor/gallery/captain.webp" width="188" alt="戴锚徽帽、抬手敬礼的蓝发舰长"></a></td>
+    <td align="center"><a href="./characters/minimax-girl/README.md"><img src="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp" width="188" alt="耳罩带声波纹的红发 MiniMax"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/avatars/ark.webp" width="188" alt="戴黑手套扶飞行镜的 Ark Code"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#经典头像"><img src="./characters/dsh-agent-conductor/gallery/avatars/omp.webp" width="188" alt="戴海军帽和金星领结的 Oh My Pi 蓝鲸"></a></td>
+  </tr>
+</table>
+
+[查看全部 21 枚头像](./characters/dsh-agent-conductor/README.md) · [署名与来源](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH 原项目](https://github.com/MJorgin/dsh-agent-conductor)
 
 ## 生图提示词
 
@@ -213,7 +233,7 @@
 用 $aigirls 找 Claude Code 的不同形象，附上各自的出处。
 ```
 
-这个名字会匹配到桌宠 [Claudia](./characters/claude-code-claudia/README.md)、像素伙伴 [Clawd](./characters/claude-clawd/README.md) 和 [DSH 船员头像](./characters/dsh-agent-conductor/README.md)。要找模型本身的形象，可以直接看 [Claude 娘](./characters/claude-girl/README.md)。
+这个名字会匹配到桌宠 [Claudia](./characters/claude-code-claudia/README.md)、像素伙伴 [Clawd](./characters/claude-clawd/README.md) 和 [DSH 船员头像](./characters/dsh-agent-conductor/gallery/avatars/claude-code.webp)。要找模型本身的形象，可以直接看 [Claude 娘](./characters/claude-girl/README.md)。
 
 <details>
 <summary>在本地按模型或工具名查找 · Node.js 22+</summary>
@@ -224,6 +244,7 @@
 node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
 node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+node skills/aigirls/scripts/match.mjs "DSH Cursor"
 ```
 
 </details>

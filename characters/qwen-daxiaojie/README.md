@@ -26,3 +26,11 @@ ZipZipPipe 于 2026 年 5 月发布原设。10 月小伙伴Ko发布同人 MV，1
 ## 署名和使用
 
 前排InFront 报道称，千问为合作 MV 取得了形象原作者授权，官号也在评论区鼓励大家二创。该报道提供了合作与互动的线索，具体授权范围仍待原作者或发布方确认。原设、社区设定板、同人 MV 和官方合作 MV 各自保留出处和创作署名。 [前排InFront 报道](https://mp.weixin.qq.com/s/7m-inWWeUu2CtoKtrJgaXQ)
+
+## DSH 头像
+
+![Qwen Code，蓝色侧辫、斜戴的小帽和展开的蓝白折扇](../dsh-agent-conductor/gallery/avatars/qwen.webp)
+
+Qwen 和 Qwen Code 在 DSH 共用折扇头像。蓝色侧辫和斜帽都保留了，扇面在下巴旁展开。
+
+[MJorgin 的经典头像图集](../dsh-agent-conductor/README.md#经典头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#经典头像)

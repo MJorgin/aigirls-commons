@@ -13,4 +13,12 @@ AIgirls 参照 ZipZipPipe 的立绘重绘，发夹、卫衣胸前、袖袋和腰
 | 初始正常比例立绘 | [Pixiv P14](https://www.pixiv.net/artworks/148186519) | [上游归档](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p13.jpg) |
 | 作者的另一站姿 | [Pixiv P15](https://www.pixiv.net/artworks/148186519) | [上游归档](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/adult/zipzippipe-pixiv-148186519-p14-variant.jpg) |
 
-上游档案提供作者立绘及另一站姿，Q 版与三视图仍待补充。原设署名为 **ZipZipPipe**，作者的分享与再创作说明见上游素材声明。 [上游角色页](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/README.md) · [素材声明](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品)
+上游档案提供作者立绘及另一站姿，作者的 Q 版全身立绘与三视图仍待补充。原设署名为 **ZipZipPipe**，作者的分享与再创作说明见上游素材声明。 [上游角色页](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/llama/README.md) · [素材声明](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品)
+
+## DSH 头像
+
+![Llama，奶白针织连帽衫、羊驼耳、蓝色无穷发夹，抬袖揉眼](../dsh-agent-conductor/gallery/avatars/llama.webp)
+
+这枚 Q 版头像保留了揉眼睛的动作，羊驼耳、毛绒领口和蓝色无穷发夹都在画面里。
+
+[MJorgin 的模型头像图集](../dsh-agent-conductor/README.md#模型头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#模型头像)

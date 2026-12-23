@@ -5,23 +5,17 @@
     "en": "DSH Agent Conductor"
   },
   "aliases": [
+    "DSH",
+    "大肥鱼指挥官",
     "大肥鱼舰长",
+    "鲸鱼舰长",
+    "DSH 船员",
+    "DSH 舰长",
     "鱼群编队",
     "DSH 指挥家",
     "DeepSeek Harness",
-    "Codex",
-    "Claude Code",
-    "Claude Code 娘",
-    "TraeCode",
-    "OpenCode",
-    "Gemini CLI",
-    "Cursor CLI",
-    "Kimi CLI",
-    "Qwen Code",
-    "Copilot CLI",
-    "WorkBuddy",
-    "Grok CLI",
-    "Codex CLI"
+    "DSH Commander",
+    "指挥官头像"
   ],
   "owner": {
     "name": "DSH Agent Conductor"
@@ -40,10 +34,13 @@
   "tags": [
     "DeepSeek Harness",
     "舰长",
-    "工具头像"
+    "工具头像",
+    "模型头像",
+    "Q 版"
   ],
   "summary": {
-    "zh": "MJorgin 为 DeepSeek Harness 指挥家插件制作的角色组。一位蓝发鲸鱼舰长带领十一位 CLI 船员，各自的头像用于派遣面板。"
+    "zh": "MJorgin 为 DSH 指挥家制作的舰长、夜航封面和两套头像。12 个经典头像与 9 个模型头像可按名称查找。",
+    "en": "The captain, cover and two portrait sheets for DSH Commander by MJorgin. Look up 12 classic avatars and 9 model avatars by name."
   },
   "links": [
     {
@@ -51,8 +48,16 @@
       "url": "https://github.com/MJorgin/dsh-agent-conductor"
     },
     {
-      "label": "指挥官面板截图",
-      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/images/commander-panel.png"
+      "label": "头像原设与署名",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/NOTICE.md"
+    },
+    {
+      "label": "群聊面板",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/docs/images/group-chat.png"
+    },
+    {
+      "label": "头像位置及收录说明",
+      "url": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md"
     }
   ]
 }

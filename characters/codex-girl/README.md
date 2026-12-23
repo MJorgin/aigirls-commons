@@ -20,4 +20,12 @@ AIgirls 独立构思这一版形象，使用 ImageGen 从文字生成。署名�
 - [奇幻三视图](https://xn--pssy23gqgbz2d718b.com/works/codex-411fff772c09.html)
 - [科技三视图](https://xn--pssy23gqgbz2d718b.com/works/codex-e093d07283ab.html)
 
-相关档案 · [GPT 龙娘](../gpt-dragon-girl/README.md) · [DSH 编队中的 Codex 头像](../dsh-agent-conductor/README.md)
+相关档案 · [GPT 龙娘](../gpt-dragon-girl/README.md)
+
+## DSH 头像
+
+![Codex，浅紫长发、成对龙角和白色编结花饰](../dsh-agent-conductor/gallery/avatars/codex.webp)
+
+在 DSH 的群聊里，Codex 使用银紫色龙角头像。它也用于 GPT 模型，与上方红笔校对员是两种设计。
+
+[MJorgin 的经典头像图集](../dsh-agent-conductor/README.md#经典头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#经典头像)

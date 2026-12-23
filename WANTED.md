@@ -6,9 +6,10 @@
 | --- | --- | --- |
 | DeepSeek 鲸鱼娘 | [蓝裙三视图和 ImageGen 实测记录](./characters/deepseek-whale-girl/prompts/turnaround.md) | 用其他模型复现，对照鳍耳、鲸尾方向和侧背面系带 |
 | 千问大小姐 | [已有三视图和提示词草案](./characters/qwen-daxiaojie/README.md) | 实测提示词 |
-| Llama | [已收录原立绘和作者变体](./characters/llama-girl/README.md) | 补充 Q 版立绘及三视图 |
-| 腾讯混元 | [已收录初始立绘](./characters/hunyuan-girl/README.md) | 补充 Q 版立绘及三视图 |
-| DeepSeek Harness | [已有 DSH 指挥家舰长与编队](./characters/dsh-agent-conductor/README.md) | 补充其他面向 DeepSeek Harness 的形象 |
+| Llama | [原立绘、作者变体和 DSH 头像](./characters/llama-girl/README.md) | 补充 Q 版全身立绘及三视图 |
+| 腾讯混元 | [初始立绘和 DSH 头像](./characters/hunyuan-girl/README.md) | 补充 Q 版全身立绘及三视图 |
+| MiniMax | [DSH 耳机少女](./characters/minimax-girl/README.md) | 补充可核对出处的全身设计或其他版本 |
+| DeepSeek Harness | [指挥官舰长、封面和 21 枚头像](./characters/dsh-agent-conductor/README.md) | 补充其他面向 DeepSeek Harness 的形象 |
 | Codex | [代码校对员插画、提示词与两套社区三视图入口](./characters/codex-girl/README.md) | 核对奇幻和科技版本的作者与使用条件 |
 
 ## 认领方式

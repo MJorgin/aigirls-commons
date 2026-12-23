@@ -12,15 +12,15 @@
 
 <p align="center">
   Community art of AI models and agents, with credits and prompts.<br>
-  <sub><strong>29</strong> profiles · <strong>22</strong> sheets · <strong>14</strong> works · <strong>7</strong> prompts</sub>
+  <sub><strong>30</strong> profiles · <strong>22</strong> sheets · <strong>16</strong> works · <strong>7</strong> prompts</sub>
 </p>
 
 ## Character index
 
 | Gallery | Open a profile |
 | --- | --- |
-| [Models](#models-and-model-families) | [Claude](./characters/claude-girl/README.md), [DeepSeek](./characters/deepseek-whale-girl/README.md), [Doubao/Seed](./characters/seed-girl/README.md), [Gemma](./characters/gemma-girl/README.md), [Gemini](./characters/gemini-girl/README.md), [GLM](./characters/glm-fox-girl/README.md), [GPT](./characters/gpt-dragon-girl/README.md), [Grok](./characters/grok-girl/README.md), [Hunyuan](./characters/hunyuan-girl/README.md), [Kimi](./characters/kimi-girl/README.md), [Ling](./characters/ling-girl/README.md), [Llama](./characters/llama-girl/README.md), [LongCat](./characters/longcat-girl/README.md), [MAI](./characters/mai-girl/README.md), [MiMo](./characters/mimo-rabbit-girl/README.md), [Mistral](./characters/mistral-girl/README.md), [MOSS](./characters/moss-girl/README.md), [Nemotron](./characters/nemotron-girl/README.md), [Qwen](./characters/qwen-daxiaojie/README.md), [RWKV](./characters/rwkv-girl/README.md), [StepFun](./characters/stepfun-girl/README.md) |
-| [Agents](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md), [Clawd](./characters/claude-clawd/README.md), [Codex](./characters/codex-girl/README.md), [DSH](./characters/dsh-agent-conductor/README.md), [OpenCode](./characters/opencode-girl/README.md), [WorkBuddy](./characters/workbuddy-girl/README.md), [ZCode](./characters/zcode-girl/README.md) |
+| [Models](#models-and-model-families) | [Claude](./characters/claude-girl/README.md), [DeepSeek](./characters/deepseek-whale-girl/README.md), [Doubao/Seed](./characters/seed-girl/README.md), [Gemma](./characters/gemma-girl/README.md), [Gemini](./characters/gemini-girl/README.md), [GLM](./characters/glm-fox-girl/README.md), [GPT](./characters/gpt-dragon-girl/README.md), [Grok](./characters/grok-girl/README.md), [Hunyuan](./characters/hunyuan-girl/README.md), [Kimi](./characters/kimi-girl/README.md), [Ling](./characters/ling-girl/README.md), [Llama](./characters/llama-girl/README.md), [LongCat](./characters/longcat-girl/README.md), [MAI](./characters/mai-girl/README.md), [MiMo](./characters/mimo-rabbit-girl/README.md), [MiniMax](./characters/minimax-girl/README.md), [Mistral](./characters/mistral-girl/README.md), [MOSS](./characters/moss-girl/README.md), [Nemotron](./characters/nemotron-girl/README.md), [Qwen](./characters/qwen-daxiaojie/README.md), [RWKV](./characters/rwkv-girl/README.md), [StepFun](./characters/stepfun-girl/README.md) |
+| [Agents](#agent--harness) | [Claudia](./characters/claude-code-claudia/README.md), [Clawd](./characters/claude-clawd/README.md), [Codex](./characters/codex-girl/README.md), [DSH crew](./characters/dsh-agent-conductor/README.md), [OpenCode](./characters/opencode-girl/README.md), [WorkBuddy](./characters/workbuddy-girl/README.md), [ZCode](./characters/zcode-girl/README.md) |
 | [Original](#yeye-the-archivist) | [Yeye](./characters/aigirls-yeye/README.md) · The archivist |
 
 ### Models and model families
@@ -109,7 +109,7 @@ Select a portrait to open its profile. The link below leads to the source image.
 </table>
 
 <details>
-<summary>Compare designs and outfit variants across all 21 models</summary>
+<summary>Compare designs and outfit variants across all 22 models</summary>
 
 | Character | In the archive |
 | --- | --- |
@@ -134,25 +134,45 @@ Select a portrait to open its profile. The link below leads to the source image.
 | [Microsoft MAI Girl](./characters/mai-girl/README.md) | Cream-white hair with pastel tips, with fantasy and tech design sheets. |
 | [Fudan MOSS Girl](./characters/moss-girl/README.md) | Fudan MOSS design with moss-green and mushroom motifs. |
 | [Nemotron Girl](./characters/nemotron-girl/README.md) | Graphite and lime design with a turbine ring, with fantasy and tech turnarounds. |
+| [MiniMax](./characters/minimax-girl/README.md) | DSH’s red-haired character with matching waveforms on her headphones and sleeve. |
 
 </details>
 
 ### Agent / Harness
 
-| Codex · The code reviewer | DSH · The captain's uniform |
+| Codex · The code reviewer | Whale Girl · Captain’s uniform |
 | :---: | :---: |
-| [![Codex compares two blueprints with a red pencil](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![Whale Girl in her everyday dress and a captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md) |
+| [![Codex compares two blueprints with a red pencil](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![Whale Girl in her everyday dress and a captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 | [Prompt](./characters/codex-girl/prompts/proofreader.md) · [Fixing the pencil grip](./characters/codex-girl/prompts/proofreader.md#握笔手修订) | [Outfit study and prompt](./docs/readme-art.md#鲸鱼娘的舰长换装) |
 
 | Character | In the archive |
 | --- | --- |
 | [Clawd](./characters/claude-clawd/README.md) | Pixel companion for Claude Code. Some design details still need a source. |
 | [Claudia](./characters/claude-code-claudia/README.md) | Claude Code desktop pet based on CrossPet. She reads or writes code as the session changes. |
-| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin’s captain and eleven CLI crew portraits. |
+| [DSH](./characters/dsh-agent-conductor/README.md) | MJorgin’s captain and cover, 12 classic portraits and 9 model portraits. |
 | [Codex](./characters/codex-girl/README.md) | The code reviewer, a spellbook mage and a mechanical dragon. |
 | [ZCode](./characters/zcode-girl/README.md) | A blindfolded fox representing Z.ai’s coding tool. |
 | [OpenCode](./characters/opencode-girl/README.md) | An independent community design and a separate DSH crew portrait. |
 | [WorkBuddy](./characters/workbuddy-girl/README.md) | A cat-eared scribe and an office companion. |
+
+### DSH Commander
+
+<table>
+  <tr>
+    <th width="25%" align="center">Captain</th>
+    <th width="25%" align="center">MiniMax</th>
+    <th width="25%" align="center">Ark Code</th>
+    <th width="25%" align="center">Oh My Pi</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#舰长立绘"><img src="./characters/dsh-agent-conductor/gallery/captain.webp" width="188" alt="The saluting captain in blue and white"></a></td>
+    <td align="center"><a href="./characters/minimax-girl/README.md"><img src="./characters/dsh-agent-conductor/gallery/avatars/minimax.webp" width="188" alt="MiniMax with pink waveforms on her headphones"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#ark-code"><img src="./characters/dsh-agent-conductor/gallery/avatars/ark.webp" width="188" alt="Ark Code touching her flight goggles"></a></td>
+    <td align="center"><a href="./characters/dsh-agent-conductor/README.md#经典头像"><img src="./characters/dsh-agent-conductor/gallery/avatars/omp.webp" width="188" alt="Oh My Pi, a blue whale with a star on its bow tie"></a></td>
+  </tr>
+</table>
+
+[All 21 avatars](./characters/dsh-agent-conductor/README.md) · [Credits](./characters/dsh-agent-conductor/gallery/CREDITS.md) · [DSH project](https://github.com/MJorgin/dsh-agent-conductor)
 
 ## Image prompts
 
@@ -213,7 +233,7 @@ Try a name that has several designs.
 Use $aigirls to find Claude Code designs and link to each source.
 ```
 
-The lookup finds [Claudia](./characters/claude-code-claudia/README.md), a desktop pet, [Clawd](./characters/claude-clawd/README.md), a pixel companion, and the [DSH crew portrait](./characters/dsh-agent-conductor/README.md). For the model itself, see [Claude](./characters/claude-girl/README.md).
+The lookup finds [Claudia](./characters/claude-code-claudia/README.md), a desktop pet, [Clawd](./characters/claude-clawd/README.md), a pixel companion, and the [DSH crew portrait](./characters/dsh-agent-conductor/gallery/avatars/claude-code.webp). For the model itself, see [Claude](./characters/claude-girl/README.md).
 
 <details>
 <summary>Look up a name from the command line with Node.js 22+</summary>
@@ -224,6 +244,7 @@ Run these commands at the repository root. The first looks up a model family. Th
 node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
 node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
+node skills/aigirls/scripts/match.mjs "DSH Cursor"
 ```
 
 </details>

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-23",
   "works": [
     {
       "id": "dsh-captain",
@@ -8,19 +8,326 @@
       "attribution": "pseudonym",
       "author": "MJorgin",
       "creationType": "AI 生成",
-      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/lang/README_ZH.md#认识船员",
-      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/assets/captain.webp",
-      "note": "蓝发鲸鱼少女，穿蓝白舰长制服，用于指挥官面板顶部。"
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/NOTICE.md#L15",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/captain.webp",
+      "src": "captain.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md#舰长立绘",
+      "note": "蓝发舰长戴金锚帽、抬手敬礼。保留透明背景。"
     },
     {
       "id": "dsh-crew-atlas",
-      "title": "鱼群编队 · CLI 头像图集",
+      "title": "鱼群编队 · 12 个经典头像",
       "attribution": "pseudonym",
       "author": "MJorgin",
       "creationType": "AI 生成",
-      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/docs/lang/README_ZH.md#认识船员",
-      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/65cb9db18e0bde459a7c51feea47a17e6b38949b/assets/crew-atlas.webp",
-      "note": "依据角色参考图重新生成的十一位 CLI 船员头像。图集第四列底部另有一格鲸鱼图案。"
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/client.js#L1496-L1505",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/crew-atlas.webp",
+      "src": "https://raw.githubusercontent.com/MJorgin/dsh-agent-conductor/baef02147c603dec32948028ce6b6e267d589e2e/assets/crew-atlas.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md#经典头像",
+      "note": "共三行四列，按图集位置排列。Cursor 和 OpenCode 的位置与工具列表互换，右下角蓝鲸用于 Oh My Pi。",
+      "tiles": [
+        {
+          "id": "codex",
+          "name": "Codex",
+          "aliases": [
+            "Codex CLI",
+            "GPT",
+            "ChatGPT"
+          ],
+          "row": 1,
+          "column": 1,
+          "src": "avatars/codex.webp",
+          "description": "浅紫长发、成对龙角和白色编结花饰。",
+          "profiles": [
+            "gpt-dragon-girl",
+            "codex-girl"
+          ]
+        },
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "aliases": [
+            "Claude Code 娘",
+            "Claude"
+          ],
+          "row": 1,
+          "column": 2,
+          "src": "avatars/claude-code.webp",
+          "description": "橘色长发，发饰、领针和书封都有花纹。",
+          "profiles": [
+            "claude-girl"
+          ]
+        },
+        {
+          "id": "trae",
+          "name": "TraeCode",
+          "row": 1,
+          "column": 3,
+          "src": "avatars/trae.webp",
+          "description": "红发侧编辫，深红蝴蝶结，胸前镶红宝石。"
+        },
+        {
+          "id": "cursor",
+          "name": "Cursor CLI",
+          "row": 1,
+          "column": 4,
+          "src": "avatars/cursor.webp",
+          "description": "蓝紫短发，青色双三角发夹，颈挂耳机，白色连帽外套。"
+        },
+        {
+          "id": "gemini",
+          "name": "Gemini CLI",
+          "row": 2,
+          "column": 1,
+          "src": "avatars/gemini.webp",
+          "description": "紫蓝猫耳、金色四角星和紫色花饰，指尖靠近脸颊。",
+          "profiles": [
+            "gemini-girl"
+          ]
+        },
+        {
+          "id": "opencode",
+          "name": "OpenCode",
+          "row": 2,
+          "column": 2,
+          "src": "avatars/opencode.webp",
+          "description": "灰紫短发，空心三角发夹，黑色高领配灰白外套。",
+          "profiles": [
+            "opencode-girl"
+          ]
+        },
+        {
+          "id": "kimi",
+          "name": "Kimi CLI",
+          "row": 2,
+          "column": 3,
+          "src": "avatars/kimi.webp",
+          "description": "银发、白色发箍、金色月牙和深蓝蝴蝶结。",
+          "profiles": [
+            "kimi-girl"
+          ],
+          "aliases": [
+            "Moonshot",
+            "月之暗面"
+          ]
+        },
+        {
+          "id": "qwen",
+          "name": "Qwen Code",
+          "aliases": [
+            "千问",
+            "通义千问"
+          ],
+          "row": 2,
+          "column": 4,
+          "src": "avatars/qwen.webp",
+          "description": "蓝色侧辫、斜戴的小帽和展开的蓝白折扇。",
+          "profiles": [
+            "qwen-daxiaojie"
+          ]
+        },
+        {
+          "id": "copilot",
+          "name": "Copilot CLI",
+          "aliases": [
+            "GitHub Copilot CLI",
+            "GitHub Copilot"
+          ],
+          "row": 3,
+          "column": 1,
+          "src": "avatars/copilot.webp",
+          "description": "海蓝长发、飞行镜、白色毛领与金色飞翼章。"
+        },
+        {
+          "id": "workbuddy",
+          "name": "WorkBuddy",
+          "row": 3,
+          "column": 2,
+          "src": "avatars/workbuddy.webp",
+          "description": "浅绿长发配白色雏菊。没有匹配到模型时也显示这一格。",
+          "profiles": [
+            "workbuddy-girl"
+          ]
+        },
+        {
+          "id": "grok",
+          "name": "Grok CLI",
+          "row": 3,
+          "column": 3,
+          "src": "avatars/grok.webp",
+          "description": "金发、尖耳、黑色蝠翼和袖珍王冠。",
+          "profiles": [
+            "grok-girl"
+          ]
+        },
+        {
+          "id": "omp",
+          "name": "Oh My Pi",
+          "aliases": [
+            "蓝鲸船员"
+          ],
+          "row": 3,
+          "column": 4,
+          "src": "avatars/omp.webp",
+          "description": "戴白色海军帽的蓝鲸，蓝色领结中央有金星，背景有浪花。"
+        }
+      ]
+    },
+    {
+      "id": "dsh-model-atlas",
+      "title": "大肥鱼指挥官 · 9 个模型头像",
+      "attribution": "pseudonym",
+      "author": "MJorgin",
+      "creationType": "AI 生成",
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/NOTICE.md",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/chibi.webp",
+      "src": "https://raw.githubusercontent.com/MJorgin/dsh-agent-conductor/baef02147c603dec32948028ce6b6e267d589e2e/assets/models/chibi.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md#模型头像",
+      "note": "ImageGen 生成的九宫格，包含 MiniMax 和 Ark Code 两款项目自设。各角色的上游署名与条件见原项目说明。",
+      "tiles": [
+        {
+          "id": "deepseek",
+          "name": "DeepSeek",
+          "aliases": [
+            "鲸鱼娘",
+            "深度求索"
+          ],
+          "row": 1,
+          "column": 1,
+          "src": "avatars/deepseek.webp",
+          "description": "蓝色鳍耳、白发箍、胸前蓝宝石，抬手打招呼。",
+          "profiles": [
+            "deepseek-whale-girl"
+          ]
+        },
+        {
+          "id": "glm",
+          "name": "GLM",
+          "aliases": [
+            "智谱",
+            "智谱 GLM",
+            "ChatGLM"
+          ],
+          "row": 1,
+          "column": 2,
+          "src": "avatars/glm.webp",
+          "description": "阔耳、睡眠眼罩和一对银铃，怀抱黑色书本。",
+          "profiles": [
+            "glm-fox-girl"
+          ]
+        },
+        {
+          "id": "hunyuan",
+          "name": "Hunyuan",
+          "aliases": [
+            "混元",
+            "腾讯混元"
+          ],
+          "row": 1,
+          "column": 3,
+          "src": "avatars/hunyuan.webp",
+          "description": "深色盘发、金色发簪和红围巾，怀里抱着企鹅。",
+          "profiles": [
+            "hunyuan-girl"
+          ]
+        },
+        {
+          "id": "llama",
+          "name": "Llama",
+          "aliases": [
+            "Meta Llama"
+          ],
+          "row": 2,
+          "column": 1,
+          "src": "avatars/llama.webp",
+          "description": "奶白针织连帽衫、羊驼耳、蓝色无穷发夹，抬袖揉眼。",
+          "profiles": [
+            "llama-girl"
+          ]
+        },
+        {
+          "id": "mimo",
+          "name": "MiMo",
+          "aliases": [
+            "小米 MiMo"
+          ],
+          "row": 2,
+          "column": 2,
+          "src": "avatars/mimo.webp",
+          "description": "粉发、橙白机械兔耳和十字发夹，怀里抱着小兔。",
+          "profiles": [
+            "mimo-rabbit-girl"
+          ]
+        },
+        {
+          "id": "stepfun",
+          "name": "StepFun",
+          "aliases": [
+            "阶跃星辰"
+          ],
+          "row": 2,
+          "column": 3,
+          "src": "avatars/stepfun.webp",
+          "description": "冰蓝长发、黑色细领结，身旁亮着立方灯。",
+          "profiles": [
+            "stepfun-girl"
+          ]
+        },
+        {
+          "id": "doubao",
+          "name": "Doubao",
+          "aliases": [
+            "豆包",
+            "Seed"
+          ],
+          "row": 3,
+          "column": 1,
+          "src": "avatars/doubao.webp",
+          "description": "短棕发、格纹红围巾和白色绒球发夹，双手捧热饮。",
+          "profiles": [
+            "seed-girl"
+          ]
+        },
+        {
+          "id": "minimax",
+          "name": "MiniMax",
+          "aliases": [
+            "稀宇",
+            "MiniMax 娘"
+          ],
+          "row": 3,
+          "column": 2,
+          "src": "avatars/minimax.webp",
+          "description": "莓红侧编发，黑色头戴耳机和外套袖口都有粉色声波纹。",
+          "profiles": [
+            "minimax-girl"
+          ]
+        },
+        {
+          "id": "ark",
+          "name": "Ark Code",
+          "aliases": [
+            "ark-code-latest",
+            "方舟 Ark Code"
+          ],
+          "row": 3,
+          "column": 3,
+          "src": "avatars/ark.webp",
+          "description": "蓝紫短发，头顶有金边飞行镜，黑手套扶着镜框，白色外套带飞翼章。"
+        }
+      ]
+    },
+    {
+      "id": "dsh-commander-cover",
+      "title": "大肥鱼指挥官 · 纸船夜航",
+      "attribution": "pseudonym",
+      "author": "MJorgin",
+      "creationType": "AI 生成",
+      "source": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/docs/lang/README_ZH.md#L143",
+      "url": "https://github.com/MJorgin/dsh-agent-conductor/blob/baef02147c603dec32948028ce6b6e267d589e2e/docs/images/commander-zh.webp",
+      "src": "commander-zh.webp",
+      "permissionUrl": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/dsh-agent-conductor/gallery/CREDITS.md#舰长立绘",
+      "note": "参考舰长立绘生成的项目横幅。这里收录中文封面，英文版与分享卡见署名页。"
     }
   ]
 }

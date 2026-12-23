@@ -42,13 +42,17 @@ function readPortrait(markdown) {
 
 function prepareAssets(entry, kind) {
   const folder = ASSET_DIRS[kind]
-  return entry[kind].map((asset) => {
-    if (!asset.src || isWebUrl(asset.src)) return asset
-
-    const relative = localAssetPath(asset.src)
+  function publicSrc(src) {
+    if (isWebUrl(src)) return src
+    const relative = localAssetPath(src)
     const publicPath = [entry.id, folder, ...relative.split('/')]
-    return { ...asset, src: `${RAW_BASE}/characters/${publicPath.map(encodeURIComponent).join('/')}` }
-  })
+    return `${RAW_BASE}/characters/${publicPath.map(encodeURIComponent).join('/')}`
+  }
+  return entry[kind].map(asset => ({
+    ...asset,
+    ...(asset.src && { src: publicSrc(asset.src) }),
+    ...(asset.tiles && { tiles: asset.tiles.map(tile => ({ ...tile, src: publicSrc(tile.src) })) }),
+  }))
 }
 
 for (const id of ids) {

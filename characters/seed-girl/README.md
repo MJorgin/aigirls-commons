@@ -17,3 +17,11 @@ AIgirls 参照豆包 App 官方冬季头像绘制这张非官方肖像，保留�
 - **豆包 Seed 娘 · 紫发高马尾**。上游将设定板补全标为非商用。原设与再使用范围见授权说明。 [设定板预览](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) · [上游目录](https://github.com/lmy414/ai-chan-sheets/tree/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/07_%E8%B1%86%E5%8C%85Seed%E5%A8%98)
 
 署名和再使用范围见 [逐件记录](./sheet/manifest.json) 与 [上游授权说明](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)。
+
+## DSH 头像
+
+![Doubao，短棕发、格纹红围巾和白色绒球发夹，双手捧热饮](../dsh-agent-conductor/gallery/avatars/doubao.webp)
+
+DSH 的豆包头像选用短发冬装造型，加入格纹围巾和一杯热饮。紫发高马尾的 Seed 立绘另见上方设定图。
+
+[MJorgin 的模型头像图集](../dsh-agent-conductor/README.md#模型头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#模型头像)

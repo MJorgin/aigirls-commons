@@ -30,9 +30,15 @@ AIgirls 参考 lmy414 补全的设定板重绘。 [肖像参考与署名](../../
 
 设定图清单收录了基础三视图、两套 Q 版冬装和 Claude 工牌工作服。工牌工作服沿用鲸鱼娘形象，仍记在这个档案下。各版本的作者、预览和许可见 [设定图清单](./sheet/manifest.json)。
 
-工具面板里的蓝发鲸鱼少女舰长见 [大肥鱼指挥官 · 鱼群编队](../dsh-agent-conductor/README.md)。
-
 其他比例与画法可参考 [TreapGoGo 的设定图与提示词](https://treapgogo.github.io/deepseek-whale-girl/) 和 [Neko3000 的一致性规范](https://github.com/Neko3000/deepseek-whalechan)。
+
+## DSH 头像
+
+![DeepSeek，蓝色鳍耳、白发箍、胸前蓝宝石，抬手打招呼](../dsh-agent-conductor/gallery/avatars/deepseek.webp)
+
+DSH 的 DeepSeek 模型头像保留了白色发箍和鳍耳。戴金锚帽敬礼的是[指挥官舰长](../dsh-agent-conductor/README.md#舰长立绘)。
+
+[MJorgin 的模型头像图集](../dsh-agent-conductor/README.md#模型头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#模型头像)
 
 ## 性格
 

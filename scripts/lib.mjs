@@ -314,12 +314,13 @@ function checkAssets(entry, kind, list, { err, warn }) {
 
     const hasLicense = Object.hasOwn(LICENSES, item.license ?? '')
     if (item.license && !hasLicense) err(`${where} 的作品许可未收录：${item.license}`)
-    if (item.src && !hasLicense && !isWebUrl(item.permissionUrl)) {
+    if ((item.src || item.tiles) && !hasLicense && !isWebUrl(item.permissionUrl)) {
       err(`${where} 展示图片需登记作品许可或作者的展示授权；未确认时可先保留来源链接`)
     }
 
-    if (item.src && !isWebUrl(item.src)) {
-      const relative = localAssetPath(item.src)
+    function checkImage(src, label) {
+      if (isWebUrl(src)) return
+      const relative = localAssetPath(src)
       const file = relative && path.join(entry.dir, ASSET_DIRS[kind], relative)
       // 目录或文件不存在时只报错，不抛异常：校验器要能一次跑完所有条目
       const assetRoot = statSync(entry.dir, { throwIfNoEntry: false })?.isDirectory()
@@ -327,8 +328,36 @@ function checkAssets(entry, kind, list, { err, warn }) {
         : null
       const resolved = file && statSync(file, { throwIfNoEntry: false })?.isFile() ? realpathSync(file) : null
       if (!assetRoot || !resolved || !resolved.startsWith(`${assetRoot}${path.sep}`)) {
-        err(`${where} 的 src 必须指向 ${ASSET_DIRS[kind]}/ 里的图片：${item.src}`)
+        err(`${label} 的 src 必须指向 ${ASSET_DIRS[kind]}/ 里的图片：${src}`)
       }
+    }
+    if (item.src) checkImage(item.src, where)
+    if (item.tiles === undefined) return
+    if (!Array.isArray(item.tiles) || !item.tiles.length) {
+      err(`${where} 的 tiles 必须是非空数组`)
+      return
+    }
+    const ids = new Set()
+    const positions = new Set()
+    for (const [index, tile] of item.tiles.entries()) {
+      const label = `${where}.tiles[${index}]`
+      if (!isPlainObject(tile) || !isNonEmptyString(tile.id) || !ID_PATTERN.test(tile.id)
+          || !isNonEmptyString(tile.name) || !isNonEmptyString(tile.description)) {
+        err(`${label} 需要有效的 id、name 和 description`)
+        continue
+      }
+      if (ids.has(tile.id)) err(`${label} 图格 id 重复：${tile.id}`)
+      ids.add(tile.id)
+      const pos = `${tile.row},${tile.column}`
+      if (![tile.row, tile.column].every(n => Number.isInteger(n) && n > 0)) err(`${label} 行列从 1 开始`)
+      if (positions.has(pos)) err(`${label} 图格位置重复：${pos}`)
+      positions.add(pos)
+      for (const key of ['aliases', 'profiles']) {
+        if (tile[key] !== undefined && (!Array.isArray(tile[key]) || !tile[key].every(isNonEmptyString))) {
+          err(`${label}.${key} 必须是字符串数组`)
+        }
+      }
+      checkImage(tile.src, label)
     }
   })
   return true

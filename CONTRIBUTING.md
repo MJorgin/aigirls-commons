@@ -109,6 +109,8 @@ gallery/manifest.json
 
 可用 `url` 补单独的原图链接。填写 `src` 展示图片时，提供作者明确声明的 `license`，或有明确展示授权的 `permissionUrl`。本地图片放在对应的 `sheet/` 或 `gallery/` 里，构建时会把 `src` 写成仓库里的 raw 地址。查不到作者只会收到提示。
 
+整张头像图集按一件作品登记。若同时收录单格预览，可参考 [DSH 作品清单](./characters/dsh-agent-conductor/gallery/manifest.json)，在作品的 `tiles` 数组中填写每格的 `id`、`name`、`description`、`row`、`column` 和 `src`。行列从 1 开始，以原图为准。可用 `aliases` 补充检索名，`profiles` 列出共用该图的角色档案 ID。作品的署名和展示授权应覆盖这些预览。
+
 ### 5. 校验
 
 ```bash

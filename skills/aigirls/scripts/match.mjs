@@ -20,6 +20,7 @@ const seriesByModel = new Map([
   ['claude-girl', ['opus', 'sonnet', 'haiku']],
   ['deepseek-whale-girl', ['r']],
   ['kimi-girl', ['k']],
+  ['minimax-girl', ['m']],
 ])
 
 function normalize(name) {
@@ -77,8 +78,13 @@ function assetInfo(asset) {
   }
 }
 
-function characterInfo(character) {
+function tileInfo({ src, ...tile }) {
+  return { ...tile, image: src }
+}
+
+function characterInfo(character, avatars, matchedAvatar) {
   const profileBase = `${repo}/blob/main/characters/${encodeURIComponent(character.id)}`
+  const related = avatars.filter(a => a.profiles?.includes(character.id))
   return {
     id: character.id,
     name: character.name,
@@ -86,10 +92,15 @@ function characterInfo(character) {
     archive: `${repo}/tree/main/characters/${encodeURIComponent(character.id)}`,
     profile: `${profileBase}/README.md`,
     portrait: character.portrait,
+    matchedAvatar,
+    relatedAvatars: related.length ? related : undefined,
     summary: character.summary?.zh ?? null,
     links: character.links ?? [],
     sheets: (character.sheets ?? []).map(assetInfo),
-    works: (character.works ?? []).map(assetInfo),
+    works: (character.works ?? []).map(work => ({
+      ...assetInfo(work),
+      tiles: matchedAvatar ? undefined : work.tiles?.map(tileInfo),
+    })),
     prompts: (character.prompts ?? []).map(({ id, title, raw }) => ({
       id, title, text: raw, source: `${profileBase}/prompts/${encodeURIComponent(id)}.md`,
     })),
@@ -117,12 +128,30 @@ async function main() {
   const key = compact(query)
   // 保留版本号后的分隔符，避免把 GPT-4office 之类的名称识别为 GPT-4o。
   const version = /^(.*?[^\d.])(4o|\d+(?:\.\d+)*)(?: |$)/.exec(query)
-  const matches = characters
-    .filter((character) => !values.category || character.category === values.category)
+  const candidates = characters
     .map((character) => ({ character, match: matchKind(key, version, character) }))
     .filter(({ match }) => match)
+
+  // 先在完整目录里识别模型名。DSH 复用的头像不应让模型变成工具别名。
+  const fleet = characters.find(c => c.id === 'dsh-agent-conductor')
+  const avatars = (fleet?.works ?? []).flatMap(work =>
+    (work.tiles ?? []).map(tile => ({ ...tileInfo(tile), atlas: assetInfo(work) }))
+  )
+  const avatarKey = key.replace(/^dsh/, '')
+  const isModel = candidates.some(({ character }) => character.category === 'model')
+  const avatar = isModel ? undefined : avatars.find(a =>
+    [a.id, a.name, ...(a.aliases ?? [])].some(name => compact(normalize(name)) === avatarKey)
+  )
+  if (avatar && !candidates.some(({ character }) => character === fleet)) {
+    // 同为别名时，追加的图集结果排在独立档案之后。
+    candidates.push({ character: fleet, match: 'alias' })
+  }
+  const matches = candidates
+    .filter(({ character }) => !values.category || character.category === values.category)
     .sort((a, b) => order.indexOf(a.match) - order.indexOf(b.match))
-    .map(({ character, match }) => ({ match, ...characterInfo(character) }))
+    .map(({ character, match }) => ({
+      match, ...characterInfo(character, avatars, character === fleet ? avatar : undefined),
+    }))
   const baseId = modelBaseIds.get(key.replace(/(娘|拟人)$/, ''))
   const base = !values.category || values.category === 'agent-harness'
     ? characters.find(({ id }) => id === baseId)
@@ -131,7 +160,7 @@ async function main() {
   console.log(JSON.stringify({
     query: requested,
     matches,
-    relatedModel: base ? characterInfo(base) : null,
+    relatedModel: base ? characterInfo(base, avatars) : null,
   }, null, 2))
 }
 

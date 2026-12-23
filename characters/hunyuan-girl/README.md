@@ -12,4 +12,12 @@ AIgirls 参照 ZipZipPipe 的立绘重绘，腰侧的小企鹅也围着一条红
 | --- | --- | --- |
 | 初始正常比例立绘 | [Pixiv P4](https://www.pixiv.net/artworks/150718881) | [上游归档](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/adult/zipzippipe-pixiv-150718881-p03.jpg) |
 
-上游档案提供作者立绘，Q 版与三视图仍待补充。原设署名为 **ZipZipPipe**，作者的分享与再创作说明见上游素材声明。 [上游角色页](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/README.md) · [素材声明](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品)
+上游档案提供作者立绘，作者的 Q 版全身立绘与三视图仍待补充。原设署名为 **ZipZipPipe**，作者的分享与再创作说明见上游素材声明。 [上游角色页](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/hunyuan/README.md) · [素材声明](https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md#zipzippipe-的作者作品)
+
+## DSH 头像
+
+![Hunyuan，深色盘发、金色发簪和红围巾，怀里抱着企鹅](../dsh-agent-conductor/gallery/avatars/hunyuan.webp)
+
+DSH 的混元头像保留了红围巾，腰侧的企鹅挂件在这里变成了怀里的大企鹅。
+
+[MJorgin 的模型头像图集](../dsh-agent-conductor/README.md#模型头像) · [署名与使用条件](../dsh-agent-conductor/gallery/CREDITS.md#模型头像)
