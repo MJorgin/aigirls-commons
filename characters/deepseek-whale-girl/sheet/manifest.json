@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-23",
   "note": "设定图（reference sheet）。提交方式见 CONTRIBUTING.md。",
   "sheets": [
     {
@@ -58,6 +58,18 @@
       "url": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/14_DeepSeek%E5%A8%98_Claude%E5%B7%A5%E7%89%8C%E5%B7%A5%E4%BD%9C%E6%9C%8D/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
       "permissionUrl": "https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
       "note": "这是鲸鱼娘的工装版本。此版本的原作作者与许可待确认。"
+    },
+    {
+      "id": "aigirls-whale-turnaround",
+      "title": "鲸鱼娘 · 蓝裙三视图",
+      "attribution": "named",
+      "author": "上善无形（原型） / ZipZipPipe（鲸鱼娘造型） / lmy414（设定板补全） / AIgirls（重绘）",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/deepseek-whale-girl/prompts/turnaround.md",
+      "src": "./turnaround.webp",
+      "license": "CC-BY-NC-SA-4.0",
+      "handmade": false,
+      "creationType": "ImageGen 生成",
+      "note": "参考 AIgirls 图鉴肖像，补画侧背面、裙摆和鞋款。原型及造型署名见 docs/readme-art.md。"
     }
   ]
 }

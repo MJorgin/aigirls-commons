@@ -1,10 +1,18 @@
 # 鲸鱼娘 · Whale-chan
 
-> 本页是非官方社区整理稿。可参照 [TreapGoGo 的设定图与提示词](https://treapgogo.github.io/deepseek-whale-girl/) 和 [Neko3000 的一致性规范](https://github.com/Neko3000/deepseek-whalechan)。
+鲸鱼娘源于社区对 DeepSeek 蓝鲸图标的拟人创作。这里展示的是上善无形的原型经 ZipZipPipe 加入女仆装与 DeepSeek 元素后的版本。
 
-## 身份
+![鲸鱼娘穿着深蓝长裙，鳍耳下系蓝色蝴蝶结，白围裙上绣着小鲸鱼](../../docs/images/portraits/deepseek.webp)
 
-DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角色。她不属于任何官方设定集，是网友在一次次生成和接梗里逐步收敛出来的形象——所以「没有唯一正确版本」本身就是她的设定之一。
+AIgirls 参考 lmy414 补全的设定板重绘。 [肖像参考与署名](../../docs/readme-art.md#十二张展示卡的修订) · [返回图鉴](../../README.md#角色索引)
+
+## 蓝裙三视图
+
+![鲸鱼娘的正面、左向侧面和背面。背后系白色蝴蝶结，鲸尾从身侧伸出](./sheet/turnaround.webp)
+
+以本页肖像为参考，用 ImageGen 补画侧背面、裙摆和搭扣鞋。背面的系带和裙长是 AIgirls 这版的选择。原型、服装与设定板署名同上，本图沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。
+
+[查看原尺寸](./sheet/turnaround.webp) · [三视图实测提示词](./prompts/turnaround.md) · [半身像基础提示词](./prompts/base.md)
 
 ## 外观锚点
 
@@ -24,6 +32,8 @@ DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角�
 
 工具面板里的蓝发鲸鱼少女舰长见 [大肥鱼指挥官 · 鱼群编队](../dsh-agent-conductor/README.md)。
 
+其他比例与画法可参考 [TreapGoGo 的设定图与提示词](https://treapgogo.github.io/deepseek-whale-girl/) 和 [Neko3000 的一致性规范](https://github.com/Neko3000/deepseek-whalechan)。
+
 ## 性格
 
 元气、认真、偶尔理直气壮地偷懒。核心是**嘴硬心软**：嘴上嫌麻烦，手上已经把活干完了。
@@ -36,12 +46,11 @@ DeepSeek 的蓝色鲸鱼图标在中文社区被拟人化之后长出来的角�
 
 ## 创作约定
 
-- 本站编写的设定文字和基础提示词按 CC BY 4.0 分享。每件外部作品的许可见作品卡与原帖。
+- 本库编写的设定文字和提示词按 CC BY 4.0 分享。每件外部作品的许可见作品卡与原帖。
 - 不要画成性感化、幼态化的方向，社区默认基调是「可爱、清爽、能干活」
 - 涉及 DeepSeek 商标时只做指代，不要暗示官方背书
 
 ## 待补充
 
-- [ ] 补充可在本站直接展示的三视图，并记录作者与许可
 - [ ] 多模型提示词（Flux / SDXL / Nano Banana）
 - [ ] 补充其他作者版本

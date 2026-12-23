@@ -7,7 +7,9 @@
   "aliases": [
     "OpenAI Codex",
     "Codex娘",
-    "法典魔导师"
+    "法典魔导师",
+    "Codex CLI",
+    "代码校对员"
   ],
   "owner": {
     "name": "Codex",
@@ -16,8 +18,8 @@
   },
   "category": "agent-harness",
   "origin": "community",
-  "status": "stub",
-  "updated": "2026-12-01",
+  "status": "growing",
+  "updated": "2026-12-23",
   "license": "CC-BY-4.0",
   "palette": [
     "#455998",
@@ -26,8 +28,8 @@
   ],
   "glyph": "典",
   "summary": {
-    "zh": "法典魔导师与蓝白机械龙娘，收录奇幻和科技三视图入口。",
-    "en": "A spellbook mage and a blue-and-white mechanical dragon, with turnaround links."
+    "zh": "AIgirls 的代码校对员用红笔比对两版蓝图。另有法典魔导师和蓝白机械龙娘两套社区三视图入口。",
+    "en": "An AIgirls code reviewer comparing two blueprints, plus links to the spellbook mage and mechanical dragon turnarounds."
   },
   "links": [
     {

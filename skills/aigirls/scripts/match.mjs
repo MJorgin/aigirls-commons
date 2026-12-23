@@ -7,34 +7,44 @@ const raw = 'https://raw.githubusercontent.com/MJorgin/aigirls-commons/main'
 const checkoutCatalog = new URL('../../../site/data/characters.json', import.meta.url)
 const categories = ['model', 'agent-harness']
 const modelBaseIds = new Map([
-  ['claude code', 'claude-girl'],
+  ['claudecode', 'claude-girl'],
   ['codex', 'gpt-dragon-girl'],
-  ['gemini cli', 'gemini-girl'],
-  ['grok cli', 'grok-girl'],
-  ['kimi cli', 'kimi-girl'],
-  ['qwen code', 'qwen-daxiaojie'],
+  ['codexcli', 'gpt-dragon-girl'],
+  ['geminicli', 'gemini-girl'],
+  ['grokcli', 'grok-girl'],
+  ['kimicli', 'kimi-girl'],
+  ['qwencode', 'qwen-daxiaojie'],
   ['zcode', 'glm-fox-girl'],
+])
+const seriesByModel = new Map([
+  ['claude-girl', ['opus', 'sonnet', 'haiku']],
+  ['deepseek-whale-girl', ['r']],
+  ['kimi-girl', ['k']],
 ])
 
 function normalize(name) {
   return name.normalize('NFKC').toLowerCase().replace(/[-_/·]+/g, ' ').replace(/\s+/g, ' ').trim()
 }
 
-function namesFor(character) {
+function compact(value) {
+  return value.replaceAll(' ', '')
+}
+
+function isModelVersion(version, id, names) {
+  if (!version) return false
+  const prefix = compact(version[1])
+  if (version[2] === '4o') return id === 'gpt-dragon-girl' && names.includes(prefix)
+  const series = ['', 'v', ...(seriesByModel.get(id) ?? [])]
+  return names.some(name => series.some(label => prefix === name + label))
+}
+
+function matchKind(key, version, character) {
   const names = [character.id, character.name.zh, character.name.en, ...character.owner.name.split('/')]
-  return names.filter(Boolean).map(normalize)
-}
-
-function isModelVersion(query, name) {
-  return query.startsWith(name) && /^\s*(?:(?:opus|sonnet|haiku)\s+|v\s*)?\d+(?:\.\d+)*(?:$|\s)/.test(query.slice(name.length))
-}
-
-function matchKind(query, character) {
-  const names = namesFor(character)
-  if (names.includes(query)) return 'name'
-  const aliases = (character.aliases ?? []).map(normalize)
-  if (aliases.includes(query)) return 'alias'
-  if (character.category === 'model' && [...names, ...aliases].some((name) => isModelVersion(query, name))) {
+    .filter(Boolean).map(normalize).map(compact)
+  if (names.includes(key)) return 'name'
+  const aliases = (character.aliases ?? []).map(normalize).map(compact)
+  if (aliases.includes(key)) return 'alias'
+  if (character.category === 'model' && isModelVersion(version, character.id, [...names, ...aliases])) {
     return 'model-family'
   }
   return null
@@ -68,17 +78,21 @@ function assetInfo(asset) {
 }
 
 function characterInfo(character) {
+  const profileBase = `${repo}/blob/main/characters/${encodeURIComponent(character.id)}`
   return {
     id: character.id,
     name: character.name,
     category: character.category ?? null,
     archive: `${repo}/tree/main/characters/${encodeURIComponent(character.id)}`,
-    profile: `${repo}/blob/main/characters/${encodeURIComponent(character.id)}/README.md`,
+    profile: `${profileBase}/README.md`,
+    portrait: character.portrait,
     summary: character.summary?.zh ?? null,
     links: character.links ?? [],
     sheets: (character.sheets ?? []).map(assetInfo),
     works: (character.works ?? []).map(assetInfo),
-    prompts: (character.prompts ?? []).map(({ id, title, raw }) => ({ id, title, text: raw })),
+    prompts: (character.prompts ?? []).map(({ id, title, raw }) => ({
+      id, title, text: raw, source: `${profileBase}/prompts/${encodeURIComponent(id)}.md`,
+    })),
   }
 }
 
@@ -100,14 +114,18 @@ async function main() {
   const { characters } = await loadCatalog(values.catalog)
   if (!Array.isArray(characters)) throw new Error('Invalid catalog: missing characters array.')
   const order = ['name', 'alias', 'model-family']
+  const key = compact(query)
+  // 保留版本号后的分隔符，避免把 GPT-4office 之类的名称识别为 GPT-4o。
+  const version = /^(.*?[^\d.])(4o|\d+(?:\.\d+)*)(?: |$)/.exec(query)
   const matches = characters
     .filter((character) => !values.category || character.category === values.category)
-    .map((character) => ({ character, match: matchKind(query, character) }))
+    .map((character) => ({ character, match: matchKind(key, version, character) }))
     .filter(({ match }) => match)
     .sort((a, b) => order.indexOf(a.match) - order.indexOf(b.match))
     .map(({ character, match }) => ({ match, ...characterInfo(character) }))
+  const baseId = modelBaseIds.get(key.replace(/(娘|拟人)$/, ''))
   const base = !values.category || values.category === 'agent-harness'
-    ? characters.find(({ id }) => id === modelBaseIds.get(query))
+    ? characters.find(({ id }) => id === baseId)
     : null
 
   console.log(JSON.stringify({

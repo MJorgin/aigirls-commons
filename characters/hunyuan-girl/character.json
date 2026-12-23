@@ -7,7 +7,8 @@
   "aliases": [
     "腾讯混元",
     "腾讯混元娘",
-    "Tencent Hunyuan"
+    "Tencent Hunyuan",
+    "混元"
   ],
   "owner": {
     "name": "Hunyuan",
@@ -17,7 +18,7 @@
   "category": "model",
   "origin": "community",
   "status": "stub",
-  "updated": "2026-12-01",
+  "updated": "2026-12-23",
   "license": "CC-BY-4.0",
   "palette": [
     "#A84145",

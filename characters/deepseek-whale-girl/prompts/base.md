@@ -30,4 +30,4 @@ cropped head, watermark, signature, text
 
 ## 变体
 
-留空，等社区提交。命名规则：`prompts/<模型>-<风格>.md`，例如 `prompts/flux-flat.md`。
+要画同一套衣服的正面、侧面和背面，可以直接用[蓝裙三视图实测提示词](./turnaround.md)，其中附有参考肖像与出图结果。

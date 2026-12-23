@@ -20,7 +20,8 @@
     "Qwen Code",
     "Copilot CLI",
     "WorkBuddy",
-    "Grok CLI"
+    "Grok CLI",
+    "Codex CLI"
   ],
   "owner": {
     "name": "DSH Agent Conductor"
@@ -28,7 +29,7 @@
   "category": "agent-harness",
   "origin": "community",
   "status": "stub",
-  "updated": "2026-11-30",
+  "updated": "2026-12-23",
   "license": "CC-BY-4.0",
   "palette": [
     "#243B56",

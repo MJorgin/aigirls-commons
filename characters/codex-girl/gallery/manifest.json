@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-23",
+  "works": [
+    {
+      "id": "codex-proofreader",
+      "title": "Codex 娘 · 代码校对员",
+      "attribution": "named",
+      "author": "AIgirls（独立设计与提示词）",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/codex-girl/prompts/proofreader.md",
+      "src": "./proofreader.webp",
+      "license": "CC-BY-4.0",
+      "handmade": false,
+      "creationType": "ImageGen 生成",
+      "note": "非官方的独立演绎，未使用其他版本作为参考图。许可范围限 AIgirls 有权许可的部分。"
+    }
+  ]
+}

@@ -4,7 +4,11 @@
 
 ## 机能外套肖像
 
-AIgirls 根据甶丶的三视图重画了机械兔耳头箍、橙色叉形发夹、米字瞳和橙白机能外套，用于 README 图鉴。原图作者为甶丶，作品页标注 CC BY-NC，版本未列明。本展示肖像按署名、非商业方式发布。 [展示肖像](../../docs/images/portraits/mimo.webp) · [甶丶原设及授权记录](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
+![MiMo 兔娘戴着机械兔耳头箍，穿橙白机能外套，怀抱白兔玩偶](../../docs/images/portraits/mimo.webp)
+
+AIgirls 参照甶丶的机能外套版三视图重绘，保留米字瞳、橙色叉形发夹和手套上的白色叉形图案。 [肖像参考与署名](../../docs/readme-art.md#十二张展示卡的修订) · [返回图鉴](../../README.md#角色索引)
+
+原作页面标注 CC BY-NC，版本未列明。AIgirls 按署名、非商业方式发布这张肖像。 [甶丶原设及授权记录](https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html) · [生成与参考记录](../../docs/readme-art.md#豆包与-mimo-肖像)
 
 ## 设定图
 

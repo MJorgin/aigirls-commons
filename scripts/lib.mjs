@@ -97,10 +97,11 @@ export async function loadCharacter(id) {
   if (existsSync(promptDir)) {
     for (const name of (await readdir(promptDir)).sort()) {
       if (!name.endsWith('.md')) continue
+      const body = await readText(path.join(promptDir, name))
       prompts.push({
         id: name.replace(/\.md$/, ''),
-        title: name.replace(/\.md$/, ''),
-        body: await readText(path.join(promptDir, name)),
+        title: body.match(/^#\s+(.+)$/m)?.[1].trim() || name.replace(/\.md$/, ''),
+        body,
       })
     }
   }
@@ -335,7 +336,8 @@ function checkAssets(entry, kind, list, { err, warn }) {
 
 /* ------------------------------------------------------------- 链接安全 */
 
-const MD_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g
+// 目录把内嵌图片也列作链接，使用替代文字，不自动加载远端图片。
+const MD_LINK = /!?\[([^\]]+)\]\(([^)\s]+)\)/g
 const HAS_SCHEME = /^[a-z][a-z0-9+.-]*:/i
 const LINK_SCHEMES = new Set(['http:', 'https:', 'mailto:'])
 

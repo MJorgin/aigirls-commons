@@ -1,7 +1,7 @@
 {
   "id": "deepseek-whale-girl",
   "name": { "zh": "鲸鱼娘", "en": "Whale-chan" },
-  "aliases": ["DeepSeek 鲸鱼娘", "深度求索鲸鱼娘", "大肥鱼"],
+  "aliases": ["DeepSeek 鲸鱼娘", "深度求索鲸鱼娘", "大肥鱼", "深度求索", "DeepSeek 娘"],
   "owner": {
     "name": "DeepSeek",
     "company": "杭州深度求索人工智能基础技术研究有限公司",
@@ -12,7 +12,7 @@
   "origin": "community",
   "status": "growing",
   "since": "2023-11",
-  "updated": "2026-11-30",
+  "updated": "2026-12-23",
   "license": "CC-BY-4.0",
   "palette": ["#4D6BFE", "#A9C0FF", "#0B1026"],
   "glyph": "鲸",

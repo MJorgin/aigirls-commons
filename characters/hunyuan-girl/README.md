@@ -2,7 +2,11 @@
 
 ZipZipPipe 笔下的腾讯混元娘留着黑色长发，发尾泛蓝灰。红围巾垂在白毛边黑斗篷外，里面是浅蓝交领上衣和白裙。腰侧的小算盘、企鹅和蓝白太极挂坠是这版立绘容易认出的细节。 [官方模型资料](https://github.com/Tencent-Hunyuan/Tencent-Hunyuan-Large)
 
-蓝色大肥鱼收录了这张立绘，来源作者记为 ZipZipPipe，单件授权标为「暂未标注」。AIgirls 的索引肖像是参照此图绘制的二创。 [作者发布混元的原帖](https://www.bilibili.com/opus/1242184338245681157) · [原立绘与署名](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [作者对再创作的说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [AIgirls 展示肖像](../../docs/images/portraits/hunyuan.webp)
+![混元娘穿着白毛边黑斗篷，颈间围着红围巾](../../docs/images/portraits/hunyuan.webp)
+
+AIgirls 参照 ZipZipPipe 的立绘重绘，腰侧的小企鹅也围着一条红围巾。 [肖像参考与署名](../../docs/readme-art.md#十二张展示卡的修订) · [返回图鉴](../../README.md#角色索引)
+
+蓝色大肥鱼收录了 ZipZipPipe 的原立绘，单件授权标为「暂未标注」。 [作者发布混元的原帖](https://www.bilibili.com/opus/1242184338245681157) · [原立绘与署名](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) · [作者对再创作的说明](https://www.bilibili.com/video/BV1bARXBYEZz/)
 
 | 版本 | 原帖位置 | 文件 |
 | --- | --- | --- |

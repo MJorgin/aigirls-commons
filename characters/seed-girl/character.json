@@ -6,7 +6,12 @@
   },
   "aliases": [
     "豆包 Seed 娘",
-    "紫发高马尾"
+    "紫发高马尾",
+    "豆包",
+    "Doubao",
+    "豆包大模型",
+    "豆包娘",
+    "豆包大模型 · Seed"
   ],
   "owner": {
     "name": "Seed",
@@ -15,7 +20,7 @@
   "category": "model",
   "origin": "community",
   "status": "stub",
-  "updated": "2026-12-01",
+  "updated": "2026-12-23",
   "license": "CC-BY-4.0",
   "palette": [
     "#795796",
@@ -24,6 +29,6 @@
   ],
   "glyph": "芽",
   "summary": {
-    "zh": "ZipZipPipe 创作的 Seed 模型相关形象，识别特征是紫蓝高马尾、SEED 工牌和豆包玩偶。"
+    "zh": "ZipZipPipe 的 Seed 娘扎紫蓝高马尾，戴 SEED 工牌，怀抱豆包玩偶。档案另收录参考豆包应用头像重绘的短发红围巾版。"
   }
 }

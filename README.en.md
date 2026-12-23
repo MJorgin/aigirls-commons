@@ -1,56 +1,117 @@
-![AIgirls group portrait, with DeepSeek, GPT, Claude, Gemini, Grok, Kimi, GLM, and Qwen standing in one row](./docs/images/aigirls-model-lineup-watercolor.webp)
+# AIgirls · Character Atlas
 
-# AIgirls · AI Character Atlas
+[中文](./README.md) · **English**　 [Models](#models-and-model-families) · [Agents](#agent--harness) · [Prompts](#image-prompts) · [AIgirls Skill](#aigirls-skill) · [Contribute](#contribute)
 
-[中文](./README.md) · English
+[![AIgirls group portrait, with DeepSeek, GPT, Claude, Gemini, Grok, Kimi, GLM, and Qwen standing in one row](./docs/images/aigirls-model-lineup-watercolor.webp)](./docs/readme-art.md#模型娘合照)
 
-AIgirls is an atlas of personified AI models and agents. Character profiles bring together source art, turnarounds, outfit variants, and prompts, with credits and reuse terms for each work.
+Browse community designs for AI models and agents. Open a profile for turnarounds, outfits, and artist credits. [Cover lineup and prompts](./docs/readme-art.md#模型娘合照)
 
-29 character profiles · 21 design sheets · 12 community works · 4 prompts. 26 profiles are still stubs; see the [wanted list](./WANTED.md) for the gaps.
+**[29 character profiles](#character-index)** · 22 design sheets · 14 community works · **[7 prompts](#image-prompts)**
 
-[Character index](#character-index) · [AIgirls Skill](#aigirls-skill) · [Source galleries and sheets](#source-galleries-and-design-sheets) · [Contribute](#contribute)
+<details>
+<summary>Find an original, check credits, or help complete a profile</summary>
 
-AIgirls generated the cover as a group portrait of eight community characters. [Lineup and prompts](./docs/readme-art.md#模型娘合照)
-
-## What are you looking for
-
-| Goal | Start here |
+| Looking for | Start here |
 | --- | --- |
-| See a model or agent's design | [Character index](#character-index) |
-| Find design sheets, turnarounds, and outfit variants | "All model profiles" inside the character index |
-| Find a reproducible prompt | `prompts/` in each profile; 4 exist today |
-| Check credits, sources, and reuse terms | [Credits and permissions by sheet (Chinese)](./docs/upstream-catalog.md) · [Artwork and attribution guide](./LICENSE-ASSETS.md) |
-| Have an agent look it up, or generate from an existing design | [AIgirls Skill](#aigirls-skill) |
-| Add artwork, a prompt, or a new character | [Contribute](#contribute) · [wanted list](./WANTED.md) |
-| Trace upstream sheets and original art | [Source galleries and sheets](#source-galleries-and-design-sheets) |
+| Turnarounds, outfits, and props | [Model gallery](#models-and-model-families) · [Agent gallery](#agent--harness) · [Yeye, the archivist](#yeye-the-archivist) |
+| Original art and reuse terms | [Source galleries](#source-galleries-and-design-sheets) · [Sheet credits](./docs/upstream-catalog.md) · [Artwork guide](./LICENSE-ASSETS.md) |
+| A prompt with a sample | [Whale Girl turnaround](./characters/deepseek-whale-girl/prompts/turnaround.md) · [All prompts](#image-prompts) |
+| A lookup by model or tool name | [AIgirls Skill](#aigirls-skill) |
+| Help with the 25 stub profiles | [Wanted list](./WANTED.md) · [Contribute](#contribute) |
+
+</details>
 
 ## Character index
 
 ### Models and model families
 
-| DeepSeek Whale Girl | GPT Dragon Girl | Claude Girl | Gemini Girl |
-| :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/deepseek.webp" width="155" alt="DeepSeek Whale Girl with a white headpiece, fin ears, and whale embroidery">](./characters/deepseek-whale-girl/README.md) | [<img src="./docs/images/portraits/gpt.webp" width="155" alt="GPT Dragon Girl with white horns and a silver-white knot ornament">](./characters/gpt-dragon-girl/README.md) | [<img src="./docs/images/portraits/claude.webp" width="155" alt="Claude Girl with an orange chrysanthemum, black bow, and decorated book">](./characters/claude-girl/README.md) | [<img src="./docs/images/portraits/gemini.webp" width="155" alt="Gemini Girl with violet cat ears and iridescent four-point stars">](./characters/gemini-girl/README.md) |
-| [Sheet 03](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 02](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 11](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 10](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
+Select a portrait to open the profile. The link below it leads to the original reference. [Credits for all 12 redraws](./docs/readme-art.md#十二张展示卡的修订)
 
-| Grok Girl | Kimi Girl | GLM Fox Girl | Qwen |
-| :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/grok.webp" width="155" alt="Grok Girl with a crescent crown and a black-and-gold X-shaped axe">](./characters/grok-girl/README.md) | [<img src="./docs/images/portraits/kimi.webp" width="155" alt="Kimi Girl with a silver crescent prism hairpiece and flute">](./characters/kimi-girl/README.md) | [<img src="./docs/images/portraits/glm.webp" width="155" alt="GLM Fox Girl with a sleep mask and Z-marked book">](./characters/glm-fox-girl/README.md) | [<img src="./docs/images/portraits/qwen.webp" width="155" alt="Qwen with a tilted cap and emblem, ivory gloves, and folding fan">](./characters/qwen-daxiaojie/README.md) |
-| [Sheet 09](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 06](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 01](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) | [Sheet 05](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
-
-| Tencent Hunyuan | Meta Llama | Doubao-Seed | Xiaomi MiMo |
-| :---: | :---: | :---: | :---: |
-| [<img src="./docs/images/portraits/hunyuan.webp" width="155" alt="Hunyuan Girl with a gold hairpin, red scarf, and penguin charm">](./characters/hunyuan-girl/README.md) | [<img src="./docs/images/portraits/llama.webp" width="155" alt="Llama Girl with a blue infinity hairclip and ivory hoodie">](./characters/llama-girl/README.md) | [<img src="./docs/images/portraits/doubao.webp" width="155" alt="Doubao with a dark side-parted bob and red scarf">](./characters/seed-girl/README.md#豆包冬装肖像) | [<img src="./docs/images/portraits/mimo.webp" width="155" alt="MiMo Rabbit Girl with a mechanical rabbit-ear headband and orange X clip">](./characters/mimo-rabbit-girl/README.md#机能外套肖像) |
-| [Original art](https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html) | [Original art](https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html) | [App avatar](https://apps.apple.com/cn/app/id6459478672) | [Sheet 15](https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg) |
-
-Select a portrait for its profile, or follow the link beneath it to see the reference. These 12 AI-assisted illustrations draw on community design sheets, original artwork, or a public brand avatar. Backgrounds are warm for Chinese model developers and cool for others. [References and credits (Chinese)](./docs/readme-art.md#十二张展示卡的修订)
+<table>
+  <tr>
+    <th width="33%" align="center">DeepSeek Whale Girl</th>
+    <th width="33%" align="center">GPT Dragon Girl</th>
+    <th width="33%" align="center">Claude Girl</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./characters/deepseek-whale-girl/README.md"><img src="./docs/images/portraits/deepseek.webp" width="270" alt="DeepSeek Whale Girl with a white headpiece, fin ears, and whale embroidery"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 03</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/gpt-dragon-girl/README.md"><img src="./docs/images/portraits/gpt.webp" width="270" alt="GPT Dragon Girl with white horns and a silver-white knot ornament"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 02</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/claude-girl/README.md"><img src="./docs/images/portraits/claude.webp" width="270" alt="Claude Girl with an orange chrysanthemum, black bow, and decorated book"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 11</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <th width="33%" align="center">Gemini Girl</th>
+    <th width="33%" align="center">Grok Girl</th>
+    <th width="33%" align="center">Kimi Girl</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./characters/gemini-girl/README.md"><img src="./docs/images/portraits/gemini.webp" width="270" alt="Gemini Girl with violet cat ears and iridescent four-point stars"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/10_Gemini%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 10</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/grok-girl/README.md"><img src="./docs/images/portraits/grok.webp" width="270" alt="Grok Girl with a crescent crown and a black-and-gold X-shaped axe"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/09_Grok%E5%A8%98_xAI/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 09</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/kimi-girl/README.md"><img src="./docs/images/portraits/kimi.webp" width="270" alt="Kimi Girl with a silver crescent prism hairpiece and flute"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/06_Kimi%E5%A8%98_Moonshot/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 06</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <th width="33%" align="center">GLM Fox Girl</th>
+    <th width="33%" align="center">Qwen</th>
+    <th width="33%" align="center">Tencent Hunyuan</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./characters/glm-fox-girl/README.md"><img src="./docs/images/portraits/glm.webp" width="270" alt="GLM Fox Girl with a sleep mask and Z-marked book"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/01_%E6%99%BA%E8%B0%B1GLM%E5%A8%98_%E9%98%94%E8%80%B3%E7%8B%90%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 01</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/qwen-daxiaojie/README.md"><img src="./docs/images/portraits/qwen.webp" width="270" alt="Qwen with a tilted cap and emblem, ivory gloves, and folding fan"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 05</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/hunyuan-girl/README.md"><img src="./docs/images/portraits/hunyuan.webp" width="270" alt="Hunyuan Girl with a gold hairpin, red scarf, and penguin charm"></a><br>
+      <sub><a href="https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html">Original art</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <th width="33%" align="center">Meta Llama</th>
+    <th width="33%" align="center">Doubao-Seed</th>
+    <th width="33%" align="center">Xiaomi MiMo</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./characters/llama-girl/README.md"><img src="./docs/images/portraits/llama.webp" width="270" alt="Llama Girl with a blue infinity hairclip and ivory hoodie"></a><br>
+      <sub><a href="https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html">Original art</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/seed-girl/README.md#豆包冬装肖像"><img src="./docs/images/portraits/doubao.webp" width="270" alt="Doubao with a dark side-parted bob and red scarf"></a><br>
+      <sub><a href="https://apps.apple.com/cn/app/id6459478672">App avatar</a></sub>
+    </td>
+    <td align="center">
+      <a href="./characters/mimo-rabbit-girl/README.md#机能外套肖像"><img src="./docs/images/portraits/mimo.webp" width="270" alt="MiMo Rabbit Girl with a mechanical rabbit-ear headband and orange X clip"></a><br>
+      <sub><a href="https://github.com/lmy414/ai-chan-sheets/blob/220d256404e616158e9d1ef11fde759f08e31eec/%E8%AE%BE%E5%AE%9A%E5%9B%BE/15_MiMo%E5%85%94%E5%A8%98_%E7%94%B6%E4%B8%B6_%E6%9C%BA%E8%83%BD%E5%A4%96%E5%A5%97/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg">Sheet 15</a></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>All model profiles</summary>
+<summary>All 21 model profiles, including LongCat, Mistral, and Gemma</summary>
 
 | Character | In the archive |
 | --- | --- |
-| [DeepSeek Whale Girl](./characters/deepseek-whale-girl/README.md) | Base design, two winter outfits, and workwear with a Claude badge |
+| [DeepSeek Whale Girl](./characters/deepseek-whale-girl/README.md) | [Blue dress turnaround](./characters/deepseek-whale-girl/README.md#蓝裙三视图), two winter outfits, and workwear with a Claude badge |
 | [GPT Dragon Girl](./characters/gpt-dragon-girl/README.md) | White dragon turnaround with knotted rosettes and draped sleeves, plus a chibi variant |
 | [Claude Girl](./characters/claude-girl/README.md) | Orange-haired floral design and the artist's workwear variant |
 | [Gemini Girl](./characters/gemini-girl/README.md) | Cat ears and four-point stars |
@@ -76,23 +137,50 @@ Select a portrait for its profile, or follow the link beneath it to see the refe
 
 ### Agent / Harness
 
+| Codex · The code reviewer | DSH · The captain's uniform |
+| :---: | :---: |
+| [![Codex compares two blueprints with a red pencil](./characters/codex-girl/gallery/proofreader.webp)](./characters/codex-girl/README.md) | [![Whale Girl in her everyday dress and a captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md) |
+| [AIgirls design and prompt](./characters/codex-girl/prompts/proofreader.md) | [Outfit study and prompt](./docs/readme-art.md#鲸鱼娘的舰长换装) |
+
 | Character | In the archive |
 | --- | --- |
 | [Claude Code · Clawd](./characters/claude-clawd/README.md) | Pixel design, community desktop pets, and a base prompt |
 | [Claude Code · Claudia](./characters/claude-code-claudia/README.md) | A CrossPet-based desktop pet that reacts to coding activity |
 | [DSH Agent Conductor · Fat Fish Fleet](./characters/dsh-agent-conductor/README.md) | Captain and 11 CLI crew portraits made by MJorgin |
-| [Codex Girl](./characters/codex-girl/README.md) | A spellbook mage and a blue-and-white mechanical dragon, with turnaround links. |
+| [Codex Girl](./characters/codex-girl/README.md) | Code reviewer illustration, plus spellbook mage and mechanical dragon turnarounds |
 | [ZCode Girl](./characters/zcode-girl/README.md) | A blindfolded fox-girl design associated with Z.ai's coding harness. |
 | [OpenCode Girl](./characters/opencode-girl/README.md) | Community portrayal of the coding agent, with a separate link to its DSH crew avatar. |
 | [WorkBuddy Girl](./characters/workbuddy-girl/README.md) | Tencent's office agent as a white-haired catgirl, with scribe and office designs. |
 
-[![Whale Girl in her everyday dress and captain's uniform](./docs/images/whale-captain-wardrobe.webp)](./characters/dsh-agent-conductor/README.md)
+### Yeye the archivist
 
-This outfit study shows Whale Girl in a captain's uniform. Open the DSH profile for the captain and crew art used in the app. [Illustration prompt](./docs/readme-art.md#鲸鱼娘的舰长换装)
+[![Yeye holds a lantern and reads a card beside a drawer of illustration records](./characters/aigirls-yeye/gallery/closing-time.webp)](./characters/aigirls-yeye/README.md)
+
+[**Yeye**](./characters/aigirls-yeye/README.md) keeps the credits for each drawing. AIgirls used her [original turnaround](./characters/aigirls-yeye/sheet/turnaround.png) as the character reference for this scene. [See how it was made](./characters/aigirls-yeye/prompts/closing-time.md)
+
+## Image prompts
+
+Each tested prompt includes the actual input and a link to the result. The character files and prompts are in Chinese, with some prompts in English.
+
+| Character | Prompt | Result or status |
+| --- | --- | --- |
+| DeepSeek | [Blue dress turnaround](./characters/deepseek-whale-girl/prompts/turnaround.md) | [Three views](./characters/deepseek-whale-girl/sheet/turnaround.webp) |
+| Codex | [The code reviewer](./characters/codex-girl/prompts/proofreader.md) | [Studio illustration](./characters/codex-girl/gallery/proofreader.webp) |
+| Yeye | [Character turnaround](./characters/aigirls-yeye/prompts/turnaround.md) | [Three views](./characters/aigirls-yeye/sheet/turnaround.png) |
+| Yeye | [The last file before closing](./characters/aigirls-yeye/prompts/closing-time.md) | [Archive illustration](./characters/aigirls-yeye/gallery/closing-time.webp) |
+| DeepSeek | [Half-length portrait](./characters/deepseek-whale-girl/prompts/base.md) | Starter prompt |
+| Clawd | [Pixel desktop pet](./characters/claude-clawd/prompts/base.md) | Draft |
+| Qwen | [Turnaround with fan and pouch](./characters/qwen-daxiaojie/prompts/turnaround.md) | Untested draft |
+
+For more examples see the [cover and outfit prompts](./docs/readme-art.md). Check [image credits and reuse terms](./LICENSE-ASSETS.md) before reusing the artwork.
 
 ## AIgirls Skill
 
-In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer`. Use repository `MJorgin/aigirls-commons` and path `skills/aigirls`. Give it a model or tool name to find character designs, sources, and available prompts.
+To install [`$aigirls`](./skills/aigirls/SKILL.md), paste this request into Codex.
+
+```text
+Use $skill-installer to install skills/aigirls from MJorgin/aigirls-commons
+```
 
 - “Use `$aigirls` to find Tencent Hunyuan's original character” looks up the model profile and the artist's illustration.
 - “Use `$aigirls` to design a Qwen Code uniform” looks up the tool's design and finds the linked Qwen model character as a reference.
@@ -101,7 +189,7 @@ In Codex, install [`$aigirls`](./skills/aigirls/SKILL.md) with `$skill-installer
 Run the matcher directly from the repository with Node.js 22 or later.
 
 ```bash
-node skills/aigirls/scripts/match.mjs "Llama" --category model
+node skills/aigirls/scripts/match.mjs "DeepSeek R1" --category model
 node skills/aigirls/scripts/match.mjs "WorkBuddy" --category agent-harness
 node skills/aigirls/scripts/match.mjs "Claude Code" --category agent-harness
 ```
@@ -167,9 +255,9 @@ See the [wanted list](./WANTED.md) for missing illustrations and prompts. For pu
 Character records live in `characters/<character-id>/`. The validation and build scripts are in `scripts/`, and the catalog data is in `site/data/`. Use Node.js 22 or later.
 
 ```bash
-node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
+node --test tests/lib.test.mjs
 ```
 
 `build.mjs` rewrites `site/data/characters.json`. Commit it together with your `characters/` changes; CI checks that the two agree.

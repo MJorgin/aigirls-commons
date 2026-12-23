@@ -25,6 +25,12 @@ For a redraw, pass the verified artwork as the identity reference and the approv
 - Compare the result with its references and, for an edit, with the previous version. For a lineup, count the people, then check each face, key accessory, position, and label in order. At the target display size, check label readability, cropping, overall anatomy, and whether the background competes with the characters.
 - If anything drifts, make a focused correction and recheck the whole image. Save the accepted image to its destination and verify the file the page actually loads when publishing is requested.
 
+### Hands and props
+
+Check the full frame first, then enlarge each hand. Trace the arm from shoulder to cuff before naming the hand. Check which side of the wrist faces the viewer and where the thumb should sit. A finger hidden behind a book or under a sleeve may be perfectly natural.
+
+For a grip, trace the object through the fingers and check the contact point. In the [Codex illustration](https://github.com/MJorgin/aigirls-commons/blob/main/characters/codex-girl/prompts/proofreader.md), the watch identifies the near wrist. The back of the left hand faces the viewer, the thumb is behind the pencil, and the tip touches the end of the red line. Check these relationships again after correcting a finger count.
+
 ## Example
 
 The AIgirls cover used an eight-character sheet for identities and a girl-group photo for a single standing row. Left to right, the labels were DeepSeek, GPT, Claude, Gemini, Grok, Kimi, GLM, and Qwen. The follow-up used the completed lineup as the edit target and refined leg-to-torso proportions and the stage rendering. [Cover prompts and role order](https://github.com/MJorgin/aigirls-commons/blob/main/docs/readme-art.md#模型娘合照)

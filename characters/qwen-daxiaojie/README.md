@@ -2,6 +2,10 @@
 
 ZipZipPipe 创作的千问拟人形象。蓝紫长发、青花锦囊和折扇是常用的识别特征。[原设发布](https://www.bilibili.com/video/BV1tE9XBbErS/)
 
+![千问大小姐斜戴深蓝小帽，蓝紫色侧辫垂在胸前，右手持折扇，左手提锦囊](../../docs/images/portraits/qwen.webp)
+
+AIgirls 参考 lmy414 补全的设定板重绘。扇面、发辫和锦囊上的蓝白花纹可对照下方立绘查看。 [肖像参考与署名](../../docs/readme-art.md#十二张展示卡的修订) · [返回图鉴](../../README.md#角色索引)
+
 ## 设定图与提示词
 
 - **原始立绘和作者原版 Q 版**。`ai-girls` 保存了 ZipZipPipe 正常比例立绘的原文件，另保存了作者原视频第 53 秒的 Q 版截帧。 [GitHub 素材目录](https://github.com/shuaizenge/ai-girls/tree/main/characters/qwen)

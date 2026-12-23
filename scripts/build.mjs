@@ -28,8 +28,17 @@ if (ids.length === 0) {
 const characters = []
 let errors = 0
 
-/** 仓库里图片的公开地址。没有站点之后，本地图片直接指这里。 */
-const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/main/characters`
+/** 图鉴肖像是本库重绘的索引图，和来源作品、设定图分开返回。 */
+const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/main`
+function readPortrait(markdown) {
+  const portrait = /^!\[([^\]\n]+)\]\(\.\.\/\.\.\/(docs\/images\/portraits\/[a-z0-9-]+\.webp)\)\s*$/m.exec(markdown)
+  if (!portrait) return
+  return {
+    description: portrait[1],
+    image: `${RAW_BASE}/${portrait[2]}`,
+    credits: `https://github.com/${REPO}/blob/main/docs/readme-art.md#十二张展示卡的修订`,
+  }
+}
 
 function prepareAssets(entry, kind) {
   const folder = ASSET_DIRS[kind]
@@ -38,7 +47,7 @@ function prepareAssets(entry, kind) {
 
     const relative = localAssetPath(asset.src)
     const publicPath = [entry.id, folder, ...relative.split('/')]
-    return { ...asset, src: `${RAW_BASE}/${publicPath.map(encodeURIComponent).join('/')}` }
+    return { ...asset, src: `${RAW_BASE}/characters/${publicPath.map(encodeURIComponent).join('/')}` }
   })
 }
 
@@ -72,6 +81,7 @@ for (const id of ids) {
     glyph: meta.glyph,
     tags: meta.tags ?? [],
     summary: meta.summary,
+    portrait: readPortrait(frame),
     links: meta.links ?? [],
     maintainers: meta.maintainers ?? [],
     counts: {
@@ -79,13 +89,13 @@ for (const id of ids) {
       works: entry.works.length,
       prompts: entry.prompts.length,
     },
-    // 站点顶部已经有大标题，README 里的首个 H1 不重复渲染
+    // 角色名已单列，略去 README 里的首个 H1
     readmeHtml: renderMarkdown(frame, { linkBase: base }),
     prompts: entry.prompts.map((p) => ({
       id: p.id,
       title: p.title,
       raw: p.body,
-      html: renderMarkdown(p.body, { linkBase: base }),
+      html: renderMarkdown(p.body, { linkBase: `${base}prompts/` }),
     })),
     works: prepareAssets(entry, 'works'),
     sheets: prepareAssets(entry, 'sheets'),

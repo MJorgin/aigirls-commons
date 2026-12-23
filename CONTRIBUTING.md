@@ -94,8 +94,9 @@ gallery/manifest.json
     }
   ]
 }
+```
 
-只知道原帖时，可以先收录链接：
+只知道原帖时，可以先收录链接。
 
 ```json
 {
@@ -111,10 +112,12 @@ gallery/manifest.json
 ### 5. 校验
 
 ```bash
-node --test tests/lib.test.mjs
 node scripts/validate.mjs
 node scripts/build.mjs
+node --test tests/lib.test.mjs
 ```
+
+新增档案或提示词时，请在 [中文首页](./README.md) 和 [英文首页](./README.en.md) 补上入口，并按构建结果更新数量。若档案配有本库重绘的索引肖像，在角色 README 中用独立一行的 Markdown 图片语法引用，例如 `![肖像说明](../../docs/images/portraits/deepseek.webp)`。目录会把这张图和原作分开列出。
 
 三个都过了再提交。CI 会再跑一遍，一样的要求。
 

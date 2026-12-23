@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-23",
+  "works": [
+    {
+      "id": "yeye-closing-time",
+      "title": "页页 · 闭馆前的最后一张卡片",
+      "attribution": "named",
+      "author": "AIgirls（原创设定与提示词）",
+      "source": "https://github.com/MJorgin/aigirls-commons/blob/main/characters/aigirls-yeye/prompts/closing-time.md",
+      "src": "./closing-time.webp",
+      "license": "CC-BY-4.0",
+      "handmade": false,
+      "creationType": "ImageGen 生成",
+      "note": "参考 AIgirls 原创三视图，将提灯和斜挎包带入档案室场景。"
+    }
+  ]
+}
